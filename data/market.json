@@ -1,6 +1,13 @@
 [
  {
   "cat": "index",
+  "symbol": "^GSPC",
+  "name": "标普500",
+  "price": 7297.49,
+  "pct": 1.6
+ },
+ {
+  "cat": "index",
   "symbol": "^IXIC",
   "name": "纳斯达克",
   "price": 24129.5,
@@ -115,35 +122,35 @@
   "cat": "crypto",
   "symbol": "BTCUSDT",
   "name": "BTC",
-  "price": 59333.61,
-  "pct": -0.73
+  "price": 58749.84,
+  "pct": -1.48
  },
  {
   "cat": "crypto",
   "symbol": "ETHUSDT",
   "name": "ETH",
-  "price": 1647.34,
-  "pct": -0.66
+  "price": 1628.56,
+  "pct": -1.49
  },
  {
   "cat": "crypto",
   "symbol": "SOLUSDT",
   "name": "SOL",
-  "price": 70.86,
-  "pct": -0.46
+  "price": 69.98,
+  "pct": -1.63
  },
  {
   "cat": "crypto",
   "symbol": "BNBUSDT",
   "name": "BNB",
-  "price": 551.04,
-  "pct": -0.18
+  "price": 546.96,
+  "pct": -0.59
  },
  {
   "cat": "crypto",
   "symbol": "XRPUSDT",
   "name": "XRP",
-  "price": 0.93,
-  "pct": -1.5
+  "price": 0.92,
+  "pct": -1.98
  }
 ]
