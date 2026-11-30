@@ -1,72 +1,9 @@
 [
  {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[SIICENVIRONMENT] TRADING HALT (Trading Halt)",
-  "time": "2026-11-30 13:05",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[AK MEDICAL] (Revised) Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-11-30 13:05",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[SIICENVIRONMENT] EXCHANGE NOTICE - TRADING HALT (Trading Halt)",
-  "time": "2026-11-30 13:04",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[JF SMARTINVEST] TRADING HALT (Inside Information / Trading Halt)",
-  "time": "2026-11-30 12:57",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[GTHT GLSR ETF GTHT GLSR ETF-U GTHT GLSR ETF-R] 3197 & 9197 & 83197 News",
-  "time": "2026-11-30 12:54",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[GTHT FTEC ETF GTHT FTEC ETF-U GTHT FTEC ETF-R] 3585 & 41585 & 83585 News",
-  "time": "2026-11-30 12:52",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CG BS CNASEAN CG BS CNASEAN-U CG BS CNASEAN-R] 2805 & 9805 & 82805 News",
-  "time": "2026-11-30 12:50",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[JF SMARTINVEST] EXCHANGE NOTICE - TRADING HALT (Trading Halt)",
-  "time": "2026-11-30 12:42",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[FA SAMSUNG BTC] 3135 NEWS",
-  "time": "2026-11-30 12:40",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[F SAMSUNG OIL] 3175 NEWS",
-  "time": "2026-11-30 12:38",
-  "level": "🟢"
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "ASPAC II Acquisition Corp. — 8-K",
+  "time": "2026-11-27",
+  "level": "🟡"
  }
 ]
