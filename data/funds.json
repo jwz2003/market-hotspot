@@ -175,5 +175,14 @@
    "reason": "普通席位买入，成功率35.82%"
   }
  ],
- "funding": []
+ "funding": [
+  {
+   "symbol": "BTC",
+   "rate": 0.0013
+  },
+  {
+   "symbol": "ETH",
+   "rate": 0.0044
+  }
+ ]
 }
