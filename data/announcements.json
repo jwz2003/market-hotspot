@@ -1,190 +1,414 @@
 [
  {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "CID Holdco, Inc. — 8-K",
-  "time": "2026-11-30",
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[华康洁净] 关于项目中标及收到中标通知书的公告",
+  "time": "2026-12-01 16:04",
+  "level": "🟡"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[盈康生命] 关于回购公司股份的进展公告",
+  "time": "2026-12-01 16:04",
+  "level": "🟡"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[华凯易佰] 关于回购公司股份进展的公告",
+  "time": "2026-12-01 16:04",
+  "level": "🟡"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[诺斯贝尔] 关于回购公司股份进展的公告",
+  "time": "2026-12-01 16:04",
+  "level": "🟡"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[双林股份] 关于回购股份进展的公告",
+  "time": "2026-12-01 16:02",
+  "level": "🟡"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[胜业电气] 2026年股权激励计划授予结果公告",
+  "time": "2026-12-01 00:00",
+  "level": "🟡"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[SHIFANG HLDG] Monthly Return of Equity Issuer on Movements in Securities",
+  "time": "2026-12-01 16:07",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[FW HOLDINGS] MONTHLY RETURN OF EQUITY ISSUER ON MOVEMENTS IN SECURITIES FOR THE MONTH ENDED 30 NOVEMBER 2026",
-  "time": "2026-12-01 15:37",
+  "title": "[MAGNUSCONCORDIA] Monthly Return for Equity Issuer on Movements in Securities for the month ended 30 Nov 2026",
+  "time": "2026-12-01 16:07",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[TRAVEL EXPERT] MONTHLY RETURN OF EQUITY ISSUER ON MOVEMENTS IN SECURITIES FOR THE MONTH ENDED 30 NOVEMBER 2026",
-  "time": "2026-12-01 15:35",
+  "title": "[LANDRICH HLDG] MONTHLY RETURN OF EQUITY ISSUER ON MOVEMENTS IN SECURITIES FOR THE MONTH ENDED 30 NOVEMBER 2026",
+  "time": "2026-12-01 16:07",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[CHERVON] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
-  "time": "2026-12-01 15:34",
+  "title": "[HKC INT'L HOLD] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30/11/2026",
+  "time": "2026-12-01 16:07",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[MBC ETH MBC ETH-U] Monthly Confirmation on Movement of Open-ended Collective Investment Scheme November 2026",
-  "time": "2026-12-01 15:34",
+  "title": "[CHI KINGSTONE] Monthly Return of Equity Issuer on Movements in Securities for the Month Ended 30 November 2026",
+  "time": "2026-12-01 16:06",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[YUSEI] MONTHLY RETURN OF EQUITY ISSUER ON MOVEMENTS IN SECURITIES FOR THE MONTH ENDED 30 NOVEMBER 2026",
-  "time": "2026-12-01 15:33",
+  "title": "[GUOCO GROUP] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
+  "time": "2026-12-01 16:06",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[CROCODILE] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
-  "time": "2026-12-01 15:33",
+  "title": "[NUR HOLDINGS] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
+  "time": "2026-12-01 16:06",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[MBC BTC MBC BTC-U] Monthly Confirmation on Movement of Open-ended Collective Investment Scheme November 2026",
-  "time": "2026-12-01 15:31",
+  "title": "[NEXION TECH] MONTHLY RETURN OF EQUITY ISSUER ON MOVEMENTS IN SECURITIES 30 NOVEMBER 2026",
+  "time": "2026-12-01 16:06",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[A MBC BTCGOLD A MBC BTCGOLD-U] Monthly Confirmation on Movement of Open-ended Collective Investment Scheme November 2026",
-  "time": "2026-12-01 15:30",
+  "title": "[WT GROUP] Monthly Return of Equity Issuer on Movements in Securities for the Month Ended 30 November 2026",
+  "time": "2026-12-01 16:05",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[SH IND URBAN] MONTHLY RETURN OF EQUITY ISSUER ON MOVEMENTS IN SECURITIES FOR THE MONTH ENDED 30 NOVEMBER 2026",
-  "time": "2026-12-01 15:29",
+  "title": "[CN CULTURE GP] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
+  "time": "2026-12-01 16:04",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[ISP HOLDINGS] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
-  "time": "2026-12-01 15:28",
+  "title": "[GREENHEART GP] Monthly Return of Equity Issuer on Movements in Securities for the Month Ended 30 November 2026",
+  "time": "2026-12-01 16:04",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[LEGENDARY EDU] MONTHLY RETURN OF EQUITY ISSUER ON MOVEMENTS IN SECURITIES",
-  "time": "2026-12-01 15:25",
+  "title": "[TRANSTECH OPTEL] MONTHLY RETURN OF EQUITY ISSUER ON MOVEMENTS IN SECURITIES",
+  "time": "2026-12-01 16:04",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[QINGDAO HLDGS] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
-  "time": "2026-12-01 15:25",
+  "title": "[CMGE] Monthly Return of Equity Issuer on Movements in Securities",
+  "time": "2026-12-01 16:04",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[AEON STORES] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
-  "time": "2026-12-01 15:22",
+  "title": "[CAPITAL FIN] Monthly Return of Equity Issuer on Movements in Securities for the Month Ended 30 November 2026",
+  "time": "2026-12-01 16:04",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[XA GX GOLD CC XA GX GOLD CC-U] Summary Information",
-  "time": "2026-12-01 15:21",
+  "title": "[WISE ALLY INTL] Monthly Return of Equity Issuer on Movements in Securities for the Month Ended 30 November 2026",
+  "time": "2026-12-01 16:03",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[PRU] Total Voting Rights and Issued Share Capital (Overseas Regulatory Announcement - Other)",
-  "time": "2026-12-01 15:20",
+  "title": "[B.DUCK SEMK] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
+  "time": "2026-12-01 16:03",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[CHINA LESSO] Monthly Return of Equity Issuer on Movements in Securities for the Month Ended 30/11/2026",
-  "time": "2026-12-01 15:18",
+  "title": "[FUYAO GLASS] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
+  "time": "2026-12-01 16:03",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[CHINAHEALTHWISE] Monthly Return of Equity Issuer on Movements in Securities: Month ended 30 November 2026",
-  "time": "2026-12-01 15:18",
+  "title": "[CH INV FIN GP] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
+  "time": "2026-12-01 16:03",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[AUSTAR] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
-  "time": "2026-12-01 15:17",
+  "title": "[TOPSPORTS] MONTHLY RETURN OF EQUITY ISSUER ON MOVEMENTS IN SECURITIES ENDED 30 NOVEMBER 2026",
+  "time": "2026-12-01 16:02",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[BASIC H NEWLIFE] MONTHLY RETURN OF EQUITY ISSUER ON MOVEMENTS IN SECURITIES",
-  "time": "2026-12-01 15:17",
+  "title": "[CAPITAL VC] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
+  "time": "2026-12-01 16:02",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[BEIJING MEDIA] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
-  "time": "2026-12-01 15:15",
+  "title": "[MANSHING GLOBAL] Monthly Return of Equity Issuer on Movements in Securities For the month ended 30 November 2026",
+  "time": "2026-12-01 16:02",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[FUTURE MACH LTD] Monthly Return of Equity Issuer on Movements in Securities for the Month Ended 30 November 2026",
-  "time": "2026-12-01 15:14",
+  "title": "[JINHAI MED TECH] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
+  "time": "2026-12-01 16:01",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[HMVOD] MONTHLY RETURN OF EQUITY ISSUER ON MOVEMENTS IN SECURITIES",
-  "time": "2026-12-01 15:14",
+  "title": "[TIAN YUAN GP] Monthly Return of Equity Issuer on Movements in Securities",
+  "time": "2026-12-01 16:01",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[SAM WOO CONS] Monthly Return of Equity Issuer on Movements in Securities for November 2026",
-  "time": "2026-12-01 15:13",
+  "title": "[EEKA FASHION] Monthly Return of Equity Issuer on Movements in Securities for the Month Ended 30 November 2026",
+  "time": "2026-12-01 16:01",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[MANPOWER GRC] Monthly Return of Equity Issuer on Movements in Securities for the Month Ended 30 November 2026",
-  "time": "2026-12-01 15:10",
+  "title": "[WANJIA GROUP] Monthly Return of Equity Issuer on Movements in Securities",
+  "time": "2026-12-01 16:01",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[CHINA ORAL IND] MONTHLY RETURN OF EQUITY ISSUER ON MOVEMENTS IN SECURITIES FOR THE MONTH ENDED 30 NOVEMBER 2026",
-  "time": "2026-12-01 15:09",
+  "title": "[HANSOH PHARMA] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
+  "time": "2026-12-01 16:00",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[ASIA GROCERY] MONTHLY RETURN OF EQUITY ISSUER ON MOVEMENTS IN SECURITIES FOR THE MONTH ENDED NOVEMBER 30, 2026",
+  "time": "2026-12-01 16:00",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[TEN PAO GROUP] MONTHLY RETURN OF EQUITY ISSUER ON MOVEMENTS IN SECURITIES FOR THE MONTH ENDED 30 NOVEMBER 2026",
+  "time": "2026-12-01 16:00",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[GF SEC] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
+  "time": "2026-12-01 16:00",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[YS DIGIFAVOR] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
+  "time": "2026-12-01 16:00",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[NCI] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
+  "time": "2026-12-01 15:58",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[STELUX HOLDINGS] Monthly Return of Equity Issuer on Movements in Securities",
+  "time": "2026-12-01 15:57",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[HP LIVING TECH] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
+  "time": "2026-12-01 15:57",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[AMUNDI A50 AMUNDI HK35 AMUNDI A50-R AMUNDI HK35-R] Monthly Confirmation on Movement of Open-ended Collective Investment Scheme November 202",
+  "time": "2026-12-01 15:56",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CHINA TANGSHANG] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
+  "time": "2026-12-01 15:54",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[BLUE RIVER HLDG] Monthly Return for Equity Issuer on Movements in Securities for the month ended 30 November 2026",
+  "time": "2026-12-01 15:54",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[GREEN BROAD] MONTHLY RETURN OF EQUITY ISSUER ON MOVEMENTS IN SECURITIES FOR THE MONTH ENDED 30 NOVEMBER 2026",
+  "time": "2026-12-01 15:53",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[NCI] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
+  "time": "2026-12-01 15:52",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[GCL TECH] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
+  "time": "2026-12-01 15:52",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[VITASOY INT'L] MONTHLY RETURN FOR THE MONTH ENDED 30/11/2026",
+  "time": "2026-12-01 15:51",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[思源电气] 2026-058 2026年第一次临时股东会决议公告",
+  "title": "[华凯易佰] 关于股东部分股份质押的公告",
+  "time": "2026-12-01 16:04",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[康泰医学] 中信建投证券股份有限公司关于康泰医学系统（秦皇岛）股份有限公司向下修正转股价格的临时受托管理事务报告",
+  "time": "2026-12-01 16:04",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[百洋制药] 关于控股股东部分股份解除质押的公告",
+  "time": "2026-12-01 16:04",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[首航新能] 关于全资子公司与专业投资机构共同投资的进展公告",
+  "time": "2026-12-01 16:02",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[华西证券] 西南证券股份有限公司关于华西证券股份有限公司部分独立董事到期离任的临时受托管理事务报告",
+  "time": "2026-12-01 15:56",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[军信股份] 关于部分股东自愿延长股份锁定期的公告",
+  "time": "2026-12-01 15:56",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[天壕能源] 关于天壕转债预计触发转股价格向下修正条件的提示性公告",
+  "time": "2026-12-01 15:56",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[裕兴股份] 关于裕兴转债预计触发转股价格向下修正条件的提示性公告",
+  "time": "2026-12-01 15:46",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[ST天玑] 关于注销部分募集资金专户的公告",
+  "time": "2026-12-01 15:46",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[多浦乐] 关于部分募集资金专项账户销户完成的公告",
+  "time": "2026-12-01 15:46",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[三元生物] 关于继续使用暂时闲置超募资金进行现金管理的进展公告",
+  "time": "2026-12-01 15:46",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[北陆药业] 关于公司高级管理人员辞职的公告",
+  "time": "2026-12-01 15:46",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[寿仙谷] 国信证券股份有限公司关于浙江寿仙谷医药股份有限公司可转换公司债券回售有关事项的核查意见",
   "time": "2026-12-01 00:00",
   "level": "🟢"
  }
