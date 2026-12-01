@@ -15102,5 +15102,21 @@
   "detail": "现价 9475.443，突破波动阈值 1.5%",
   "value": 3.143,
   "time": "2026-12-01 04:37"
+ },
+ {
+  "level": "🟡",
+  "market": "行情",
+  "title": "天然气 -2.49%",
+  "detail": "现价 3.404，跌破波动阈值 2.0%",
+  "value": -2.4921195862812677,
+  "time": "2026-12-01 08:37"
+ },
+ {
+  "level": "🔴",
+  "market": "港股",
+  "title": "HKEX公告：[ENN ENERGY ENNENERGY N2705] COMPLETION OF FULL REDEMPTION O",
+  "detail": "高危关键词命中",
+  "value": null,
+  "time": "2026-12-01 08:37"
  }
 ]
