@@ -1,359 +1,254 @@
 [
  {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[宁德时代] 关于回购公司A股股份的进展公告",
-  "time": "2026-12-02 19:56",
-  "level": "🟡"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[新特电气] 关于回购公司股份进展情况的公告",
-  "time": "2026-12-02 19:50",
-  "level": "🟡"
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CC NEW LIFE] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
+  "time": "2026-12-02 20:37",
+  "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[ITC NEOCLOUD] VOLUNTARY ANNOUNCEMENT APPOINTMENT OF GROUP CHIEF SCIENTIST AND PROPOSED ESTABLISHMENT OF THE ITC LABORATORY FOR ARTIFICIAL I",
+  "title": "[DIT GROUP] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
+  "time": "2026-12-02 20:36",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[DIAGENS-B] Monthly Return of Equity Issuer on Movements in Securities for November 2026",
+  "time": "2026-12-02 20:35",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CENTRAL CHINA] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
+  "time": "2026-12-02 20:32",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CATL] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
+  "time": "2026-12-02 20:30",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[AP RENTALS] Monthly Return for Equity Issuer and Hong Kong Depositary Receipts listed under Chapter 19B of the Exchange Listing Rules on Mo",
+  "time": "2026-12-02 20:28",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CATL] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
+  "time": "2026-12-02 20:26",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[JOY SPREADER] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
+  "time": "2026-12-02 20:24",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[TRANSTHERA-B] VOLUNTARY ANNOUNCEMENT ENROLLMENT COMPLETED IN THE PHASE II CLINICAL TRIAL OF TINENGOTINIB IN COMBINATION WITH FULVESTRANT FO",
+  "time": "2026-12-02 20:17",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[AMUNDI HK35 AMUNDI HK35-R] 3012 & 83012 News",
+  "time": "2026-12-02 20:17",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[AMUNDI A50 AMUNDI A50-R] 2843 & 82843 News",
+  "time": "2026-12-02 20:16",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CAM ETH CAM ETH-U CAM ETH-R] 9046 & 3046 & 83046 News",
+  "time": "2026-12-02 20:16",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CAM BTC CAM BTC-U CAM BTC-R] 9042 & 3042 & 83042 News",
+  "time": "2026-12-02 20:15",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[FL2 CSOP HSI XL2CSOPHSTECH FL2 CSOP NIKKEI FL2 CSOP HSCEI FI CSOP HSI FI2 CSOP HSI FI2 CSOP NIKKEI XI2CSOPHSTECH FI2 CSOP HSCEI XLQCSOPKIOX",
+  "time": "2026-12-02 20:15",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CAM SOL CAM SOL-U CAM SOL-R] 9460 & 3460 & 83460 News",
+  "time": "2026-12-02 20:15",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CENTRALCHINA MT] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
+  "time": "2026-12-02 20:14",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[XI2CSOPSMSN XL2CSOPHYNIX XL2CSOPSMSN] 7747, 7347,7709 NEWS",
+  "time": "2026-12-02 20:14",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[A CICC HKD] 3071 News",
+  "time": "2026-12-02 20:14",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[JIUYUAN GENE] Next Day Disclosure Returns (Share Buyback)",
+  "time": "2026-12-02 20:14",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[A CICC USD-U] 9011 News",
+  "time": "2026-12-02 20:14",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[HGI BTC HGI BTC-U] 9439 & 3439 News",
+  "time": "2026-12-02 20:13",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[HGI ETH HGI ETH-U] 9179 & 3179 News",
+  "time": "2026-12-02 20:13",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[GOLDWIND] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
+  "time": "2026-12-02 20:12",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[A PANDO BLKC] 3112 News",
+  "time": "2026-12-02 20:12",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[A PANDO INNO] 3056 News",
+  "time": "2026-12-02 20:11",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[LIANLIAN] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-02 20:11",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CARRY WEALTH] List of Directors and their Roles and Functions (List of Directors and their Role and Function)",
+  "time": "2026-12-02 20:11",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[PANDO BITCOIN] 2818 News",
+  "time": "2026-12-02 20:11",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[PANDO SOL] 2831 News",
+  "time": "2026-12-02 20:10",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CGN POWER] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Issue of Securities and Related Matters)",
+  "time": "2026-12-02 20:10",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[NEXCHIP] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
+  "time": "2026-12-02 20:10",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[PANDO ETH] 3085 News",
+  "time": "2026-12-02 20:10",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CARRY WEALTH] CLARIFICATION ANNOUNCEMENT (Change in Directors or of Important Executive Functions or Responsibilities / Change of Audit...<",
+  "time": "2026-12-02 20:10",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[XIN POINT HOLD] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
   "time": "2026-12-02 20:09",
   "level": "🟢"
  },
  {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[FS.COM] VOLUNTARY ANNOUNCEMENT - PURCHASE OF SHARES FROM THE MARKET UNDER THE H SHARE AWARD SCHEME (Share Scheme / Other - Miscellaneous)",
-  "time": "2026-12-02 20:07",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CGN POWER] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Corporate Governance Related Matters)",
-  "time": "2026-12-02 20:06",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[B & S INTL HLDG] JOINT ANNOUNCEMENT - DESPATCH OF COMPOSITE DOCUMENT RELATING TO UNCONDITIONAL MANDATORY CASH OFFER BY SOMERLEY CAPITAL LIM",
-  "time": "2026-12-02 20:06",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[ASYMCHEM] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
-  "time": "2026-12-02 20:05",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[GBA AI COMP] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-02 20:04",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CGN POWER] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Corporate Governance Related Matters)",
-  "time": "2026-12-02 20:01",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[B & S INTL HLDG] Notification Letter to Non-Registered Shareholders (Other)",
-  "time": "2026-12-02 20:00",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[EFUND HKUS AI] PRODUCT KEY FACTS (Authorised Collective Investment Scheme)",
-  "time": "2026-12-02 20:00",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[B & S INTL HLDG] Notification Letter to Registered Shareholders and Reply Form (Other)",
-  "time": "2026-12-02 19:59",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[XIABUXIABU] Monthly Return of Equity Issuer on Movements in Securities for the month ended 30 November 2026",
-  "time": "2026-12-02 19:58",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[EFUND APAC HD] PRODUCT KEY FACTS (Authorised Collective Investment Scheme)",
-  "time": "2026-12-02 19:57",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[EFUNDMSCIA50 EFUNDMSCIA50-R] PRODUCT KEY FACTS (Authorised Collective Investment Scheme)",
-  "time": "2026-12-02 19:57",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[ILUVATAR COREX] Rules of Procedure for the Remuneration Committee of the Board of Directors (Terms of Reference of the Remuneration Committ",
-  "time": "2026-12-02 19:56",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CGN POWER] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Board/Supervisory Board Resolutions)",
-  "time": "2026-12-02 19:56",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[B & S INTL HLDG] UNCONDITIONAL MANDATORY CASH OFFER BY SOMERLEY CAPITAL LIMITED FOR AND ON BEHALF OF THE OFFEROR TO ACQUIRE ALL THE ISSUED ",
-  "time": "2026-12-02 19:56",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[ZHONGGAN COMM] MONTHLY RETURN OF EQUITY ISSUER ON MOVEMENTS IN SECURITIES FOR THE MONTH ENDED 30 NOVEMBER 2026",
-  "time": "2026-12-02 19:56",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[ILUVATAR COREX] Rules of Procedure for the Nomination Committee of the Board of Directors (Terms of Reference of the Nomination Committee)",
-  "time": "2026-12-02 19:55",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[EFUND LIQUOR EFUND LIQUOR-R] PRODUCT KEY FACTS (Authorised Collective Investment Scheme)",
-  "time": "2026-12-02 19:55",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[JXR] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-02 19:55",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[EFUND A SEMICON] PRODUCT KEY FACTS (Authorised Collective Investment Scheme)",
-  "time": "2026-12-02 19:55",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[ILUVATAR COREX] Rules of Procedure for the Audit Committee of the Board of Directors (Terms of Reference of the Audit Committee)",
-  "time": "2026-12-02 19:55",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[EFUND BIOPHAR] PRODUCT KEY FACTS (Authorised Collective Investment Scheme)",
-  "time": "2026-12-02 19:54",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[ILUVATAR COREX] FORM OF PROXY FOR USE AT THE EXTRAORDINARY GENERAL MEETING TO BE HELD ON DECEMBER 17, 2026",
-  "time": "2026-12-02 19:54",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[EFUND GOLD MI EFUND GOLD MI-U EFUND GOLD MI-R] PRODUCT KEY FACTS (Authorised Collective Investment Scheme)",
-  "time": "2026-12-02 19:53",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[EFUND DIGITAL EFUND DIGITAL-U EFUND DIGITAL-R] PRODUCT KEY FACTS (Authorised Collective Investment Scheme)",
-  "time": "2026-12-02 19:53",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[EFUND GOLD MI EFUNDMSCIA50 EFUND BIOPHAR EFUND LIQUOR EFUND DIGITAL EFUND APAC HD EFUND A SEMICON EFUND HKUS AI EFUND DIGITAL-U EFUND GOLD ",
-  "time": "2026-12-02 19:52",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[ILUVATAR COREX] NOTICE OF EXTRAORDINARY GENERAL MEETING (Notice of EGM/SGM / Closure of Books or Change of Book Closure Period)",
-  "time": "2026-12-02 19:52",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[WALNUT CAP] MONTHLY RETURN OF EQUITY ISSUER ON MOVEMENTS IN SECURITIES FOR THE MONTH ENDED 30 NOVEMBER 2026",
-  "time": "2026-12-02 19:52",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CF PHARMTECH] VOLUNTARY ANNOUNCEMENT UPDATE ON THE PHASE I CLINICAL STUDY OF ICF001 (Other - Business Update)",
-  "time": "2026-12-02 19:52",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[XIZHI TECH-P] Monthly Return of Equity Issuer on Movements in Securities for the Month Ended 30 November 2026",
-  "time": "2026-12-02 19:51",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[SCHOLAR EDU] VOLUNTARY ANNOUNCEMENT - SHARE PURCHASE PURSUANT TO SHARE AWARD SCHEME (Other - Miscellaneous)",
-  "time": "2026-12-02 19:51",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[EFUND GOLD MI EFUNDMSCIA50 EFUND BIOPHAR EFUND LIQUOR EFUND DIGITAL EFUND APAC HD EFUND A SEMICON EFUND HKUS AI EFUND DIGITAL-U EFUND GOLD ",
-  "time": "2026-12-02 19:51",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[B & S INTL HLDG] COMPOSITE DOCUMENT RELATING TO UNCONDITIONAL MANDATORY CASH OFFER BY SOMERLEY CAPITAL LIMITED FOR AND ON BEHALF OF THE OFF",
-  "time": "2026-12-02 19:50",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[EFUND HKEX TECH EFUND MPF CN A EFUND MPF HK] PROSPECTUS (Authorised Collective Investment Scheme)",
-  "time": "2026-12-02 19:50",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CGN POWER] PROPOSED RE-ELECTION AND APPOINTMENT OF DIRECTORS (Change in Directors or of Important Executive Functions or Responsibilities)",
-  "time": "2026-12-02 19:50",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[EFUND MPF CN A] PRODUCT KEY FACTS (Authorised Collective Investment Scheme)",
-  "time": "2026-12-02 19:50",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[EFUND MPF HK] PRODUCT KEY FACTS (Authorised Collective Investment Scheme)",
-  "time": "2026-12-02 19:49",
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[威士顿] 关于公司实际控制人被留置的公告",
+  "time": "2026-12-02 20:32",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[百邦科技] 关于向特定对象发行股票申请获得深圳证券交易所上市审核中心审核通过的公告",
-  "time": "2026-12-02 20:00",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[宁德时代] H股公告（截至2026年11月30日止股份发行人的证券变动月报表）",
-  "time": "2026-12-02 19:56",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[爱司凯] 关于公司独立董事辞任的公告",
-  "time": "2026-12-02 19:56",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[宁德时代] 关于参与投资的基金完成私募投资基金备案的公告",
-  "time": "2026-12-02 19:56",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[硕贝德] 惠州硕贝德无线科技股份有限公司2026年第二次临时股东会决议公告",
-  "time": "2026-12-02 19:56",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[宁德时代] H股公告（翌日披露报表）",
-  "time": "2026-12-02 19:56",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[金力永磁] H股公告-翌日披露报表",
-  "time": "2026-12-02 19:56",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[硕贝德] 北京金诚同达（深圳）律师事务所关于惠州硕贝德无线科技股份有限公司2026年第二次临时股东会的法律意见书",
-  "time": "2026-12-02 19:54",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[*ST香雪] 关于召开出资人组会议的通知",
-  "time": "2026-12-02 19:54",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[*ST香雪] 广州市香雪制药股份有限公司重整计划（草案）之出资人权益调整方案",
-  "time": "2026-12-02 19:54",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[汇金科技] 关于控股股东、实际控制人及其一致行动人终止协议转让部分公司股份的公告",
-  "time": "2026-12-02 19:46",
+  "title": "[长城证券] 长城证券股份有限公司2026年面向专业投资者公开发行次级债券（第二期）票面利率公告",
+  "time": "2026-12-02 20:22",
   "level": "🟢"
  }
 ]
