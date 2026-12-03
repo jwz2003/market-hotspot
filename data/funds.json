@@ -175,5 +175,14 @@
    "reason": "3家机构买入，成功率41.10%"
   }
  ],
- "funding": []
+ "funding": [
+  {
+   "symbol": "BTC",
+   "rate": -0.007
+  },
+  {
+   "symbol": "ETH",
+   "rate": 0.0021
+  }
+ ]
 }
