@@ -15830,5 +15830,29 @@
   "detail": "现价 19.88，突破波动阈值 1.5%",
   "value": 7.684,
   "time": "2026-12-04 22:37"
+ },
+ {
+  "level": "🟡",
+  "market": "行情",
+  "title": "纳斯达克 -2.35%",
+  "detail": "现价 24192.12，跌破波动阈值 1.5%",
+  "value": -2.345,
+  "time": "2026-12-04 23:07"
+ },
+ {
+  "level": "🔴",
+  "market": "港股",
+  "title": "HKEX公告：[SF REIT] Circular - (1) Proposed Very Substantial Disposal ",
+  "detail": "高危关键词命中",
+  "value": null,
+  "time": "2026-12-04 23:07"
+ },
+ {
+  "level": "🔴",
+  "market": "港股",
+  "title": "HKEX公告：[SF REIT] Joint Announcement - Despatch of Circular in relat",
+  "detail": "高危关键词命中",
+  "value": null,
+  "time": "2026-12-04 23:07"
  }
 ]
