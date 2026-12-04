@@ -1,142 +1,44 @@
 [
  {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "MN8 Energy Holdings LLC — 审计师变更",
-  "time": "2026-12-03",
-  "level": "🔴"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Wintergreen Acquisition Corp. — 8-K",
-  "time": "2026-12-03",
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[春晖智控] 关于公司发行股份及支付现金购买资产暨关联交易事项获得深圳证券交易所并购重组审核委员会审核通过的公告",
+  "time": "2026-12-04 07:42",
   "level": "🟡"
  },
  {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "CINTAS CORP — 8-K",
-  "time": "2026-12-03",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Youmi Inc. — 8-K",
-  "time": "2026-12-03",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Apimeds Pharmaceuticals US, Inc. — 8-K",
-  "time": "2026-12-03",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Via Transportation, Inc. — 8-K",
-  "time": "2026-12-03",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "FRANKLIN UNIVERSAL TRUST — 8-K",
-  "time": "2026-12-03",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Benchmark 2026-V25 Mortgage Trust — 8-K",
-  "time": "2026-12-03",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "TEMPLETON EMERGING MARKETS FUND — 8-K",
-  "time": "2026-12-03",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "KULR Technology Group, Inc. — 8-K",
-  "time": "2026-12-03",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "TEMPLETON EMERGING MARKETS INCOME FUND — 8-K",
-  "time": "2026-12-03",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "TEMPLETON DRAGON FUND INC — 8-K",
-  "time": "2026-12-03",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Aspire-Lakewood Holdings, Inc. — 附件",
-  "time": "2026-12-03",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "BLUEFLARE, INC. — 8-K",
-  "time": "2026-12-03",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "FRANKLIN LTD DURATION INCOME TRUST — 8-K",
-  "time": "2026-12-03",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Atlas Energy Solutions Inc. — 8-K",
-  "time": "2026-12-03",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Lionsgate Studios Corp. — 8-K",
-  "time": "2026-12-03",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Ensysce Biosciences, Inc. — 8-K",
-  "time": "2026-12-03",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "HALLIBURTON CO — 其他重大事件",
-  "time": "2026-12-03",
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[ISHARES AXJ ISHARES AXJ-U ISHARES AXJ-R] 3010, 9010, 83010 NEWS",
+  "time": "2026-12-04 08:05",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[CHINAGOLDINTL] Monthly Return of Equity Issuer on Movements in Securities",
-  "time": "2026-12-04 07:30",
+  "title": "[ISHARES A50 ISHARES A50-R] 2823, 82823 NEWS",
+  "time": "2026-12-04 07:58",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[ISHARESCSI300 ISHARESHSI ISHARESHSI-U ISHARESCSI300-U ISHARESCSI300-R ISHARESHSI-R] 2846, 9846, 82846, 3115, 9115, 83115 NEWS",
+  "time": "2026-12-04 07:56",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[XI2CSOPCOIN XI2CSOPTSLA XI2CSOPNVDA XI2CSOPMSTR XL2CSOPCOIN XL2CSOPTSLA XL2CSOPBRKB XL2CSOPNVDA XL2CSOPMSTR] ANNOUNCEMENT - Daily Targeted ",
+  "time": "2026-12-04 07:55",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[先导智能] H股公告-翌日披露报表",
+  "time": "2026-12-04 07:50",
   "level": "🟢"
  }
 ]
