@@ -22,6 +22,13 @@
  },
  {
   "cat": "index",
+  "symbol": "^HSI",
+  "name": "恒生指数",
+  "price": 22272.52,
+  "pct": -1.17
+ },
+ {
+  "cat": "index",
   "symbol": "000001.SS",
   "name": "上证指数",
   "price": 3618.69,
@@ -115,35 +122,35 @@
   "cat": "crypto",
   "symbol": "BTCUSDT",
   "name": "BTC",
-  "price": 44650.01,
-  "pct": -13.78
+  "price": 44682.26,
+  "pct": -14.99
  },
  {
   "cat": "crypto",
   "symbol": "ETHUSDT",
   "name": "ETH",
-  "price": 1406.31,
-  "pct": -9.6
+  "price": 1405.4,
+  "pct": -10.72
  },
  {
   "cat": "crypto",
   "symbol": "SOLUSDT",
   "name": "SOL",
-  "price": 57.53,
-  "pct": -14.25
+  "price": 57.41,
+  "pct": -15.65
  },
  {
   "cat": "crypto",
   "symbol": "BNBUSDT",
   "name": "BNB",
-  "price": 439.78,
-  "pct": -13.47
+  "price": 438.0,
+  "pct": -15.06
  },
  {
   "cat": "crypto",
   "symbol": "XRPUSDT",
   "name": "XRP",
   "price": 0.74,
-  "pct": -11.32
+  "pct": -12.7
  }
 ]
