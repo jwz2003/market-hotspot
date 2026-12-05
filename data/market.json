@@ -49,13 +49,6 @@
   "pct": -6.4
  },
  {
-  "cat": "index",
-  "symbol": "^VIX",
-  "name": "VIX恐慌",
-  "price": 21.67,
-  "pct": 17.39
- },
- {
   "cat": "commodity",
   "symbol": "GC=F",
   "name": "黄金",
@@ -122,35 +115,35 @@
   "cat": "crypto",
   "symbol": "BTCUSDT",
   "name": "BTC",
-  "price": 44682.26,
-  "pct": -14.99
+  "price": 44820.09,
+  "pct": -12.57
  },
  {
   "cat": "crypto",
   "symbol": "ETHUSDT",
   "name": "ETH",
-  "price": 1405.4,
-  "pct": -10.72
+  "price": 1402.06,
+  "pct": -9.75
  },
  {
   "cat": "crypto",
   "symbol": "SOLUSDT",
   "name": "SOL",
-  "price": 57.41,
-  "pct": -15.65
+  "price": 57.6,
+  "pct": -14.97
  },
  {
   "cat": "crypto",
   "symbol": "BNBUSDT",
   "name": "BNB",
-  "price": 438.0,
-  "pct": -15.06
+  "price": 440.68,
+  "pct": -13.11
  },
  {
   "cat": "crypto",
   "symbol": "XRPUSDT",
   "name": "XRP",
   "price": 0.74,
-  "pct": -12.7
+  "pct": -11.62
  }
 ]
