@@ -1,128 +1,401 @@
 [
  {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Nauticus Robotics, Inc. — 高管/董事变动",
+  "time": "2026-12-07",
+  "level": "🟡"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Atmus Filtration Technologies Inc. — 高管/董事变动",
+  "time": "2026-12-07",
+  "level": "🟡"
+ },
+ {
   "src": "HKEX",
   "market": "港股",
-  "title": "[UNISOUND] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-07 20:06",
+  "title": "[FREETECH] PROPOSED CHANGE OF AUDITOR AND NOTICE OF EXTRAORDINARY GENERAL MEETING (Change in Auditors subject to Shareholders' Approval)",
+  "time": "2026-12-07 20:10",
+  "level": "🟡"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[中科江南] 关于签署股份收购意向协议的公告",
+  "time": "2026-12-07 20:12",
+  "level": "🟡"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "CaliberCos Inc. — 8-K",
+  "time": "2026-12-07",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Bank First Corp — 8-K",
+  "time": "2026-12-07",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "BlossomHill Therapeutics, Inc. — 8-K",
+  "time": "2026-12-07",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "SPACE EXPLORATION TECHNOLOGIES CORP — 其他重大事件",
+  "time": "2026-12-07",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "PEDEVCO CORP — 8-K",
+  "time": "2026-12-07",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Boundless Bio, Inc. — 8-K",
+  "time": "2026-12-07",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "BOSTON SCIENTIFIC CORP — 其他重大事件",
+  "time": "2026-12-07",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "SM Energy Co — 8-K",
+  "time": "2026-12-07",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "BKV Corp — 8-K",
+  "time": "2026-12-07",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "MERIT MEDICAL SYSTEMS INC — 8-K",
+  "time": "2026-12-07",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "OPEN TEXT CORP — 8-K",
+  "time": "2026-12-07",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Relay Therapeutics, Inc. — 8-K",
+  "time": "2026-12-07",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Arxis, Inc. — 8-K",
+  "time": "2026-12-07",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Chicago Atlantic BDC, Inc. — 8-K",
+  "time": "2026-12-07",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Dianthus Therapeutics, Inc. /DE/ — 8-K",
+  "time": "2026-12-07",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "AZIO AI HOLDINGS, INC. — 8-K",
+  "time": "2026-12-07",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "NEWS CORP — 8-K",
+  "time": "2026-12-07",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Cable One, Inc. — 其他重大事件",
+  "time": "2026-12-07",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[CAOCAO INC] Next Day Disclosure Return (Share Buyback / Others)",
-  "time": "2026-12-07 20:03",
+  "title": "[ISP GLOBAL] COMPLETION OF PLACING OF NEW SHARES UNDER GENERAL MANDATE (Placing / Issue of Shares under a General Mandate)",
+  "time": "2026-12-07 20:36",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[MEDLIVE] VOLUNTARY ANNOUNCEMENT - STRATEGIC COOPERATION WITH HUXITREE (BEIJING) HEALTH TECHNOLOGY CO., LTD. (Other - Business Update)",
-  "time": "2026-12-07 20:01",
+  "title": "[KINDSTAR GLOBAL] Next Day Disclosure Returns (Share Buyback)",
+  "time": "2026-12-07 20:30",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[SMOORE INTL] GRANT OF AWARDED SHARES (Share Scheme)",
-  "time": "2026-12-07 20:01",
+  "title": "[E&P GLOBAL] INSIDE INFORMATION SUPPLEMENTAL ANNOUNCEMENT IN RELATION TO UPDATE ON LEGAL PROCEEDINGS CONCERNING RUSSIAN MINING LICENSES (Ins",
+  "time": "2026-12-07 20:26",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[SMOORE INTL] GRANT OF SHARE OPTIONS (Share Scheme)",
-  "time": "2026-12-07 20:00",
+  "title": "[FREETECH] Notification letter to registered shareholder and request form - Notice of publication of Circular dated 7 December 2026 and Prox",
+  "time": "2026-12-07 20:25",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[I-CONTROL] MONTHLY UPDATE ANNOUNCEMENT PURSUANT TO RULE 3.7 OF THE TAKEOVERS CODE (Announcement by Offeree Company under the Takeovers Code",
-  "time": "2026-12-07 19:59",
+  "title": "[MAJESTIC DRAGON] VOLUNTARY ANNOUNCEMENT - APPOINTMENT OF CHIEF INVESTMENT ADVISOR (Other - Miscellaneous)",
+  "time": "2026-12-07 20:24",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[MONGOL MINING] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-07 19:58",
+  "title": "[SICC] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-07 20:22",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[KUXIN] Announcement of Final Offer Price and Allotment Results (Allotment Results)",
-  "time": "2026-12-07 19:57",
+  "title": "[FREETECH] Notification letter to non-registered shareholder and request form - Notice of publication of Circular dated 7 December 2026 (Oth",
+  "time": "2026-12-07 20:22",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[JXR] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-07 19:55",
+  "title": "[HUAYAN ROBOTICS] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-07 20:21",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[RONSHINECHINA] VOLUNTARY ANNOUNCEMENT UNUSUAL SHARE PRICE AND TRADING VOLUME MOVEMENTS (Other - Miscellaneous)",
-  "time": "2026-12-07 19:49",
+  "title": "[CSOP VIETNAM30] 3004 NEWS",
+  "time": "2026-12-07 20:20",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[AIRDOC-B] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-07 19:47",
+  "title": "[HUAYUEXPRESSWAY] LIST OF DIRECTORS AND THEIR ROLES AND FUNCTIONS (List of Directors and their Role and Function)",
+  "time": "2026-12-07 20:20",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[SCHOLAR EDU] VOLUNTARY ANNOUNCEMENT - SHARE PURCHASE PURSUANT TO SHARE AWARD SCHEME (Other - Miscellaneous)",
-  "time": "2026-12-07 19:46",
+  "title": "[CSOP MSCI A 50] 3003 NEWS",
+  "time": "2026-12-07 20:19",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[TOP EDUCATION] LIST OF DIRECTORS AND THEIR ROLES AND FUNCTIONS (List of Directors and their Role and Function)",
-  "time": "2026-12-07 19:46",
+  "title": "[HUAYUEXPRESSWAY] (1) RESIGNATION OF EXECUTIVE DIRECTOR AND CHANGE IN COMPOSITION OF THE NOMINATION COMMITTEE; AND (2) NON-COMPLIANCE WITH T",
+  "time": "2026-12-07 20:19",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[TOP EDUCATION] (1) RESIGNATION OF INDEPENDENT NON-EXECUTIVE DIRECTOR (2) APPOINTMENT OF DIRECTORS (3) CHANGE IN COMPOSITION OF BOARD COMMIT",
-  "time": "2026-12-07 19:43",
+  "title": "[FL2 CSOP HSI XL2CSOPHSTECH FL2 CSOP NIKKEI FL2 CSOP HSCEI FI CSOP HSI FI2 CSOP HSI FI2 CSOP NIKKEI XI2CSOPHSTECH FI2 CSOP HSCEI XLQCSOPKIOX",
+  "time": "2026-12-07 20:19",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[LEE'S PHARM] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-07 19:39",
+  "title": "[CSOP HSBIOTECH] 3174 NEWS",
+  "time": "2026-12-07 20:18",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CSOP STAR 50] 3109 NEWS",
+  "time": "2026-12-07 20:18",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[FREETECH] PROXY FORM FOR EXTRAORDINARY GENERAL MEETING",
+  "time": "2026-12-07 20:17",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CSOP CSI PV] 3134 NEWS",
+  "time": "2026-12-07 20:17",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[FG HS HIGHDIV FG HS HIGHDIV-U FG HS HIGHDIV-R] Summary Information(3031,83031,9031)",
+  "time": "2026-12-07 20:15",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[XL2CSOPCSI300] 7233 NEWS",
+  "time": "2026-12-07 20:15",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[EFUNDMSCIA50 EFUND LIQUOR EFUNDMSCIA50-R EFUND LIQUOR-R] 83111, 3111, 83189, 3189 Information",
+  "time": "2026-12-07 20:14",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[FREETECH] NOTICE OF EXTRAORDINARY GENERAL MEETING (Notice of EGM/SGM)",
+  "time": "2026-12-07 20:14",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[PHILLIP HKNEWEQ] Summary Information",
+  "time": "2026-12-07 20:13",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[MOMENTA-W] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-07 20:12",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[FB SSH HIGH DIV] Summary Information",
+  "time": "2026-12-07 20:12",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[EACON] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-07 20:11",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[FB TW SEMICON] Summary Information (3076)",
+  "time": "2026-12-07 20:11",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[康平科技] 关于使用部分闲置募集资金进行现金管理的进展公告",
-  "time": "2026-12-07 20:02",
+  "title": "[百邦科技] 南京证券股份有限公司关于北京百华悦邦科技股份有限公司2026年度向特定对象发行股票之发行保荐书",
+  "time": "2026-12-07 20:22",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[*ST泉为] 关于控股股东的一致行动人所持公司部分股份拟被司法拍卖的提示性公告",
-  "time": "2026-12-07 20:02",
+  "title": "[百邦科技] 北京百华悦邦科技股份有限公司2026年度向特定对象发行股票募集说明书（注册稿）",
+  "time": "2026-12-07 20:22",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[先导智能] H股公告-翌日披露报表",
-  "time": "2026-12-07 19:58",
+  "title": "[百邦科技] 国浩律师（南京）事务所关于北京百华悦邦科技股份有限公司2026年度向特定对象发行股票之法律意见书",
+  "time": "2026-12-07 20:22",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[百邦科技] 关于向特定对象发行股票提交募集说明书（注册稿）等相关文件更新的提示性公告",
+  "time": "2026-12-07 20:22",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[百邦科技] 南京证券股份有限公司关于北京百华悦邦科技股份有限公司2026年度向特定对象发行股票之上市保荐书",
+  "time": "2026-12-07 20:20",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[苏州天脉] 北京国枫律师事务所关于苏州天脉导热科技股份有限公司2026年第四次临时股东会的法律意见书",
+  "time": "2026-12-07 20:20",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[*ST赛为] 关于控股股东、实际控制人所持部分公司股份被司法强制执行的提示性公告",
+  "time": "2026-12-07 20:20",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[苏州天脉] 2026年第四次临时股东会决议公告",
+  "time": "2026-12-07 20:18",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[中船汉光] 关于控股股东股权结构变更的提示性公告",
+  "time": "2026-12-07 20:12",
   "level": "🟢"
  }
 ]
