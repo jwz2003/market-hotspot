@@ -24,8 +24,8 @@
   "cat": "index",
   "symbol": "^HSI",
   "name": "恒生指数",
-  "price": 22340.97,
-  "pct": 0.31
+  "price": 22358.44,
+  "pct": 0.39
  },
  {
   "cat": "index",
@@ -53,42 +53,49 @@
   "symbol": "^VIX",
   "name": "VIX恐慌",
   "price": 21.67,
-  "pct": 17.39
+  "pct": 0.0
  },
  {
   "cat": "commodity",
   "symbol": "GC=F",
   "name": "黄金",
-  "price": 3792.8,
-  "pct": 0.25
+  "price": 3791.6,
+  "pct": 0.22
  },
  {
   "cat": "commodity",
   "symbol": "SI=F",
   "name": "白银",
-  "price": 45.97,
-  "pct": -0.34
+  "price": 45.94,
+  "pct": -0.4
  },
  {
   "cat": "commodity",
   "symbol": "CL=F",
   "name": "WTI原油",
-  "price": 84.35,
-  "pct": 1.44
+  "price": 84.46,
+  "pct": 1.57
  },
  {
   "cat": "commodity",
   "symbol": "HG=F",
   "name": "铜",
   "price": 5.6,
-  "pct": -0.95
+  "pct": -1.0
  },
  {
   "cat": "commodity",
   "symbol": "NG=F",
   "name": "天然气",
-  "price": 3.49,
-  "pct": -2.62
+  "price": 3.5,
+  "pct": -2.48
+ },
+ {
+  "cat": "forex",
+  "symbol": "DX-Y.NYB",
+  "name": "美元指数",
+  "price": 104.93,
+  "pct": 0.03
  },
  {
   "cat": "forex",
@@ -101,49 +108,49 @@
   "cat": "forex",
   "symbol": "USDJPY=X",
   "name": "美元日元",
-  "price": 160.67,
-  "pct": -0.02
+  "price": 160.63,
+  "pct": -0.05
  },
  {
   "cat": "forex",
   "symbol": "EURUSD=X",
   "name": "欧元美元",
   "price": 1.08,
-  "pct": 0.02
+  "pct": 0.1
  },
  {
   "cat": "crypto",
   "symbol": "BTCUSDT",
   "name": "BTC",
-  "price": 48210.61,
-  "pct": 9.79
+  "price": 48068.41,
+  "pct": 9.42
  },
  {
   "cat": "crypto",
   "symbol": "ETHUSDT",
   "name": "ETH",
-  "price": 1492.84,
-  "pct": 6.98
+  "price": 1497.33,
+  "pct": 6.95
  },
  {
   "cat": "crypto",
   "symbol": "SOLUSDT",
   "name": "SOL",
-  "price": 62.02,
-  "pct": 5.37
+  "price": 61.96,
+  "pct": 4.7
  },
  {
   "cat": "crypto",
   "symbol": "BNBUSDT",
   "name": "BNB",
-  "price": 464.09,
-  "pct": 5.87
+  "price": 464.02,
+  "pct": 5.61
  },
  {
   "cat": "crypto",
   "symbol": "XRPUSDT",
   "name": "XRP",
   "price": 0.79,
-  "pct": 6.25
+  "pct": 5.79
  }
 ]
