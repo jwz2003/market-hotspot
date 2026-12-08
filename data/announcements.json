@@ -1,198 +1,289 @@
 [
  {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[AIRDOC-B] (1) ELECTION OF THE THIRD SESSION OF BOARD OF DIRECTORS AND BOARD OF SUPERVISORS AND (2) NOTICE OF 2026 FIRST EXTRAORDINARY GENER",
-  "time": "2026-12-08 20:48",
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Newbury Street II Acquisition Corp — 8-K",
+  "time": "2026-12-08",
   "level": "🟡"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[COUNTRY GARDEN] OVERSEAS REGULATORY ANNOUNCEMENT (Overseas Regulatory Announcement - Other)",
-  "time": "2026-12-08 21:03",
+  "title": "[TRANSSION] PROPOSED ALIGNMENT IN THE PREPARATION OF FINANCIAL REPORTS IN ACCORDANCE WITH THE CHINA ACCOUNTING STANDARDS FOR BUSINESS ENTERP",
+  "time": "2026-12-08 21:34",
+  "level": "🟡"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[EDIANYUN] NEXT DAY DISCLOSURE RETURN (Share Buyback / Others)",
+  "time": "2026-12-08 21:22",
+  "level": "🟡"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[SMC ELECTRIC] (1) PROPOSED CHANGE OF AUDITOR, (2) PROPOSED CHANGE OF COMPANY NAME, (3) PROPOSED AMENDMENT OF MEMORANDUM AND ARTICLES OF ASS",
+  "time": "2026-12-08 21:21",
+  "level": "🟡"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Moleculin Biotech, Inc. — 8-K",
+  "time": "2026-12-08",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "FibroBiologics, Inc. — 8-K",
+  "time": "2026-12-08",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Vera Bradley, Inc. — 8-K",
+  "time": "2026-12-08",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "SCI Engineered Materials, Inc. — 8-K",
+  "time": "2026-12-08",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "bioAffinity Technologies, Inc. — 8-K",
+  "time": "2026-12-08",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Blink Energy Co. — 其他重大事件",
+  "time": "2026-12-08",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "M2i Global, Inc. — 8-K",
+  "time": "2026-12-08",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "ACNB CORP — 8-K",
+  "time": "2026-12-08",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Weatherford International Corp — RegFD披露",
+  "time": "2026-12-08",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "LPL Financial Holdings Inc. — 8-K",
+  "time": "2026-12-08",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "KULR Technology Group, Inc. — 8-K",
+  "time": "2026-12-08",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Stewards, Inc. — 8-K",
+  "time": "2026-12-08",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "GENUINE PARTS CO — 8-K",
+  "time": "2026-12-08",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Academy Sports & Outdoors, Inc. — 8-K",
+  "time": "2026-12-08",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Yext, Inc. — 8-K",
+  "time": "2026-12-08",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Gossamer Bio, Inc. — 3.02",
+  "time": "2026-12-08",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Apyx Medical Corp — 8-K",
+  "time": "2026-12-08",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Outdoor Holding Co — 8-K",
+  "time": "2026-12-08",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Jasper Therapeutics, Inc. — 8-K",
+  "time": "2026-12-08",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[PHILLIP HKNEWEQ] Summary Information",
-  "time": "2026-12-08 21:00",
+  "title": "[HS FCI50 ETF] HS FCI50 ETF <02838> INFORMATION",
+  "time": "2026-12-08 21:35",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[ASIAPAC FIN INV] Next Day Disclosure Return (Others)",
-  "time": "2026-12-08 20:59",
+  "title": "[CSOP GOLD CSOP A500 CSOP HK EQUITY CSOP AP REITS] 3443, 3101, 3030, 3447 NEWS",
+  "time": "2026-12-08 21:35",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[EFUNDMSCIA50 EFUND LIQUOR EFUNDMSCIA50-R EFUND LIQUOR-R] 83111, 3111, 83189, 3189 Information",
-  "time": "2026-12-08 20:59",
+  "title": "[HSCEI ETF HSCEI ETF-R] HANG SENG CHINA ENTERPRISES INDEX ETF <02828> INFORMATION",
+  "time": "2026-12-08 21:34",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[DSBJ] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
-  "time": "2026-12-08 20:57",
+  "title": "[CSOP A50 ETF X CSOPCSI500 CSOP HS TECH X CSOPCHINEXT CSOP NIKKEI225 CSOP CSI 5G CSOP HKCNCON] 3005, 3033, 3153, 3432, 3193, 2822, 3147 NEWS",
+  "time": "2026-12-08 21:33",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[FB SSH HIGH DIV] Summary Information",
-  "time": "2026-12-08 20:56",
+  "title": "[SPT ENERGY] DISCLOSEABLE TRANSACTION FINANCE LEASE ARRANGEMENT (Discloseable Transaction)",
+  "time": "2026-12-08 21:32",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[TIANYU SEMI] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-08 20:53",
+  "title": "[METIS TECHBIO-P] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-08 21:31",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[MTT GROUP] VOLUNTARY ANNOUNCEMENT - ON-MARKET SHARE REPURCHASE (Other - Miscellaneous)",
-  "time": "2026-12-08 20:52",
+  "title": "[TRACKER FUND TRACKER FUND-R] Summary Information",
+  "time": "2026-12-08 21:31",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[EFUND MPF CN A] 3509 NEWS",
-  "time": "2026-12-08 20:51",
+  "title": "[TRANSSION] (1) PROPOSED ADOPTION OF THE 2026 H SHARE INCENTIVE SCHEME; AND (2) PROPOSED ADOPTION OF THE 2026 A SHARE RESTRICTED SHARE INCEN",
+  "time": "2026-12-08 21:28",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[ESWIN COMPUTING] CHANGE OF BOARD SECRETARY AND JOINT COMPANY SECRETARY AND APPLICATION FOR WAIVER FROM STRICT COMPLIANCE WITH RULES 3.28 AN",
-  "time": "2026-12-08 20:50",
+  "title": "[ICBCCSOP CGPB] 3199 NEWS",
+  "time": "2026-12-08 21:26",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[CIG] PROPOSED CHANGE IN USE OF PROCEEDS FROM THE H SHARE OFFERING; PROPOSED REGISTRATION AND ISSUANCE OF MEDIUM-TERM NOTES; PROPOSED DISPOS",
-  "time": "2026-12-08 20:50",
+  "title": "[SHUANGDENG] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-08 21:24",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[AIRDOC-B] Form of Proxy for use at the 2026 First Extraordinary General Meeting to be held on 29 December 2026",
-  "time": "2026-12-08 20:50",
+  "title": "[SMC ELECTRIC] Notification Letter to Non-registered Shareholders - Notice of Publication of Circular, Notice of Meeting & Proxy Form (Other",
+  "time": "2026-12-08 21:24",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[CIG] NOTICE OF THE 2026 FIRST EXTRAORDINARY GENERAL MEETING (Notice of EGM/SGM / Closure of Books or Change of Book Closure Period)",
-  "time": "2026-12-08 20:49",
+  "title": "[SMC ELECTRIC] Notification Letter to Registered Shareholders - Notice of Publication of Circular, Notice of Meeting & Proxy Form (Other)",
+  "time": "2026-12-08 21:24",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[AIRDOC-B] NOTICE OF THE EXTRAORDINARY GENERAL MEETING (Notice of EGM/SGM / Closure of Books or Change of Book Closure Period)",
-  "time": "2026-12-08 20:49",
+  "title": "[REALWAY CAPITAL] JOINT ANNOUNCEMENT (1) COMPLETION OF SHARE PURCHASE AGREEMENTS; THE SHARE SUBSCRIPTION UNDER SPECIFIC MANDATE AND THE PLAC",
+  "time": "2026-12-08 21:23",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[EFUND MPF HK] 3579 NEWS",
-  "time": "2026-12-08 20:49",
+  "title": "[SMC ELECTRIC] Proxy Form for the Extraordinary General Meeting to be held on 28 December 2026",
+  "time": "2026-12-08 21:23",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[JXR] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-08 20:49",
+  "title": "[SMC ELECTRIC] NOTICE OF EXTRAORDINARY GENERAL MEETING (Notice of EGM/SGM / Closure of Books or Change of Book Closure Period)",
+  "time": "2026-12-08 21:22",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[ESWIN COMPUTING] CHANGE OF SUPERVISORS (Change in Supervisors)",
-  "time": "2026-12-08 20:48",
+  "title": "[CIMC ENRIC] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-08 21:17",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[EFUND HKEX TECH] 3456 NEWS",
-  "time": "2026-12-08 20:47",
+  "title": "[ZYLOXTB] DISCLOSEABLE TRANSACTION IN RELATION TO THE PROPOSED FURTHER ACQUISITIONS OF EQUITY INTERESTS IN THE TARGET COMPANY (Discloseable ",
+  "time": "2026-12-08 21:14",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[MS CONCEPT] DISCLOSEABLE TRANSACTION IN RELATION TO THE LEASE RENEWAL OF THE PREMISES IN RESPECT OF EXISTING RESTAURANTS (Discloseable Tran",
-  "time": "2026-12-08 20:46",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[ASIARAY] DISCLOSEABLE TRANSACTION IN RELATION TO ADVERTISING MEDIA CONCESSION RIGHTS FOR NEW HUANGGANG PORT BUILDING (Discloseable Transact",
-  "time": "2026-12-08 20:44",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[SIGENERGY] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-08 20:44",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[ESWIN COMPUTING] NOTICE OF EXTRAORDINARY GENERAL MEETING (Notice of EGM/SGM / Closure of Books or Change of Book Closure Period)",
-  "time": "2026-12-08 20:42",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[GIANT BIOGENE] VOLUNTARY ANNOUNCEMENT PURCHASE OF SHARES OF THE COMPANY BY A DIRECTOR OF THE COMPANY (Other - Miscellaneous)",
-  "time": "2026-12-08 20:41",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[ESWIN COMPUTING] FORM OF PROXY FOR THE 2026 FIRST EXTRAORDINARY GENERAL MEETING TO BE HELD ON WEDNESDAY, DECEMBER 30, 2026",
-  "time": "2026-12-08 20:40",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[ESWIN COMPUTING] PROPOSED APPOINTMENTS OF SUPERVISORS AND NOTICE OF EXTRAORDINARY GENERAL MEETING (Other)",
-  "time": "2026-12-08 20:39",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[FB TW SEMICON] Summary Information (3076)",
-  "time": "2026-12-08 20:37",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[天健集团] 关于取消发行“深圳市天健（集团）股份有限公司2026年面向专业投资者公开发行可续期公司债券（第二期）”的公告",
-  "time": "2026-12-08 20:52",
+  "title": "[HIPINE] VOLUNTARY ANNOUNCEMENT UNUSUAL SHARE PRICE AND TRADING VOLUME MOVEMENTS (Unusual Price/Turnover Movements - Standard or Super)",
+  "time": "2026-12-08 21:07",
   "level": "🟢"
  }
 ]
