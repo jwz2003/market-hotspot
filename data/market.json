@@ -24,8 +24,8 @@
   "cat": "index",
   "symbol": "^HSI",
   "name": "恒生指数",
-  "price": 22594.01,
-  "pct": 1.08
+  "price": 22565.52,
+  "pct": 0.96
  },
  {
   "cat": "index",
@@ -53,49 +53,49 @@
   "symbol": "^VIX",
   "name": "VIX恐慌",
   "price": 23.26,
-  "pct": 7.34
+  "pct": 0.0
  },
  {
   "cat": "commodity",
   "symbol": "GC=F",
   "name": "黄金",
-  "price": 3812.1,
-  "pct": 0.72
+  "price": 3800.2,
+  "pct": 0.41
  },
  {
   "cat": "commodity",
   "symbol": "SI=F",
   "name": "白银",
-  "price": 46.01,
-  "pct": 2.09
+  "price": 45.8,
+  "pct": 1.63
  },
  {
   "cat": "commodity",
   "symbol": "CL=F",
   "name": "WTI原油",
-  "price": 81.16,
-  "pct": -0.53
+  "price": 82.07,
+  "pct": 0.59
  },
  {
   "cat": "commodity",
   "symbol": "HG=F",
   "name": "铜",
   "price": 5.63,
-  "pct": 1.51
+  "pct": 1.47
  },
  {
   "cat": "commodity",
   "symbol": "NG=F",
   "name": "天然气",
-  "price": 3.54,
-  "pct": 1.93
+  "price": 3.56,
+  "pct": 2.42
  },
  {
   "cat": "forex",
   "symbol": "DX-Y.NYB",
   "name": "美元指数",
-  "price": 104.64,
-  "pct": -0.01
+  "price": 104.72,
+  "pct": 0.07
  },
  {
   "cat": "forex",
@@ -108,49 +108,49 @@
   "cat": "forex",
   "symbol": "USDJPY=X",
   "name": "美元日元",
-  "price": 160.44,
-  "pct": 0.08
+  "price": 160.51,
+  "pct": 0.12
  },
  {
   "cat": "forex",
   "symbol": "EURUSD=X",
   "name": "欧元美元",
   "price": 1.09,
-  "pct": 0.03
+  "pct": -0.08
  },
  {
   "cat": "crypto",
   "symbol": "BTCUSDT",
   "name": "BTC",
-  "price": 47547.8,
-  "pct": -1.48
+  "price": 47619.49,
+  "pct": -0.93
  },
  {
   "cat": "crypto",
   "symbol": "ETHUSDT",
   "name": "ETH",
-  "price": 1439.19,
-  "pct": -3.63
+  "price": 1442.77,
+  "pct": -3.64
  },
  {
   "cat": "crypto",
   "symbol": "SOLUSDT",
   "name": "SOL",
-  "price": 59.45,
-  "pct": -4.17
+  "price": 59.57,
+  "pct": -3.87
  },
  {
   "cat": "crypto",
   "symbol": "BNBUSDT",
   "name": "BNB",
-  "price": 450.0,
-  "pct": -3.1
+  "price": 450.01,
+  "pct": -3.02
  },
  {
   "cat": "crypto",
   "symbol": "XRPUSDT",
   "name": "XRP",
   "price": 0.79,
-  "pct": -0.33
+  "pct": -0.04
  }
 ]
