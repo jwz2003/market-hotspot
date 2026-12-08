@@ -24,22 +24,22 @@
   "cat": "index",
   "symbol": "^HSI",
   "name": "恒生指数",
-  "price": 22579.36,
-  "pct": 1.02
+  "price": 22594.01,
+  "pct": 1.08
  },
  {
   "cat": "index",
   "symbol": "000001.SS",
   "name": "上证指数",
-  "price": 3640.3,
-  "pct": 1.1
+  "price": 3639.59,
+  "pct": 1.08
  },
  {
   "cat": "index",
   "symbol": "399001.SZ",
   "name": "深证成指",
-  "price": 10760.15,
-  "pct": 1.52
+  "price": 10768.18,
+  "pct": 1.59
  },
  {
   "cat": "index",
@@ -59,7 +59,7 @@
   "cat": "commodity",
   "symbol": "GC=F",
   "name": "黄金",
-  "price": 3812.2,
+  "price": 3812.1,
   "pct": 0.72
  },
  {
@@ -73,78 +73,78 @@
   "cat": "commodity",
   "symbol": "CL=F",
   "name": "WTI原油",
-  "price": 81.13,
-  "pct": -0.56
+  "price": 81.16,
+  "pct": -0.53
  },
  {
   "cat": "commodity",
   "symbol": "HG=F",
   "name": "铜",
-  "price": 5.62,
-  "pct": 1.33
+  "price": 5.63,
+  "pct": 1.51
  },
  {
   "cat": "commodity",
   "symbol": "NG=F",
   "name": "天然气",
-  "price": 3.53,
-  "pct": 1.55
+  "price": 3.54,
+  "pct": 1.93
  },
  {
   "cat": "forex",
   "symbol": "DX-Y.NYB",
   "name": "美元指数",
-  "price": 104.67,
-  "pct": 0.03
+  "price": 104.64,
+  "pct": -0.01
  },
  {
   "cat": "forex",
   "symbol": "USDCNH=X",
   "name": "离岸人民币",
   "price": 6.67,
-  "pct": 0.11
+  "pct": 0.1
  },
  {
   "cat": "forex",
   "symbol": "USDJPY=X",
   "name": "美元日元",
-  "price": 160.41,
-  "pct": 0.06
+  "price": 160.44,
+  "pct": 0.08
  },
  {
   "cat": "forex",
   "symbol": "EURUSD=X",
   "name": "欧元美元",
   "price": 1.09,
-  "pct": 0.04
+  "pct": 0.03
  },
  {
   "cat": "crypto",
   "symbol": "BTCUSDT",
   "name": "BTC",
-  "price": 47591.89,
-  "pct": -1.51
+  "price": 47547.8,
+  "pct": -1.48
  },
  {
   "cat": "crypto",
   "symbol": "ETHUSDT",
   "name": "ETH",
-  "price": 1448.97,
-  "pct": -3.22
+  "price": 1439.19,
+  "pct": -3.63
  },
  {
   "cat": "crypto",
   "symbol": "SOLUSDT",
   "name": "SOL",
-  "price": 59.73,
-  "pct": -3.91
+  "price": 59.45,
+  "pct": -4.17
  },
  {
   "cat": "crypto",
   "symbol": "BNBUSDT",
   "name": "BNB",
-  "price": 450.44,
-  "pct": -3.37
+  "price": 450.0,
+  "pct": -3.1
  },
  {
   "cat": "crypto",
