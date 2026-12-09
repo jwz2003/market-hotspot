@@ -52,105 +52,105 @@
   "cat": "index",
   "symbol": "^VIX",
   "name": "VIX恐慌",
-  "price": 22.64,
-  "pct": 3.71
+  "price": 22.71,
+  "pct": 4.03
  },
  {
   "cat": "commodity",
   "symbol": "GC=F",
   "name": "黄金",
-  "price": 3801.6,
-  "pct": 0.12
+  "price": 3803.2,
+  "pct": 0.16
  },
  {
   "cat": "commodity",
   "symbol": "SI=F",
   "name": "白银",
-  "price": 45.34,
-  "pct": -0.04
+  "price": 45.35,
+  "pct": 0.01
  },
  {
   "cat": "commodity",
   "symbol": "CL=F",
   "name": "WTI原油",
-  "price": 82.18,
-  "pct": -0.13
+  "price": 82.38,
+  "pct": 0.11
  },
  {
   "cat": "commodity",
   "symbol": "HG=F",
   "name": "铜",
   "price": 5.62,
-  "pct": 0.66
+  "pct": 0.71
  },
  {
   "cat": "commodity",
   "symbol": "NG=F",
   "name": "天然气",
-  "price": 3.55,
-  "pct": -1.55
+  "price": 3.56,
+  "pct": -1.27
  },
  {
   "cat": "forex",
   "symbol": "DX-Y.NYB",
   "name": "美元指数",
-  "price": 104.8,
-  "pct": 0.06
+  "price": 104.72,
+  "pct": -0.02
  },
  {
   "cat": "forex",
   "symbol": "USDCNH=X",
   "name": "离岸人民币",
   "price": 6.68,
-  "pct": 0.05
+  "pct": 0.04
  },
  {
   "cat": "forex",
   "symbol": "USDJPY=X",
   "name": "美元日元",
-  "price": 161.3,
-  "pct": 0.37
+  "price": 161.24,
+  "pct": 0.33
  },
  {
   "cat": "forex",
   "symbol": "EURUSD=X",
   "name": "欧元美元",
   "price": 1.09,
-  "pct": -0.01
+  "pct": 0.08
  },
  {
   "cat": "crypto",
   "symbol": "BTCUSDT",
   "name": "BTC",
-  "price": 48713.52,
-  "pct": 1.65
+  "price": 48585.51,
+  "pct": 1.67
  },
  {
   "cat": "crypto",
   "symbol": "ETHUSDT",
   "name": "ETH",
-  "price": 1447.33,
-  "pct": -1.11
+  "price": 1441.38,
+  "pct": -0.94
  },
  {
   "cat": "crypto",
   "symbol": "SOLUSDT",
   "name": "SOL",
-  "price": 60.85,
-  "pct": 0.65
+  "price": 60.66,
+  "pct": 0.61
  },
  {
   "cat": "crypto",
   "symbol": "BNBUSDT",
   "name": "BNB",
-  "price": 449.24,
-  "pct": -0.25
+  "price": 450.12,
+  "pct": 0.11
  },
  {
   "cat": "crypto",
   "symbol": "XRPUSDT",
   "name": "XRP",
   "price": 0.8,
-  "pct": -0.5
+  "pct": -0.53
  }
 ]
