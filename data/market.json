@@ -3,22 +3,22 @@
   "cat": "index",
   "symbol": "^GSPC",
   "name": "标普500",
-  "price": 7276.87,
-  "pct": 0.27
+  "price": 7258.49,
+  "pct": 0.02
  },
  {
   "cat": "index",
   "symbol": "^IXIC",
   "name": "纳斯达克",
-  "price": 24114.34,
-  "pct": 0.37
+  "price": 24057.06,
+  "pct": 0.13
  },
  {
   "cat": "index",
   "symbol": "^DJI",
   "name": "道琼斯",
-  "price": 50850.96,
-  "pct": 0.22
+  "price": 50742.51,
+  "pct": 0.01
  },
  {
   "cat": "index",
@@ -45,112 +45,112 @@
   "cat": "index",
   "symbol": "^SOX",
   "name": "费城半导体",
-  "price": 9159.64,
-  "pct": 2.53
+  "price": 9147.64,
+  "pct": 2.39
  },
  {
   "cat": "index",
   "symbol": "^VIX",
   "name": "VIX恐慌",
-  "price": 20.83,
-  "pct": -4.58
+  "price": 21.12,
+  "pct": -3.25
  },
  {
   "cat": "commodity",
   "symbol": "GC=F",
   "name": "黄金",
-  "price": 3816.8,
-  "pct": 0.52
+  "price": 3828.1,
+  "pct": 0.82
  },
  {
   "cat": "commodity",
   "symbol": "SI=F",
   "name": "白银",
-  "price": 46.2,
-  "pct": 1.86
+  "price": 46.33,
+  "pct": 2.15
  },
  {
   "cat": "commodity",
   "symbol": "CL=F",
   "name": "WTI原油",
-  "price": 83.19,
-  "pct": 1.09
+  "price": 83.0,
+  "pct": 0.86
  },
  {
   "cat": "commodity",
   "symbol": "HG=F",
   "name": "铜",
-  "price": 5.68,
-  "pct": 1.73
+  "price": 5.67,
+  "pct": 1.66
  },
  {
   "cat": "commodity",
   "symbol": "NG=F",
   "name": "天然气",
-  "price": 3.65,
-  "pct": 1.19
+  "price": 3.62,
+  "pct": 0.5
  },
  {
   "cat": "forex",
   "symbol": "DX-Y.NYB",
   "name": "美元指数",
-  "price": 104.7,
-  "pct": -0.04
+  "price": 104.59,
+  "pct": -0.15
  },
  {
   "cat": "forex",
   "symbol": "USDCNH=X",
   "name": "离岸人民币",
   "price": 6.68,
-  "pct": 0.04
+  "pct": 0.02
  },
  {
   "cat": "forex",
   "symbol": "USDJPY=X",
   "name": "美元日元",
-  "price": 161.21,
-  "pct": 0.32
+  "price": 161.13,
+  "pct": 0.26
  },
  {
   "cat": "forex",
   "symbol": "EURUSD=X",
   "name": "欧元美元",
   "price": 1.09,
-  "pct": 0.17
+  "pct": 0.2
  },
  {
   "cat": "crypto",
   "symbol": "BTCUSDT",
   "name": "BTC",
-  "price": 50638.75,
-  "pct": 8.05
+  "price": 50770.45,
+  "pct": 8.94
  },
  {
   "cat": "crypto",
   "symbol": "ETHUSDT",
   "name": "ETH",
-  "price": 1528.64,
-  "pct": 7.5
+  "price": 1536.72,
+  "pct": 8.61
  },
  {
   "cat": "crypto",
   "symbol": "SOLUSDT",
   "name": "SOL",
-  "price": 62.91,
-  "pct": 6.23
+  "price": 62.76,
+  "pct": 6.74
  },
  {
   "cat": "crypto",
   "symbol": "BNBUSDT",
   "name": "BNB",
-  "price": 463.86,
-  "pct": 5.14
+  "price": 465.73,
+  "pct": 6.19
  },
  {
   "cat": "crypto",
   "symbol": "XRPUSDT",
   "name": "XRP",
   "price": 0.83,
-  "pct": 4.67
+  "pct": 5.44
  }
 ]
