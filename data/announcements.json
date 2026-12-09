@@ -1,156 +1,282 @@
 [
  {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[ABC] ANNOUNCEMENT ON THE APPROVAL FOR REGISTRATION BY THE CHINA SECURITIES REGULATORY COMMISSION FOR THE APPLICATION FOR ISSUANCE OF A SHAR",
-  "time": "2026-12-09 21:00",
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Constellation Acquisition Corp I — 8-K",
+  "time": "2026-12-09",
+  "level": "🟡"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "InterDigital, Inc. — 高管/董事变动",
+  "time": "2026-12-09",
+  "level": "🟡"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "ARMSTRONG WORLD INDUSTRIES INC — 高管/董事变动",
+  "time": "2026-12-09",
   "level": "🟡"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[EDIANYUN] NEXT DAY DISCLOSURE RETURN (Share Buyback)",
-  "time": "2026-12-09 20:53",
+  "title": "[ICBC] Announcement on Approval for Registration by the China Securities Regulatory Commission for the Application for Issuance of A Shares ",
+  "time": "2026-12-09 21:32",
   "level": "🟡"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[ZHAOJIN MINING] PROPOSED APPOINTMENT OF EXECUTIVE DIRECTOR AND MAJOR TRANSACTIONS AND CONTINUING CONNECTED TRANSACTIONS RENEWAL OF FINANCIA",
-  "time": "2026-12-09 20:43",
+  "title": "[PICC GROUP] ANNOUNCEMENT ON THE APPROVAL OF REGISTRATION BY THE CHINA SECURITIES REGULATORY COMMISSION OF THE APPLICATION FOR THE ISSUANCE ",
+  "time": "2026-12-09 21:16",
   "level": "🟡"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[CN HEALTH TECH] INSIDE INFORMATION (I) DELAY IN PUBLICATION OF ANNUAL RESULTS; (II) POSTPONEMENT OF BOARD MEETING; AND (III) SUSPENSION OF ",
+  "title": "[WEIGAO GROUP] NEXT DAY DISCLOSURE RETURN - SHARE BUYBACK (Share Buyback)",
   "time": "2026-12-09 21:07",
+  "level": "🟡"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Latham Group, Inc. — 8-K",
+  "time": "2026-12-09",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "FARADAY FUTURE INTELLIGENT ELECTRIC INC. — 8-K",
+  "time": "2026-12-09",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Microbot Medical Inc. — 8-K",
+  "time": "2026-12-09",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Soluna Holdings, Inc — 8-K",
+  "time": "2026-12-09",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Virtu Financial, Inc. — 8-K",
+  "time": "2026-12-09",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Perma-Pipe International Holdings, Inc. — 8-K",
+  "time": "2026-12-09",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Immunovant, Inc. — 8-K",
+  "time": "2026-12-09",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "GENUINE PARTS CO — 8-K",
+  "time": "2026-12-09",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "United KSK Corp — 8-K",
+  "time": "2026-12-09",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "InnovAge Holding Corp. — 8-K",
+  "time": "2026-12-09",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Evolution Metals & Technologies Corp. — 8-K",
+  "time": "2026-12-09",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Clywedog Therapeutics Holdings, Inc. — 8-K",
+  "time": "2026-12-09",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "LESAKA TECHNOLOGIES INC — 8-K",
+  "time": "2026-12-09",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Bambusa Therapeutics, Inc. — 8-K",
+  "time": "2026-12-09",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "ACACIA RESEARCH CORP — 其他重大事件",
+  "time": "2026-12-09",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "CAMPBELL'S Co — 8-K",
+  "time": "2026-12-09",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "MARRIOTT VACATIONS WORLDWIDE Corp — 8-K",
+  "time": "2026-12-09",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[ABC] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Issue of Securities and Related Matters)",
-  "time": "2026-12-09 21:04",
+  "title": "[GRCB] Terms of Reference of the Nomination and Remuneration Committee of the Board of Directors (Terms of Reference of the Nomination Commi",
+  "time": "2026-12-09 21:36",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[EFUND MPF CN A] 3509 NEWS",
-  "time": "2026-12-09 21:00",
+  "title": "[CSOP A50 ETF X CSOPCSI500 CSOP HS TECH X CSOPCHINEXT CSOP NIKKEI225 CSOP CSI 5G CSOP HKCNCON] 3005, 3033, 3153, 3432, 3193, 2822, 3147 NEWS",
+  "time": "2026-12-09 21:35",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[EFUND HKEX TECH] 3456 NEWS",
-  "time": "2026-12-09 20:58",
+  "title": "[TONGCHENGTRAVEL] CONTINUING CONNECTED TRANSACTIONS - (1) RENEWAL OF EXISTING CCT AGREEMENTS, (2) ENTERING INTO THE 2026 TENCENT TRAVELLING ",
+  "time": "2026-12-09 21:34",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[IMMUNOTECH-B] ANNOUNCEMENT THIRD SUPPLEMENTAL AGREEMENT IN RELATION TO PLACING OF NEW SHARES UNDER THE GENERAL MANDATE (Placing / Issue of ",
-  "time": "2026-12-09 20:57",
+  "title": "[XI2CSOPSMSN XL2CSOPHYNIX XL2CSOPSMSN] 7747, 7347,7709 NEWS",
+  "time": "2026-12-09 21:33",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[ZHAOJIN MINING] Documents on Display",
-  "time": "2026-12-09 20:54",
+  "title": "[MABWELL-B] VOLUNTARY ANNOUNCEMENT REGARDING THE ORAL PRESENTATION OF CLINICAL DATA ON 9MW2821 AT THE 2026 SAN ANTONIO BREAST CANCER SYMPOSI",
+  "time": "2026-12-09 21:30",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[YS DIGIFAVOR] SUPPLEMENTAL ANNOUNCEMENT TO THE ANNUAL REPORT FOR THE YEAR ENDED 31 DECEMBER 2025 (Final Results / Share Scheme)",
-  "time": "2026-12-09 20:48",
+  "title": "[GRCB] Terms of Reference of the Audit Committee of the Board of Directors (Terms of Reference of the Audit Committee)",
+  "time": "2026-12-09 21:29",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[IMMUNEONCO-B] LIST OF DIRECTORS AND THEIR ROLES AND FUNCTIONS (List of Directors and their Role and Function)",
-  "time": "2026-12-09 20:48",
+  "title": "[HSCEI ETF HSCEI ETF-R] HANG SENG CHINA ENTERPRISES INDEX ETF <02828> INFORMATION",
+  "time": "2026-12-09 21:29",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[ZHAOJIN MINING] FORM OF PROXY FOR 2026 THIRD EXTRAORDINARY GENERAL MEETING",
-  "time": "2026-12-09 20:47",
+  "title": "[CHINA HK POWER] TERMINATION OF SUBSCRIPTION OF NEW SHARES UNDER GENERAL MANDATE (Issue of Shares under a General Mandate)",
+  "time": "2026-12-09 21:29",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[SICHUAN EXPRESS] ANNOUNCEMENT - PROPOSED CHANGE OF INTERNATIONAL AUDITOR (Change in Auditors)",
-  "time": "2026-12-09 20:46",
+  "title": "[TIANYU SEMI] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-09 21:26",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[ZHAOJIN MINING] NOTICE OF 2026 THIRD EXTRAORDINARY GENERAL MEETING (Notice of EGM/SGM)",
-  "time": "2026-12-09 20:45",
+  "title": "[ICBCCSOP CGPB] 3199 NEWS",
+  "time": "2026-12-09 21:26",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[IMMUNEONCO-B] I. POLL RESULTS OF THE EXTRAORDINARY GENERAL MEETING HELD ON DECEMBER 9, 2026 II. CHANGE OF DIRECTOR AND CHANGE IN COMPOSITIO",
-  "time": "2026-12-09 20:43",
+  "title": "[METIS TECHBIO-P] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-09 21:25",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[KINDSTAR GLOBAL] Next Day Disclosure Returns (Share Buyback)",
-  "time": "2026-12-09 20:42",
+  "title": "[TRACKER FUND TRACKER FUND-R] Summary Information",
+  "time": "2026-12-09 21:25",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[SHOUGANG LANZA] ESTABLISHMENT OF JOINT VENTURE (Other - Business Update)",
-  "time": "2026-12-09 20:39",
+  "title": "[JXR] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-09 21:25",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[SAMSONITE] Next Day Disclosure Return (Samsonite - Share Buyback on 9 December 2026) (Share Buyback)",
-  "time": "2026-12-09 20:37",
+  "title": "[MABWELL-B] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Business Update)",
+  "time": "2026-12-09 21:21",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[SIGENERGY] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-09 20:37",
+  "title": "[CHINA LIT] RENEWAL OF EXISTING CONTINUING CONNECTED TRANSACTIONS (Continuing Connected Transaction)",
+  "time": "2026-12-09 21:13",
   "level": "🟢"
  },
  {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[*ST易录] 关于召开第一次债权人会议的提示性公告",
-  "time": "2026-12-09 20:58",
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[OTPBANK N3612 OTPBANK N3109 OTPBANK N2908-R] Publication of the Fourth Supplement to the Base Prospectus - OTP Bank Nyrt. - EUR 7,000,000,0",
+  "time": "2026-12-09 21:11",
   "level": "🟢"
  },
  {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[*ST易录] 北京易华录信息技术股份有限公司重整计划草案",
-  "time": "2026-12-09 20:56",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[兆丰股份] 关于股票交易异常波动的公告",
-  "time": "2026-12-09 20:36",
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CONCH MAT TECH] CONTINUING CONNECTED TRANSACTIONS: (1) 2027 CONCH CEMENT CEMENT ADMIXTURES SUPPLY AGREEMENT; (2) 2027 CONCH CEMENT CONCRETE",
+  "time": "2026-12-09 21:11",
   "level": "🟢"
  }
 ]
