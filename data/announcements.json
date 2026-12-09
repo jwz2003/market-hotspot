@@ -1,191 +1,30 @@
 [
  {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Piermont Valley Acquisition Corp — 5.07",
-  "time": "2026-12-09",
-  "level": "🟡"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Exodus Movement, Inc. — 高管/董事变动",
-  "time": "2026-12-09",
-  "level": "🟡"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Upland Software, Inc. — 8-K",
-  "time": "2026-12-09",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "FG Communities Holdings Inc. — 8-K",
-  "time": "2026-12-09",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Nuvve Holding Corp. — 8-K",
-  "time": "2026-12-09",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Home Federal Bancorp, Inc. of Louisiana — 8-K",
-  "time": "2026-12-09",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "NTH CYCLE HOLDINGS, INC. — 8-K",
-  "time": "2026-12-09",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "ImageneBio, Inc. — 其他重大事件",
-  "time": "2026-12-09",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "BRAINSTORM CELL THERAPEUTICS INC. — 8-K",
-  "time": "2026-12-09",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "authID Inc. — 8-K",
-  "time": "2026-12-09",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Orion Group Holdings Inc — 8-K",
-  "time": "2026-12-09",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "ADT Inc. — 8-K",
-  "time": "2026-12-09",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Customers Bancorp, Inc. — 8-K",
-  "time": "2026-12-09",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "BECTON DICKINSON & CO — 8-K",
-  "time": "2026-12-09",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Oil-Dri Corp of America — 8-K",
-  "time": "2026-12-09",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "SIMMONS FIRST NATIONAL CORP — 8-K",
-  "time": "2026-12-09",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "EDUCATIONAL DEVELOPMENT CORP — 8-K",
-  "time": "2026-12-09",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Interactive Strength, Inc. — 8-K",
-  "time": "2026-12-09",
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[HSBC HOLDINGS] Transaction in own shares (Overseas Regulatory Announcement - Other)",
+  "time": "2026-12-10 07:00",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[DU DU HLDGS] CLARIFICATION ANNOUNCEMENT (Notice of AGM / Capital Reorganisation)",
-  "time": "2026-12-10 06:17",
+  "title": "[HONGHUA GROUP] DISCLOSEABLE TRANSACTION - DISPOSAL OF AN OFFSHORE PLATFORM SUPPLY VESSEL (Discloseable Transaction)",
+  "time": "2026-12-10 06:59",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[STAR CM] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-10 06:14",
+  "title": "[CR BEVERAGE] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-10 06:59",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[RAYSON] GLOBAL OFFERING (Offer for Subscription)",
-  "time": "2026-12-10 06:13",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[SANY INT'L] Documents on Display",
-  "time": "2026-12-10 06:12",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[MAXNERVA TECH] PINK FORM OF THE OPTION OFFER ACCEPTANCE AND CANCELLATION OF OPTIONS GRANTED BY MAXNERVA TECHNOLOGY SERVICES LIMITED (Docume",
-  "time": "2026-12-10 06:11",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[RIBOLIFE-B] INSIDE INFORMATION - EXCLUSIVE OPTION AND LICENSE AGREEMENT WITH SWEDISH ORPHAN BIOVITRUM AB (PUBL) FOR SIX SIRNA ASSETS (Insid",
-  "time": "2026-12-10 06:10",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[SANY INT'L] PROXY FORM FOR THE EXTRAORDINARY GENERAL MEETING TO BE HELD ON WEDNESDAY, 30 DECEMBER 2026",
-  "time": "2026-12-10 06:09",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[MAXNERVA TECH] WHITE FORM OF THE SHARE OFFER ACCEPTANCE AND TRANSFER OF ORDINARY SHARE(S) OF HK$0.10 EACH IN THE ISSUED SHARE CAPITAL OF MA",
-  "time": "2026-12-10 06:08",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[SANY INT'L] NOTICE OF EXTRAORDINARY GENERAL MEETING (Notice of EGM/SGM / Closure of Books or Change of Book Closure Period)",
-  "time": "2026-12-10 06:07",
+  "title": "[RAYSON] Documents on Display",
+  "time": "2026-12-10 06:49",
   "level": "🟢"
  }
 ]
