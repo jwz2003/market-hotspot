@@ -2,78 +2,386 @@
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[CHINA AOYUAN] NEXT DAY DISCLOSURE RETURNS (Others)",
-  "time": "2026-12-10 16:04",
+  "title": "[SUNART RETAIL] Interim dividend for the six months ended 30 September 2026 (Updated) (Dividend or Distribution (Announcement Form))",
+  "time": "2026-12-10 16:37",
+  "level": "🟡"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[NORTH MINING] SUPPLEMENTAL ANNOUNCEMENT IN RELATION TO CHANGE OF AUDITOR (Change in Auditors / Change in Auditors subject to Shareholders' ",
+  "time": "2026-12-10 16:37",
+  "level": "🟡"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[PING AN HKDIV PING AN HKDIV-U] Announcement - Dividend or Distribution (Dividend or Distribution (Announcement Form))",
+  "time": "2026-12-10 16:32",
+  "level": "🟡"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[新锦动力] 关于控股子公司日常经营合同进展的公告",
+  "time": "2026-12-10 16:14",
+  "level": "🟡"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[THAC GROUP] Notification Letter and Reply Form to Registered Shareholders - Notice of Publication of Corporate Communications (Other)",
+  "time": "2026-12-10 16:38",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[GLOBAL LINK] Interim Report 2026 (Interim/Half-Year Report)",
-  "time": "2026-12-10 16:01",
+  "title": "[FL2GXKOSPI200 FL2GXKOSPI200-U FL2GXKOSPI200-R] Indicative Net Asset Value of the Product (Matters relating to Collective Investment Schemes",
+  "time": "2026-12-10 16:37",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[F GX OIL] 3097 NEWS",
-  "time": "2026-12-10 15:37",
+  "title": "[CHUANG'S INT'L] Letter to Non-registered Shareholders - Notification of Publication of Corporate Communication on the Company's Website and",
+  "time": "2026-12-10 16:37",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[C&D NEWIN] Notification letter and change request form to registered shareholders (Other)",
+  "time": "2026-12-10 16:37",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[BAUHAUS INT'L] Interim Report 2026 (Interim/Half-Year Report)",
+  "time": "2026-12-10 16:37",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[WAHSUN HANDBAGS] INTERIM REPORT 2026/27 (Interim/Half-Year Report)",
+  "time": "2026-12-10 16:37",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[THAC GROUP] MAJOR TRANSACTIONS IN RELATION TO THE TENANCY AGREEMENTS (Major Transaction)",
+  "time": "2026-12-10 16:37",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[TRULY INT'L] Next Day Disclosure Returns (Share Buyback)",
+  "time": "2026-12-10 16:36",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[ORIENTAL WATCH] Interim Report 2026 (Interim/Half-Year Report)",
+  "time": "2026-12-10 16:36",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[THAC GROUP] 2026/27 INTERIM REPORT (Interim/Half-Year Report)",
+  "time": "2026-12-10 16:36",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[PT INTL DEV] INTERIM REPORT 2026/2027 (Interim/Half-Year Report)",
+  "time": "2026-12-10 16:36",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[FI2GXKOSPI200 FI2GXKOSPI200-U FI2GXKOSPI200-R] Indicative Net Asset Value of the Product (Matters relating to Collective Investment Schemes",
+  "time": "2026-12-10 16:36",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[UB#HSI RP29039 UB#HSI RP2903O UB#HSI RP2903U UB#HSI RP2903Y UB#HSI RC2809V] Notice of Valuation of Mandatory Call Payoff issued by UBS AG (",
+  "time": "2026-12-10 16:36",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CHUANG'S INT'L] Letter to Registered Shareholders - Notification of Publication of Corporate Communication on the Company's Website and Req",
+  "time": "2026-12-10 16:36",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[K.H. GP HLDGS] Notification Letter to Non-Registered Shareholders (Other)",
+  "time": "2026-12-10 16:36",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[UB#BYD RC2707J] Notice of Valuation of Mandatory Call Payoff issued by UBS AG (Expiry Announcement - CBBC / Residual Value (Announcement Fo",
+  "time": "2026-12-10 16:35",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[AIROBO PLATFORM] PROXY FORM",
+  "time": "2026-12-10 16:35",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[C&D NEWIN] Form of Proxy for the Special General Meeting to be held on Monday, 28 December 2026 (or any adjournment thereof)",
+  "time": "2026-12-10 16:34",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CHUANG'S INT'L] 2026/2027 INTERIM REPORT (Interim/Half-Year Report)",
+  "time": "2026-12-10 16:34",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[EPS HEALTH TECH] Notice of publication of Interim Report 2026/2027 (\"Current Corporate Communication\") on the Company's website (Other)",
+  "time": "2026-12-10 16:34",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[MAPLELEAF EDU] 2026 ANNUAL REPORT (Annual Report)",
+  "time": "2026-12-10 16:34",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[K.H. GP HLDGS] Notification Letter to Registered Shareholders and Reply Form (Other)",
+  "time": "2026-12-10 16:34",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[SIM TECH] ANNOUNCEMENT (Inside Information)",
+  "time": "2026-12-10 16:33",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CENTURY GINWA] INSIDE INFORMATION ANNOUNCEMENT IN RELATION TO THE TERMINATION OF THE SHARE SALE AND PURCHASE AGREEMENT OF SUBSTANTIAL SHARE",
+  "time": "2026-12-10 16:33",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[EPS HEALTH TECH] Notice of publication of Interim Report 2026/2027 (\"Current Corporate Communication\") on the Company's website (Other)",
+  "time": "2026-12-10 16:32",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[C&D NEWIN] NOTICE OF SPECIAL GENERAL MEETING (Notice of EGM/SGM / Closure of Books or Change of Book Closure Period)",
+  "time": "2026-12-10 16:32",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[XINTE ENERGY] POLL RESULTS OF THE FOURTH EXTRAORDINARY GENERAL MEETING OF 2026 HELD ON 10 DECEMBER 2026 (Results of EGM/SGM / Major Transac",
+  "time": "2026-12-10 16:32",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[XINHUA WINSHARE] FORM OF PROXY FOR THE EXTRAORDINARY GENERAL MEETING TO BE HELD ON 31 DECEMBER 2026 (FOR H SHAREHOLDERS)",
+  "time": "2026-12-10 16:32",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[LEE KEE] Interim Report 2026/2027 (Interim/Half-Year Report)",
+  "time": "2026-12-10 16:31",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CITY COOLXUAN] Notification Letter to Non-Registered Holders and Request Form - Notice of publication of Interim Report 2026/2027 (the \"Cur",
+  "time": "2026-12-10 16:31",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[FOUNDER HOLD] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-10 16:31",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[K.H. GP HLDGS] Interim Report 2026/27 (Interim/Half-Year Report)",
+  "time": "2026-12-10 16:31",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[C&D NEWIN] CONTINUING CONNECTED TRANSACTIONS (1) RENEWED PAPERBOARD SALES FRAMEWORK AGREEMENT; (2) RENEWED PAPER PULP PROCUREMENT FRAMEWORK",
+  "time": "2026-12-10 16:31",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[COSCO SHIP ENGY] CHANGE OF PROCESS AGENT (Change in Registered Address or Office, Registered Place of Business in HK or Agent for...<div cl",
+  "time": "2026-12-10 16:31",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[久之洋] 关于持股5%以上股东完成可交换公司债券发行的公告",
-  "time": "2026-12-10 16:00",
+  "title": "[维峰电子] 关于公司控股股东、实际控制人及一致行动人股份权益变动触及1%整数倍的公告",
+  "time": "2026-12-10 16:34",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[嘉益股份] 关于预计触发可转债转股价格向下修正条件的提示性公告",
-  "time": "2026-12-10 15:54",
+  "title": "[君正股份] 中德证券有限责任公司关于北京君正集成电路股份有限公司使用部分闲置募集资金进行现金管理之核查意见",
+  "time": "2026-12-10 16:34",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[铭利达] 关于公司控股股东部分股份补充质押的公告",
-  "time": "2026-12-10 15:52",
+  "title": "[家联科技] 关于为全资子公司提供担保的进展公告",
+  "time": "2026-12-10 16:34",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[新开普] 关于变更签字注册会计师及质量控制复核人的公告",
-  "time": "2026-12-10 15:48",
+  "title": "[君正股份] 关于使用部分闲置募集资金进行现金管理的公告",
+  "time": "2026-12-10 16:34",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[博苑新材] 关于变更签字注册会计师的公告",
-  "time": "2026-12-10 15:46",
+  "title": "[益客食品] 关于为全资子公司提供担保的进展公告",
+  "time": "2026-12-10 16:30",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[新开源] 关于召开2026年第三次临时股东会的提示性公告",
-  "time": "2026-12-10 15:46",
+  "title": "[斯迪克] 关于终止与关联方共同投资暨关联交易的进展公告",
+  "time": "2026-12-10 16:30",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[菲利华] 关于控股子公司为其全资子公司提供担保的公告",
-  "time": "2026-12-10 15:44",
+  "title": "[美联新材] 关于控股股东部分股份质押及解除质押的公告",
+  "time": "2026-12-10 16:30",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[欣灵电气] 关于变更签字注册会计师的公告",
-  "time": "2026-12-10 15:44",
+  "title": "[翔丰华] 第四届董事会第十二次会议决议公告",
+  "time": "2026-12-10 16:22",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[万讯自控] 关于股东股份质押及解除质押的公告",
+  "time": "2026-12-10 16:22",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[天壕能源] 关于为子公司提供担保的进展公告",
+  "time": "2026-12-10 16:18",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[长联科技] 关于2027年度开展外汇套期保值业务的可行性分析报告",
+  "time": "2026-12-10 16:18",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[长联科技] 东莞证券股份有限公司关于东莞长联新材料科技股份有限公司2027年度开展外汇套期保值业务的核查意见",
+  "time": "2026-12-10 16:18",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[长联科技] 关于2027年度使用部分闲置自有资金进行现金管理的公告",
+  "time": "2026-12-10 16:18",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[长联科技] 第五届董事会第十四次会议决议公告",
+  "time": "2026-12-10 16:18",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[通合科技] 关于公司及子公司取得专利证书及软件著作权登记证书的公告",
+  "time": "2026-12-10 16:18",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[长联科技] 关于2027年度开展外汇套期保值业务的公告",
+  "time": "2026-12-10 16:16",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[长联科技] 东莞证券股份有限公司关于东莞长联新材料科技股份有限公司2027年度使用部分闲置自有资金进行现金管理的核查意见",
+  "time": "2026-12-10 16:16",
   "level": "🟢"
  }
 ]
