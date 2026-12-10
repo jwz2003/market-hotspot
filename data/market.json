@@ -52,105 +52,105 @@
   "cat": "index",
   "symbol": "^VIX",
   "name": "VIX恐慌",
-  "price": 25.86,
-  "pct": 24.8
+  "price": 26.23,
+  "pct": 26.51
  },
  {
   "cat": "commodity",
   "symbol": "GC=F",
   "name": "黄金",
-  "price": 3716.3,
-  "pct": -2.25
+  "price": 3708.0,
+  "pct": -2.47
  },
  {
   "cat": "commodity",
   "symbol": "SI=F",
   "name": "白银",
-  "price": 43.72,
-  "pct": -4.74
+  "price": 43.57,
+  "pct": -5.06
  },
  {
   "cat": "commodity",
   "symbol": "CL=F",
   "name": "WTI原油",
-  "price": 81.45,
-  "pct": -0.68
+  "price": 81.49,
+  "pct": -0.63
  },
  {
   "cat": "commodity",
   "symbol": "HG=F",
   "name": "铜",
-  "price": 5.52,
-  "pct": -2.46
+  "price": 5.51,
+  "pct": -2.6
  },
  {
   "cat": "commodity",
   "symbol": "NG=F",
   "name": "天然气",
   "price": 4.03,
-  "pct": 10.47
+  "pct": 10.5
  },
  {
   "cat": "forex",
   "symbol": "DX-Y.NYB",
   "name": "美元指数",
-  "price": 105.72,
-  "pct": 1.02
+  "price": 105.71,
+  "pct": 1.01
  },
  {
   "cat": "forex",
   "symbol": "USDCNH=X",
   "name": "离岸人民币",
   "price": 6.68,
-  "pct": 0.15
+  "pct": 0.12
  },
  {
   "cat": "forex",
   "symbol": "USDJPY=X",
   "name": "美元日元",
-  "price": 161.73,
-  "pct": 0.45
+  "price": 161.65,
+  "pct": 0.4
  },
  {
   "cat": "forex",
   "symbol": "EURUSD=X",
   "name": "欧元美元",
   "price": 1.08,
-  "pct": -1.26
+  "pct": -1.21
  },
  {
   "cat": "crypto",
   "symbol": "BTCUSDT",
   "name": "BTC",
-  "price": 47310.59,
-  "pct": -5.69
+  "price": 47462.3,
+  "pct": -5.46
  },
  {
   "cat": "crypto",
   "symbol": "ETHUSDT",
   "name": "ETH",
-  "price": 1462.71,
-  "pct": -3.08
+  "price": 1462.61,
+  "pct": -3.1
  },
  {
   "cat": "crypto",
   "symbol": "SOLUSDT",
   "name": "SOL",
-  "price": 58.76,
-  "pct": -5.3
+  "price": 58.95,
+  "pct": -5.16
  },
  {
   "cat": "crypto",
   "symbol": "BNBUSDT",
   "name": "BNB",
-  "price": 442.6,
-  "pct": -3.04
+  "price": 443.32,
+  "pct": -2.75
  },
  {
   "cat": "crypto",
   "symbol": "XRPUSDT",
   "name": "XRP",
   "price": 0.79,
-  "pct": -3.08
+  "pct": -3.19
  }
 ]
