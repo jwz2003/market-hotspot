@@ -175,14 +175,5 @@
    "reason": "2家机构卖出，成功率43.64%"
   }
  ],
- "funding": [
-  {
-   "symbol": "BTC",
-   "rate": 0.006
-  },
-  {
-   "symbol": "ETH",
-   "rate": 0.0014
-  }
- ]
+ "funding": []
 }
