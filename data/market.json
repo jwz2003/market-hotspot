@@ -122,35 +122,28 @@
   "cat": "crypto",
   "symbol": "BTCUSDT",
   "name": "BTC",
-  "price": 47570.41,
-  "pct": 1.62
+  "price": 47575.81,
+  "pct": 1.88
  },
  {
   "cat": "crypto",
   "symbol": "ETHUSDT",
   "name": "ETH",
-  "price": 1461.62,
-  "pct": 1.03
- },
- {
-  "cat": "crypto",
-  "symbol": "SOLUSDT",
-  "name": "SOL",
-  "price": 57.87,
-  "pct": 0.47
+  "price": 1461.76,
+  "pct": 1.23
  },
  {
   "cat": "crypto",
   "symbol": "BNBUSDT",
   "name": "BNB",
-  "price": 448.88,
-  "pct": 2.02
+  "price": 449.35,
+  "pct": 2.17
  },
  {
   "cat": "crypto",
   "symbol": "XRPUSDT",
   "name": "XRP",
   "price": 0.78,
-  "pct": -0.49
+  "pct": -0.06
  }
 ]
