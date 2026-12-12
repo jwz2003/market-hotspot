@@ -59,29 +59,29 @@
   "cat": "commodity",
   "symbol": "GC=F",
   "name": "黄金",
-  "price": 3753.4,
-  "pct": 0.2
+  "price": 3743.7,
+  "pct": -0.06
  },
  {
   "cat": "commodity",
   "symbol": "SI=F",
   "name": "白银",
-  "price": 43.88,
-  "pct": -0.99
+  "price": 43.68,
+  "pct": -1.45
  },
  {
   "cat": "commodity",
   "symbol": "CL=F",
   "name": "WTI原油",
-  "price": 76.95,
-  "pct": -6.05
+  "price": 77.2,
+  "pct": -5.75
  },
  {
   "cat": "commodity",
   "symbol": "HG=F",
   "name": "铜",
-  "price": 5.49,
-  "pct": -1.14
+  "price": 5.46,
+  "pct": -1.58
  },
  {
   "cat": "commodity",
@@ -122,35 +122,35 @@
   "cat": "crypto",
   "symbol": "BTCUSDT",
   "name": "BTC",
-  "price": 47641.67,
-  "pct": 1.71
+  "price": 47558.33,
+  "pct": 1.87
  },
  {
   "cat": "crypto",
   "symbol": "ETHUSDT",
   "name": "ETH",
-  "price": 1460.6,
-  "pct": 0.41
+  "price": 1460.15,
+  "pct": 0.84
  },
  {
   "cat": "crypto",
   "symbol": "SOLUSDT",
   "name": "SOL",
-  "price": 58.02,
-  "pct": -0.02
+  "price": 58.08,
+  "pct": 0.66
  },
  {
   "cat": "crypto",
   "symbol": "BNBUSDT",
   "name": "BNB",
-  "price": 448.95,
-  "pct": 1.4
+  "price": 448.41,
+  "pct": 1.63
  },
  {
   "cat": "crypto",
   "symbol": "XRPUSDT",
   "name": "XRP",
   "price": 0.78,
-  "pct": -0.31
+  "pct": 0.03
  }
 ]
