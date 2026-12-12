@@ -95,7 +95,7 @@
   "symbol": "DX-Y.NYB",
   "name": "美元指数",
   "price": 105.49,
-  "pct": -0.17
+  "pct": -0.01
  },
  {
   "cat": "forex",
@@ -122,35 +122,35 @@
   "cat": "crypto",
   "symbol": "BTCUSDT",
   "name": "BTC",
-  "price": 47416.95,
-  "pct": 0.99
+  "price": 47436.64,
+  "pct": 1.63
  },
  {
   "cat": "crypto",
   "symbol": "ETHUSDT",
   "name": "ETH",
-  "price": 1457.22,
-  "pct": 0.33
+  "price": 1456.05,
+  "pct": 0.5
  },
  {
   "cat": "crypto",
   "symbol": "SOLUSDT",
   "name": "SOL",
-  "price": 57.53,
-  "pct": -0.79
+  "price": 57.58,
+  "pct": -0.52
  },
  {
   "cat": "crypto",
   "symbol": "BNBUSDT",
   "name": "BNB",
-  "price": 447.31,
-  "pct": 1.32
+  "price": 447.06,
+  "pct": 1.54
  },
  {
   "cat": "crypto",
   "symbol": "XRPUSDT",
   "name": "XRP",
   "price": 0.78,
-  "pct": -0.06
+  "pct": 0.14
  }
 ]
