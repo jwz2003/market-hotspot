@@ -177,8 +177,12 @@
  ],
  "funding": [
   {
+   "symbol": "BTC",
+   "rate": 0.0011
+  },
+  {
    "symbol": "ETH",
-   "rate": 0.0023
+   "rate": 0.0014
   }
  ]
 }
