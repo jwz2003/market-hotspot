@@ -102,7 +102,7 @@
   "symbol": "USDCNH=X",
   "name": "离岸人民币",
   "price": 6.68,
-  "pct": 0.02
+  "pct": 0.04
  },
  {
   "cat": "forex",
@@ -122,35 +122,35 @@
   "cat": "crypto",
   "symbol": "BTCUSDT",
   "name": "BTC",
-  "price": 47987.49,
-  "pct": 0.61
+  "price": 47965.99,
+  "pct": 0.42
  },
  {
   "cat": "crypto",
   "symbol": "ETHUSDT",
   "name": "ETH",
-  "price": 1477.69,
-  "pct": 1.27
+  "price": 1478.28,
+  "pct": 0.98
  },
  {
   "cat": "crypto",
   "symbol": "SOLUSDT",
   "name": "SOL",
-  "price": 57.85,
-  "pct": 0.68
+  "price": 57.9,
+  "pct": 0.7
  },
  {
   "cat": "crypto",
   "symbol": "BNBUSDT",
   "name": "BNB",
-  "price": 450.2,
-  "pct": 0.2
+  "price": 450.32,
+  "pct": 0.0
  },
  {
   "cat": "crypto",
   "symbol": "XRPUSDT",
   "name": "XRP",
   "price": 0.79,
-  "pct": 1.15
+  "pct": 1.32
  }
 ]
