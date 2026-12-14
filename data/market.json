@@ -52,105 +52,105 @@
   "cat": "index",
   "symbol": "^VIX",
   "name": "VIX恐慌",
-  "price": 23.17,
-  "pct": -0.34
+  "price": 23.6,
+  "pct": 1.5
  },
  {
   "cat": "commodity",
   "symbol": "GC=F",
   "name": "黄金",
-  "price": 3712.8,
-  "pct": -0.82
+  "price": 3722.9,
+  "pct": -0.56
  },
  {
   "cat": "commodity",
   "symbol": "SI=F",
   "name": "白银",
-  "price": 42.97,
-  "pct": -1.63
+  "price": 43.13,
+  "pct": -1.26
  },
  {
   "cat": "commodity",
   "symbol": "CL=F",
   "name": "WTI原油",
-  "price": 78.15,
-  "pct": 1.23
+  "price": 77.93,
+  "pct": 0.95
  },
  {
   "cat": "commodity",
   "symbol": "HG=F",
   "name": "铜",
   "price": 5.38,
-  "pct": -1.52
+  "pct": -1.45
  },
  {
   "cat": "commodity",
   "symbol": "NG=F",
   "name": "天然气",
-  "price": 3.91,
-  "pct": -1.59
+  "price": 3.88,
+  "pct": -2.19
  },
  {
   "cat": "forex",
   "symbol": "DX-Y.NYB",
   "name": "美元指数",
-  "price": 105.81,
-  "pct": 0.29
+  "price": 105.75,
+  "pct": 0.23
  },
  {
   "cat": "forex",
   "symbol": "USDCNH=X",
   "name": "离岸人民币",
   "price": 6.7,
-  "pct": 0.19
+  "pct": 0.17
  },
  {
   "cat": "forex",
   "symbol": "USDJPY=X",
   "name": "美元日元",
-  "price": 161.89,
-  "pct": 0.32
+  "price": 161.87,
+  "pct": 0.31
  },
  {
   "cat": "forex",
   "symbol": "EURUSD=X",
   "name": "欧元美元",
   "price": 1.08,
-  "pct": -0.31
+  "pct": -0.28
  },
  {
   "cat": "crypto",
   "symbol": "BTCUSDT",
   "name": "BTC",
-  "price": 46800.0,
-  "pct": -1.66
+  "price": 46785.99,
+  "pct": -1.96
  },
  {
   "cat": "crypto",
   "symbol": "ETHUSDT",
   "name": "ETH",
-  "price": 1449.17,
-  "pct": -1.42
+  "price": 1450.05,
+  "pct": -1.52
  },
  {
   "cat": "crypto",
   "symbol": "SOLUSDT",
   "name": "SOL",
-  "price": 57.02,
-  "pct": -0.63
+  "price": 57.21,
+  "pct": -0.54
  },
  {
   "cat": "crypto",
   "symbol": "BNBUSDT",
   "name": "BNB",
-  "price": 445.3,
-  "pct": -0.93
+  "price": 446.3,
+  "pct": -1.0
  },
  {
   "cat": "crypto",
   "symbol": "XRPUSDT",
   "name": "XRP",
   "price": 0.77,
-  "pct": -0.92
+  "pct": -1.14
  }
 ]
