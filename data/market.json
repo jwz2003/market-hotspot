@@ -24,22 +24,22 @@
   "cat": "index",
   "symbol": "^HSI",
   "name": "恒生指数",
-  "price": 22265.56,
-  "pct": 0.17
+  "price": 22290.17,
+  "pct": 0.28
  },
  {
   "cat": "index",
   "symbol": "000001.SS",
   "name": "上证指数",
-  "price": 3630.1,
-  "pct": 0.03
+  "price": 3632.91,
+  "pct": 0.1
  },
  {
   "cat": "index",
   "symbol": "399001.SZ",
   "name": "深证成指",
-  "price": 10761.06,
-  "pct": 0.72
+  "price": 10739.87,
+  "pct": 0.52
  },
  {
   "cat": "index",
@@ -59,57 +59,57 @@
   "cat": "commodity",
   "symbol": "GC=F",
   "name": "黄金",
-  "price": 3723.5,
-  "pct": -0.54
+  "price": 3733.4,
+  "pct": -0.28
  },
  {
   "cat": "commodity",
   "symbol": "SI=F",
   "name": "白银",
-  "price": 43.35,
-  "pct": -0.75
+  "price": 43.51,
+  "pct": -0.39
  },
  {
   "cat": "commodity",
   "symbol": "CL=F",
   "name": "WTI原油",
-  "price": 77.96,
-  "pct": 0.98
+  "price": 78.01,
+  "pct": 1.05
  },
  {
   "cat": "commodity",
   "symbol": "HG=F",
   "name": "铜",
-  "price": 5.42,
-  "pct": -0.7
+  "price": 5.43,
+  "pct": -0.57
  },
  {
   "cat": "commodity",
   "symbol": "NG=F",
   "name": "天然气",
   "price": 3.92,
-  "pct": -1.41
+  "pct": -1.39
  },
  {
   "cat": "forex",
   "symbol": "DX-Y.NYB",
   "name": "美元指数",
-  "price": 105.49,
-  "pct": -0.01
+  "price": 105.48,
+  "pct": -0.03
  },
  {
   "cat": "forex",
   "symbol": "USDCNH=X",
   "name": "离岸人民币",
   "price": 6.68,
-  "pct": 0.01
+  "pct": -0.0
  },
  {
   "cat": "forex",
   "symbol": "USDJPY=X",
   "name": "美元日元",
-  "price": 161.41,
-  "pct": 0.02
+  "price": 161.46,
+  "pct": 0.06
  },
  {
   "cat": "forex",
@@ -122,35 +122,35 @@
   "cat": "crypto",
   "symbol": "BTCUSDT",
   "name": "BTC",
-  "price": 47359.79,
-  "pct": -2.08
+  "price": 47306.08,
+  "pct": -2.37
  },
  {
   "cat": "crypto",
   "symbol": "ETHUSDT",
   "name": "ETH",
-  "price": 1475.29,
-  "pct": -0.7
+  "price": 1474.12,
+  "pct": -0.88
  },
  {
   "cat": "crypto",
   "symbol": "SOLUSDT",
   "name": "SOL",
-  "price": 57.91,
-  "pct": -0.72
+  "price": 57.73,
+  "pct": -0.88
  },
  {
   "cat": "crypto",
   "symbol": "BNBUSDT",
   "name": "BNB",
-  "price": 446.25,
-  "pct": -2.29
+  "price": 445.04,
+  "pct": -2.46
  },
  {
   "cat": "crypto",
   "symbol": "XRPUSDT",
   "name": "XRP",
-  "price": 0.79,
+  "price": 0.78,
   "pct": -0.76
  }
 ]
