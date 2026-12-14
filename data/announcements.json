@@ -2,323 +2,190 @@
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[POKFULAM] Announcement of Final Dividend for the Year Ended 30 September 2026 (Dividend or Distribution (Announcement Form))",
-  "time": "2026-12-14 21:04",
-  "level": "🟡"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[POKFULAM] ANNOUNCEMENT OF ANNUAL RESULTS FOR THE YEAR ENDED 30 SEPTEMBER 2026 (Final Results / Dividend or Distribution / Closure of Books ",
-  "time": "2026-12-14 21:01",
-  "level": "🟡"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[TENNOR THERAP-B] VOLUNTARY ANNOUNCEMENT APPROVAL OF INVESTIGATIONAL NEW DRUG APPLICATION FOR RIFAQUIZINONE (TNP-2092) FOR THE TREATMENT OF ",
-  "time": "2026-12-14 20:49",
-  "level": "🟡"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "STEM, INC. — 3.01",
-  "time": "2026-12-14",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Braemar Hotels & Resorts Inc. — 8-K",
-  "time": "2026-12-14",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "LivaNova PLC — 8-K",
-  "time": "2026-12-14",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "DeFi Development Corp. — 8-K",
-  "time": "2026-12-14",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Superplanet, Inc. — 8-K",
-  "time": "2026-12-14",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "MultiSensor AI Holdings, Inc. — 8-K",
-  "time": "2026-12-14",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "ALBANY INTERNATIONAL CORP /DE/ — 8-K",
-  "time": "2026-12-14",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Enveric Biosciences, Inc. — 8-K",
-  "time": "2026-12-14",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "ONE STOP SYSTEMS, INC. — 8-K",
-  "time": "2026-12-14",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Strategy Inc — 8-K",
-  "time": "2026-12-14",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "ELUTIA INC. — 8-K",
-  "time": "2026-12-14",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Strive, Inc. — 其他重大事件",
-  "time": "2026-12-14",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Virgin Galactic Holdings, Inc — 其他重大事件",
-  "time": "2026-12-14",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Brightline Interactive, Inc./NV — 8-K",
-  "time": "2026-12-14",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Cabaletta Bio, Inc. — 8-K",
-  "time": "2026-12-14",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "CorMedix Inc. — 8-K",
-  "time": "2026-12-14",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "HNI CORP — 8-K",
-  "time": "2026-12-14",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Oruka Therapeutics, Inc. — 8-K",
-  "time": "2026-12-14",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Capstone Holding Corp. — 8-K",
-  "time": "2026-12-14",
-  "level": "🟢"
- },
- {
-  "src": "SEC 8-K",
-  "market": "美股",
-  "title": "Athene Holding Ltd. — 其他重大事件",
-  "time": "2026-12-14",
+  "title": "[SHANGHAI FUDAN] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
+  "time": "2026-12-14 21:33",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[FL2 CSOP HSI XL2CSOPHSTECH FL2 CSOP NIKKEI FL2 CSOP HSCEI FI CSOP HSI FI2 CSOP HSI FI2 CSOP NIKKEI XI2CSOPHSTECH FI2 CSOP HSCEI XLQCSOPKIOX",
+  "title": "[SHANGHAI FUDAN] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
+  "time": "2026-12-14 21:32",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[RONSHINECHINA] VOLUNTARY ANNOUNCEMENT UNUSUAL SHARE PRICE AND TRADING VOLUME MOVEMENTS (Other - Miscellaneous)",
+  "time": "2026-12-14 21:31",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[SHANGHAI FUDAN] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
+  "time": "2026-12-14 21:31",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[WISE SSE50ETF] WISE SSE50 ETF <03024> INFORMATION",
+  "time": "2026-12-14 21:30",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[SHANGHAI FUDAN] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
+  "time": "2026-12-14 21:28",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[AGILE GROUP] UPDATES ON THE OFFSHORE DEBT RESTRUCTURING EXTENSION OF CONSENT FEE DEADLINES (Other - Miscellaneous)",
+  "time": "2026-12-14 21:28",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[SHANGHAI FUDAN] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
+  "time": "2026-12-14 21:27",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[JXR] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-14 21:26",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[VALUEGOLD ETF VALUEGOLD ETF-U VALUEGOLD ETF-R] 03081, 83081, 9081 Information",
+  "time": "2026-12-14 21:26",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[SHANGHAI FUDAN] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
+  "time": "2026-12-14 21:26",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[DKE] H Share Incentive Scheme",
+  "time": "2026-12-14 21:25",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[SHANGHAI FUDAN] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
+  "time": "2026-12-14 21:24",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[DKE] FORM OF PROXY FOR THE 2026 FIRST EXTRAORDINARY GENERAL MEETING",
+  "time": "2026-12-14 21:24",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[DKE] NOTICE OF THE 2026 FIRST EXTRAORDINARY GENERAL MEETING (Notice of EGM/SGM / Closure of Books or Change of Book Closure Period / Share ",
+  "time": "2026-12-14 21:22",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[SHANGHAI FUDAN] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
+  "time": "2026-12-14 21:22",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[LAEKNA-B] Next Day Disclosure Return (Others)",
+  "time": "2026-12-14 21:22",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[SHANGHAI FUDAN] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Board/Supervisory Board Resolutions)",
+  "time": "2026-12-14 21:20",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[DKE] (1) PROPOSED ADOPTION OF THE 2026 H SHARE INCENTIVE SCHEME AND RELATED MATTERS; (2) PROPOSED GRANT OF GENERAL MANDATE TO ISSUE SHARES;",
+  "time": "2026-12-14 21:20",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[SHANGHAI FUDAN] ANNOUNCEMENT OF THE RESERVED GRANT UNDER THE 2026 A SHARE RESTRICTED SHARE INCENTIVE SCHEME (Share Scheme)",
+  "time": "2026-12-14 21:18",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[EFUND MPF CN A] 3509 NEWS",
+  "time": "2026-12-14 21:15",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[EFUND MPF HK] 3579 NEWS",
+  "time": "2026-12-14 21:13",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[SHANGHAI FUDAN] POLL RESULTS OF THE 2026 FOURTH EXTRAORDINARY GENERAL MEETING (Results of EGM/SGM)",
+  "time": "2026-12-14 21:13",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[ZGC TEC LEASING] DISCLOSEABLE TRANSACTION FINANCE LEASE TRANSACTION (Discloseable Transaction)",
+  "time": "2026-12-14 21:10",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[EFUND HKEX TECH] 3456 NEWS",
+  "time": "2026-12-14 21:10",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[PRODUCTIVE TECH] Next Day Disclosure Return (Share Buyback)",
   "time": "2026-12-14 21:08",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[MOMENTA-W] Next Day Disclosure Return (Share Buyback)",
+  "title": "[XI2CSOPSMSN XL2CSOPHYNIX XL2CSOPSMSN] 7747, 7347,7709 NEWS",
   "time": "2026-12-14 21:08",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[ANHUIEXPRESSWAY] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
-  "time": "2026-12-14 21:07",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[KINDSTAR GLOBAL] Next Day Disclosure Returns (Share Buyback)",
-  "time": "2026-12-14 21:05",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[INTELLIMARK AI] VOLUNTARY ANNOUNCEMENT JOINT VENTURE WITH ONE COOL FILM LIMITED (Other - Business Update)",
-  "time": "2026-12-14 21:00",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[TANBOER] ANNOUNCEMENT OF FINAL OFFER PRICE AND ALLOTMENT RESULTS (Allotment Results)",
-  "time": "2026-12-14 20:58",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[TIANYU SEMI] CONNECTED TRANSACTION FORMATION OF A JOINT VENTURE COMPANY (Connected Transaction)",
-  "time": "2026-12-14 20:58",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[MOST KWAI CHUNG] ANNOUNCEMENT EIGHTH SUPPLEMENTAL AGREEMENT IN RELATION TO PLACING OF NEW SHARES UNDER THE GENERAL MANDATE (Placing / Issue",
-  "time": "2026-12-14 20:56",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CAM HKHIDIV CAM HKHIDIV A CAM HKHIDIV-U CAM HKHIDIV A-U CAM HKHIDIV-R CAM HKHIDIV A-R] Stock Code: 3590 3592 41590 41592 83590 83592 Inform",
-  "time": "2026-12-14 20:52",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[LOGAN GROUP LOGAN GRP N2612 LOGAN GRP N2801] ISSUE OF NEW SHARES UNDER GENERAL MANDATE IN CONNECTION WITH THE ONSHORE DEBT RESTRUCTURING (I",
-  "time": "2026-12-14 20:51",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CITIC] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
-  "time": "2026-12-14 20:48",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CITIC] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
-  "time": "2026-12-14 20:47",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CITIC] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
-  "time": "2026-12-14 20:45",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[FB SSH HIGH DIV] Summary Information",
-  "time": "2026-12-14 20:44",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CITIC] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
-  "time": "2026-12-14 20:44",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CHONGQING IRON] The Financial Service Agreement",
-  "time": "2026-12-14 20:43",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[FB TW SEMICON] Summary Information (3076)",
-  "time": "2026-12-14 20:43",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[EFUNDMSCIA50 EFUND LIQUOR EFUNDMSCIA50-R EFUND LIQUOR-R] 83111, 3111, 83189, 3189 Information",
-  "time": "2026-12-14 20:42",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CHONGQING IRON] The Service and Supply Agreement",
-  "time": "2026-12-14 20:40",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CITIC] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
-  "time": "2026-12-14 20:39",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CITIC] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
-  "time": "2026-12-14 20:37",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[盛帮股份] 关于2027年度日常关联交易预计的公告",
-  "time": "2026-12-14 20:36",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[盛帮股份] 2026年第三次临时股东会决议公告",
-  "time": "2026-12-14 20:36",
   "level": "🟢"
  }
 ]
