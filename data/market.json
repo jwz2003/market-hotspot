@@ -17,7 +17,7 @@
   "cat": "index",
   "symbol": "^DJI",
   "name": "道琼斯",
-  "price": 48499.6,
+  "price": 48499.55,
   "pct": -1.01
  },
  {
@@ -59,98 +59,98 @@
   "cat": "commodity",
   "symbol": "GC=F",
   "name": "黄金",
-  "price": 3718.4,
-  "pct": 0.78
+  "price": 3721.5,
+  "pct": 0.86
  },
  {
   "cat": "commodity",
   "symbol": "SI=F",
   "name": "白银",
-  "price": 42.53,
-  "pct": 0.98
+  "price": 42.62,
+  "pct": 1.2
  },
  {
   "cat": "commodity",
   "symbol": "CL=F",
   "name": "WTI原油",
-  "price": 77.61,
-  "pct": 0.12
+  "price": 77.79,
+  "pct": 0.35
  },
  {
   "cat": "commodity",
   "symbol": "HG=F",
   "name": "铜",
-  "price": 5.29,
-  "pct": -0.36
+  "price": 5.3,
+  "pct": -0.22
  },
  {
   "cat": "commodity",
   "symbol": "NG=F",
   "name": "天然气",
-  "price": 3.89,
-  "pct": -1.32
+  "price": 3.9,
+  "pct": -0.89
  },
  {
   "cat": "forex",
   "symbol": "DX-Y.NYB",
   "name": "美元指数",
-  "price": 105.95,
-  "pct": 0.03
+  "price": 105.97,
+  "pct": 0.05
  },
  {
   "cat": "forex",
   "symbol": "USDCNH=X",
   "name": "离岸人民币",
   "price": 6.7,
-  "pct": 0.1
+  "pct": 0.09
  },
  {
   "cat": "forex",
   "symbol": "USDJPY=X",
   "name": "美元日元",
-  "price": 161.77,
-  "pct": 0.03
+  "price": 161.82,
+  "pct": 0.07
  },
  {
   "cat": "forex",
   "symbol": "EURUSD=X",
   "name": "欧元美元",
   "price": 1.07,
-  "pct": -0.06
+  "pct": -0.09
  },
  {
   "cat": "crypto",
   "symbol": "BTCUSDT",
   "name": "BTC",
-  "price": 44891.92,
-  "pct": -5.0
+  "price": 44729.0,
+  "pct": -5.55
  },
  {
   "cat": "crypto",
   "symbol": "ETHUSDT",
   "name": "ETH",
-  "price": 1379.83,
-  "pct": -6.14
+  "price": 1381.29,
+  "pct": -6.37
  },
  {
   "cat": "crypto",
   "symbol": "SOLUSDT",
   "name": "SOL",
-  "price": 55.31,
-  "pct": -4.51
+  "price": 55.54,
+  "pct": -4.08
  },
  {
   "cat": "crypto",
   "symbol": "BNBUSDT",
   "name": "BNB",
-  "price": 428.82,
-  "pct": -3.67
+  "price": 429.78,
+  "pct": -3.69
  },
  {
   "cat": "crypto",
   "symbol": "XRPUSDT",
   "name": "XRP",
   "price": 0.74,
-  "pct": -5.66
+  "pct": -5.46
  }
 ]
