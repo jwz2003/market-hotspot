@@ -1,9 +1,72 @@
 [
  {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CIRC] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Corporate Governance Related Matters)",
-  "time": "2026-12-15 22:51",
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Federal Home Loan Bank of Des Moines — 8-K",
+  "time": "2026-12-15",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "BANK 2026-BNK53 — 8-K",
+  "time": "2026-12-15",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Lightstone Value Plus REIT II, Inc. — 5.07",
+  "time": "2026-12-15",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Lightstone Value Plus REIT I, Inc. — 5.07",
+  "time": "2026-12-15",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Lightstone Value Plus REIT III, Inc. — 5.07",
+  "time": "2026-12-15",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Lightstone Value Plus REIT IV, Inc. — 5.07",
+  "time": "2026-12-15",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "CIM GROUP, INC. — 5.07",
+  "time": "2026-12-15",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "ARES INDUSTRIAL REAL ESTATE INCOME TRUST Inc. — 8-K",
+  "time": "2026-12-15",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Ares Real Estate Income Trust Inc. — 8-K",
+  "time": "2026-12-15",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Federal Home Loan Bank of Boston — 2.03",
+  "time": "2026-12-15",
   "level": "🟢"
  }
 ]
