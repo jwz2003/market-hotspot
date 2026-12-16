@@ -49,101 +49,108 @@
   "pct": -0.52
  },
  {
+  "cat": "index",
+  "symbol": "^VIX",
+  "name": "VIX恐慌",
+  "price": 24.24,
+  "pct": -1.5
+ },
+ {
   "cat": "commodity",
   "symbol": "GC=F",
   "name": "黄金",
-  "price": 3675.0,
-  "pct": -1.69
+  "price": 3681.6,
+  "pct": -1.51
  },
  {
   "cat": "commodity",
   "symbol": "SI=F",
   "name": "白银",
-  "price": 42.12,
-  "pct": -2.81
+  "price": 42.14,
+  "pct": -2.75
  },
  {
   "cat": "commodity",
   "symbol": "CL=F",
   "name": "WTI原油",
-  "price": 76.16,
-  "pct": 0.1
+  "price": 76.52,
+  "pct": 0.58
  },
  {
   "cat": "commodity",
   "symbol": "HG=F",
   "name": "铜",
-  "price": 5.29,
-  "pct": -0.4
+  "price": 5.31,
+  "pct": -0.19
  },
  {
   "cat": "commodity",
   "symbol": "NG=F",
   "name": "天然气",
-  "price": 3.92,
-  "pct": 1.9
+  "price": 3.95,
+  "pct": 2.49
  },
  {
   "cat": "forex",
   "symbol": "DX-Y.NYB",
   "name": "美元指数",
-  "price": 106.24,
-  "pct": 0.49
+  "price": 106.2,
+  "pct": 0.46
  },
  {
   "cat": "forex",
   "symbol": "USDCNH=X",
   "name": "离岸人民币",
   "price": 6.72,
-  "pct": 0.2
+  "pct": 0.18
  },
  {
   "cat": "forex",
   "symbol": "USDJPY=X",
   "name": "美元日元",
-  "price": 162.1,
-  "pct": 0.21
+  "price": 162.08,
+  "pct": 0.19
  },
  {
   "cat": "forex",
   "symbol": "EURUSD=X",
   "name": "欧元美元",
   "price": 1.07,
-  "pct": -0.4
+  "pct": -0.39
  },
  {
   "cat": "crypto",
   "symbol": "BTCUSDT",
   "name": "BTC",
-  "price": 43882.95,
-  "pct": -1.83
+  "price": 43800.77,
+  "pct": -2.69
  },
  {
   "cat": "crypto",
   "symbol": "ETHUSDT",
   "name": "ETH",
-  "price": 1367.28,
-  "pct": -0.27
+  "price": 1368.3,
+  "pct": -0.62
  },
  {
   "cat": "crypto",
   "symbol": "SOLUSDT",
   "name": "SOL",
-  "price": 55.23,
-  "pct": -0.67
+  "price": 55.16,
+  "pct": -0.52
  },
  {
   "cat": "crypto",
   "symbol": "BNBUSDT",
   "name": "BNB",
-  "price": 427.31,
-  "pct": 0.76
+  "price": 426.73,
+  "pct": 0.08
  },
  {
   "cat": "crypto",
   "symbol": "XRPUSDT",
   "name": "XRP",
   "price": 0.74,
-  "pct": -0.43
+  "pct": -0.78
  }
 ]
