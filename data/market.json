@@ -52,22 +52,22 @@
   "cat": "index",
   "symbol": "^VIX",
   "name": "VIX恐慌",
-  "price": 24.48,
-  "pct": -3.62
+  "price": 24.38,
+  "pct": -4.01
  },
  {
   "cat": "commodity",
   "symbol": "GC=F",
   "name": "黄金",
-  "price": 3662.9,
-  "pct": -2.01
+  "price": 3664.9,
+  "pct": -1.96
  },
  {
   "cat": "commodity",
   "symbol": "SI=F",
   "name": "白银",
-  "price": 42.17,
-  "pct": -2.67
+  "price": 42.38,
+  "pct": -2.2
  },
  {
   "cat": "commodity",
@@ -81,76 +81,76 @@
   "symbol": "HG=F",
   "name": "铜",
   "price": 5.33,
-  "pct": 0.22
+  "pct": 0.27
  },
  {
   "cat": "commodity",
   "symbol": "NG=F",
   "name": "天然气",
-  "price": 3.99,
-  "pct": 3.56
+  "price": 4.0,
+  "pct": 3.89
  },
  {
   "cat": "forex",
   "symbol": "DX-Y.NYB",
   "name": "美元指数",
-  "price": 106.3,
-  "pct": 0.55
+  "price": 106.26,
+  "pct": 0.51
  },
  {
   "cat": "forex",
   "symbol": "USDCNH=X",
   "name": "离岸人民币",
   "price": 6.72,
-  "pct": 0.17
+  "pct": 0.16
  },
  {
   "cat": "forex",
   "symbol": "USDJPY=X",
   "name": "美元日元",
-  "price": 162.07,
-  "pct": 0.19
+  "price": 162.05,
+  "pct": 0.17
  },
  {
   "cat": "forex",
   "symbol": "EURUSD=X",
   "name": "欧元美元",
   "price": 1.07,
-  "pct": -0.56
+  "pct": -0.55
  },
  {
   "cat": "crypto",
   "symbol": "BTCUSDT",
   "name": "BTC",
-  "price": 43902.9,
-  "pct": -4.02
+  "price": 43769.13,
+  "pct": -4.27
  },
  {
   "cat": "crypto",
   "symbol": "ETHUSDT",
   "name": "ETH",
-  "price": 1372.46,
-  "pct": -1.82
+  "price": 1368.0,
+  "pct": -2.1
  },
  {
   "cat": "crypto",
   "symbol": "SOLUSDT",
   "name": "SOL",
-  "price": 55.13,
-  "pct": -2.08
+  "price": 54.97,
+  "pct": -2.17
  },
  {
   "cat": "crypto",
   "symbol": "BNBUSDT",
   "name": "BNB",
-  "price": 426.31,
-  "pct": -2.33
+  "price": 426.4,
+  "pct": -2.28
  },
  {
   "cat": "crypto",
   "symbol": "XRPUSDT",
   "name": "XRP",
   "price": 0.73,
-  "pct": -2.89
+  "pct": -2.85
  }
 ]
