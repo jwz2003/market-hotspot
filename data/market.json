@@ -24,22 +24,22 @@
   "cat": "index",
   "symbol": "^HSI",
   "name": "恒生指数",
-  "price": 21883.24,
-  "pct": -0.34
+  "price": 21897.89,
+  "pct": -0.27
  },
  {
   "cat": "index",
   "symbol": "000001.SS",
   "name": "上证指数",
-  "price": 3617.94,
-  "pct": -0.12
+  "price": 3616.47,
+  "pct": -0.16
  },
  {
   "cat": "index",
   "symbol": "399001.SZ",
   "name": "深证成指",
-  "price": 10836.54,
-  "pct": 0.28
+  "price": 10829.75,
+  "pct": 0.22
  },
  {
   "cat": "index",
@@ -59,36 +59,36 @@
   "cat": "commodity",
   "symbol": "GC=F",
   "name": "黄金",
-  "price": 3697.3,
-  "pct": 1.61
+  "price": 3700.7,
+  "pct": 1.7
  },
  {
   "cat": "commodity",
   "symbol": "SI=F",
   "name": "白银",
-  "price": 43.19,
-  "pct": 3.4
+  "price": 43.32,
+  "pct": 3.72
  },
  {
   "cat": "commodity",
   "symbol": "CL=F",
   "name": "WTI原油",
-  "price": 79.94,
-  "pct": 2.04
+  "price": 79.95,
+  "pct": 2.06
  },
  {
   "cat": "commodity",
   "symbol": "HG=F",
   "name": "铜",
-  "price": 5.43,
-  "pct": 2.56
+  "price": 5.45,
+  "pct": 2.93
  },
  {
   "cat": "commodity",
   "symbol": "NG=F",
   "name": "天然气",
-  "price": 3.93,
-  "pct": 0.85
+  "price": 3.89,
+  "pct": -0.26
  },
  {
   "cat": "forex",
@@ -108,7 +108,7 @@
   "cat": "forex",
   "symbol": "USDJPY=X",
   "name": "美元日元",
-  "price": 162.11,
+  "price": 162.09,
   "pct": -0.03
  },
  {
@@ -122,35 +122,35 @@
   "cat": "crypto",
   "symbol": "BTCUSDT",
   "name": "BTC",
-  "price": 45044.61,
-  "pct": 0.62
+  "price": 45142.66,
+  "pct": 1.54
  },
  {
   "cat": "crypto",
   "symbol": "ETHUSDT",
   "name": "ETH",
-  "price": 1403.5,
-  "pct": -0.17
+  "price": 1405.01,
+  "pct": 0.62
  },
  {
   "cat": "crypto",
   "symbol": "SOLUSDT",
   "name": "SOL",
-  "price": 55.71,
-  "pct": 0.09
+  "price": 55.83,
+  "pct": 0.69
  },
  {
   "cat": "crypto",
   "symbol": "BNBUSDT",
   "name": "BNB",
-  "price": 434.3,
-  "pct": 0.02
+  "price": 435.0,
+  "pct": 0.69
  },
  {
   "cat": "crypto",
   "symbol": "XRPUSDT",
   "name": "XRP",
   "price": 0.75,
-  "pct": 1.05
+  "pct": 1.45
  }
 ]
