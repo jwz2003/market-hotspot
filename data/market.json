@@ -1,24 +1,17 @@
 [
  {
   "cat": "index",
-  "symbol": "^IXIC",
-  "name": "纳斯达克",
-  "price": 24399.47,
-  "pct": -0.09
+  "symbol": "^GSPC",
+  "name": "标普500",
+  "price": 7207.53,
+  "pct": 0.15
  },
  {
   "cat": "index",
   "symbol": "^DJI",
   "name": "道琼斯",
-  "price": 49103.93,
-  "pct": 0.27
- },
- {
-  "cat": "index",
-  "symbol": "^HSI",
-  "name": "恒生指数",
-  "price": 22006.64,
-  "pct": 0.61
+  "price": 49249.73,
+  "pct": 0.56
  },
  {
   "cat": "index",
@@ -29,45 +22,38 @@
  },
  {
   "cat": "index",
-  "symbol": "399001.SZ",
-  "name": "深证成指",
-  "price": 10722.55,
-  "pct": -0.84
- },
- {
-  "cat": "index",
   "symbol": "^VIX",
   "name": "VIX恐慌",
-  "price": 20.21,
-  "pct": -0.83
- },
- {
-  "cat": "commodity",
-  "symbol": "SI=F",
-  "name": "白银",
-  "price": 42.41,
-  "pct": -2.99
+  "price": 19.57,
+  "pct": -3.97
  },
  {
   "cat": "commodity",
   "symbol": "CL=F",
   "name": "WTI原油",
-  "price": 80.82,
-  "pct": -0.11
+  "price": 81.04,
+  "pct": 0.16
  },
  {
   "cat": "commodity",
   "symbol": "HG=F",
   "name": "铜",
   "price": 5.44,
-  "pct": -0.7
+  "pct": -0.82
  },
  {
   "cat": "commodity",
   "symbol": "NG=F",
   "name": "天然气",
-  "price": 3.6,
-  "pct": -0.28
+  "price": 3.56,
+  "pct": -1.16
+ },
+ {
+  "cat": "forex",
+  "symbol": "DX-Y.NYB",
+  "name": "美元指数",
+  "price": 106.39,
+  "pct": 0.33
  },
  {
   "cat": "forex",
@@ -80,28 +66,28 @@
   "cat": "forex",
   "symbol": "USDJPY=X",
   "name": "美元日元",
-  "price": 161.63,
-  "pct": 0.11
+  "price": 161.73,
+  "pct": 0.17
+ },
+ {
+  "cat": "forex",
+  "symbol": "EURUSD=X",
+  "name": "欧元美元",
+  "price": 1.07,
+  "pct": -0.5
  },
  {
   "cat": "crypto",
   "symbol": "BTCUSDT",
   "name": "BTC",
-  "price": 44379.37,
-  "pct": -2.06
+  "price": 44912.89,
+  "pct": -1.87
  },
  {
   "cat": "crypto",
-  "symbol": "ETHUSDT",
-  "name": "ETH",
-  "price": 1440.17,
-  "pct": -0.2
- },
- {
-  "cat": "crypto",
-  "symbol": "BNBUSDT",
-  "name": "BNB",
-  "price": 432.8,
-  "pct": -0.67
+  "symbol": "SOLUSDT",
+  "name": "SOL",
+  "price": 55.55,
+  "pct": -3.58
  }
 ]
