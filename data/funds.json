@@ -175,5 +175,14 @@
    "reason": "买一主买，成功率22.82%"
   }
  ],
- "funding": []
+ "funding": [
+  {
+   "symbol": "BTC",
+   "rate": 0.0087
+  },
+  {
+   "symbol": "ETH",
+   "rate": 0.0079
+  }
+ ]
 }
