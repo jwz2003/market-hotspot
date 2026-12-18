@@ -1,17 +1,17 @@
 [
  {
   "cat": "index",
-  "symbol": "^GSPC",
-  "name": "标普500",
-  "price": 7196.6,
-  "pct": 3.19
+  "symbol": "^DJI",
+  "name": "道琼斯",
+  "price": 48973.79,
+  "pct": 2.21
  },
  {
   "cat": "index",
-  "symbol": "^IXIC",
-  "name": "纳斯达克",
-  "price": 24420.18,
-  "pct": 4.14
+  "symbol": "^HSI",
+  "name": "恒生指数",
+  "price": 22006.64,
+  "pct": 0.61
  },
  {
   "cat": "index",
@@ -22,65 +22,51 @@
  },
  {
   "cat": "index",
-  "symbol": "^SOX",
-  "name": "费城半导体",
-  "price": 10180.03,
-  "pct": 8.65
+  "symbol": "^VIX",
+  "name": "VIX恐慌",
+  "price": 20.91,
+  "pct": 2.6
+ },
+ {
+  "cat": "commodity",
+  "symbol": "GC=F",
+  "name": "黄金",
+  "price": 3683.1,
+  "pct": -1.38
  },
  {
   "cat": "commodity",
   "symbol": "HG=F",
   "name": "铜",
-  "price": 5.46,
-  "pct": -0.36
+  "price": 5.45,
+  "pct": -0.53
  },
  {
   "cat": "commodity",
   "symbol": "NG=F",
   "name": "天然气",
-  "price": 3.57,
-  "pct": -0.94
+  "price": 3.58,
+  "pct": -0.78
  },
  {
   "cat": "forex",
   "symbol": "DX-Y.NYB",
   "name": "美元指数",
-  "price": 106.04,
-  "pct": -0.01
+  "price": 106.09,
+  "pct": 0.05
  },
  {
   "cat": "forex",
-  "symbol": "USDCNH=X",
-  "name": "离岸人民币",
-  "price": 6.71,
-  "pct": -0.04
- },
- {
-  "cat": "forex",
-  "symbol": "USDJPY=X",
-  "name": "美元日元",
-  "price": 161.3,
-  "pct": -0.1
- },
- {
-  "cat": "crypto",
-  "symbol": "BTCUSDT",
-  "name": "BTC",
-  "price": 44632.96,
-  "pct": -1.27
+  "symbol": "EURUSD=X",
+  "name": "欧元美元",
+  "price": 1.07,
+  "pct": -0.05
  },
  {
   "cat": "crypto",
   "symbol": "SOLUSDT",
   "name": "SOL",
-  "price": 55.39,
-  "pct": -1.79
- },
- {
-  "cat": "crypto",
-  "symbol": "BNBUSDT",
-  "name": "BNB",
-  "price": 432.4,
-  "pct": -0.39
+  "price": 55.25,
+  "pct": -1.85
  }
 ]
