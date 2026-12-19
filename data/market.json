@@ -15,13 +15,6 @@
  },
  {
   "cat": "index",
-  "symbol": "^HSI",
-  "name": "恒生指数",
-  "price": 22006.64,
-  "pct": 0.61
- },
- {
-  "cat": "index",
   "symbol": "000001.SS",
   "name": "上证指数",
   "price": 3619.74,
@@ -50,6 +43,13 @@
  },
  {
   "cat": "commodity",
+  "symbol": "HG=F",
+  "name": "铜",
+  "price": 5.47,
+  "pct": -0.27
+ },
+ {
+  "cat": "commodity",
   "symbol": "NG=F",
   "name": "天然气",
   "price": 3.57,
@@ -57,30 +57,23 @@
  },
  {
   "cat": "forex",
-  "symbol": "USDJPY=X",
-  "name": "美元日元",
-  "price": 161.78,
-  "pct": 0.2
+  "symbol": "DX-Y.NYB",
+  "name": "美元指数",
+  "price": 106.44,
+  "pct": 0.37
+ },
+ {
+  "cat": "forex",
+  "symbol": "USDCNH=X",
+  "name": "离岸人民币",
+  "price": 6.71,
+  "pct": -0.03
  },
  {
   "cat": "crypto",
-  "symbol": "BTCUSDT",
-  "name": "BTC",
-  "price": 46908.51,
-  "pct": 5.14
- },
- {
-  "cat": "crypto",
-  "symbol": "SOLUSDT",
-  "name": "SOL",
-  "price": 59.46,
-  "pct": 7.15
- },
- {
-  "cat": "crypto",
-  "symbol": "XRPUSDT",
-  "name": "XRP",
-  "price": 0.79,
-  "pct": 2.96
+  "symbol": "BNBUSDT",
+  "name": "BNB",
+  "price": 453.1,
+  "pct": 4.42
  }
 ]
