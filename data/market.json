@@ -1,13 +1,6 @@
 [
  {
   "cat": "index",
-  "symbol": "^GSPC",
-  "name": "标普500",
-  "price": 7301.33,
-  "pct": 1.46
- },
- {
-  "cat": "index",
   "symbol": "^IXIC",
   "name": "纳斯达克",
   "price": 24888.18,
@@ -22,10 +15,10 @@
  },
  {
   "cat": "index",
-  "symbol": "^HSI",
-  "name": "恒生指数",
-  "price": 22006.64,
-  "pct": 0.61
+  "symbol": "000001.SS",
+  "name": "上证指数",
+  "price": 3619.74,
+  "pct": 0.1
  },
  {
   "cat": "index",
@@ -43,17 +36,17 @@
  },
  {
   "cat": "commodity",
-  "symbol": "GC=F",
-  "name": "黄金",
-  "price": 3675.1,
-  "pct": -1.59
- },
- {
-  "cat": "commodity",
   "symbol": "HG=F",
   "name": "铜",
   "price": 5.47,
   "pct": -0.27
+ },
+ {
+  "cat": "commodity",
+  "symbol": "NG=F",
+  "name": "天然气",
+  "price": 3.57,
+  "pct": -1.0
  },
  {
   "cat": "forex",
@@ -78,9 +71,23 @@
  },
  {
   "cat": "crypto",
+  "symbol": "BTCUSDT",
+  "name": "BTC",
+  "price": 47068.15,
+  "pct": 4.59
+ },
+ {
+  "cat": "crypto",
+  "symbol": "ETHUSDT",
+  "name": "ETH",
+  "price": 1564.11,
+  "pct": 8.36
+ },
+ {
+  "cat": "crypto",
   "symbol": "SOLUSDT",
   "name": "SOL",
-  "price": 59.76,
-  "pct": 5.9
+  "price": 59.69,
+  "pct": 6.76
  }
 ]
