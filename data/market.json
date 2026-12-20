@@ -14,20 +14,6 @@
   "pct": 1.92
  },
  {
-  "cat": "index",
-  "symbol": "^DJI",
-  "name": "道琼斯",
-  "price": 49574.63,
-  "pct": 1.23
- },
- {
-  "cat": "index",
-  "symbol": "399001.SZ",
-  "name": "深证成指",
-  "price": 10722.55,
-  "pct": -0.84
- },
- {
   "cat": "commodity",
   "symbol": "GC=F",
   "name": "黄金",
@@ -56,20 +42,6 @@
   "pct": -0.57
  },
  {
-  "cat": "commodity",
-  "symbol": "NG=F",
-  "name": "天然气",
-  "price": 3.57,
-  "pct": -1.0
- },
- {
-  "cat": "forex",
-  "symbol": "USDCNH=X",
-  "name": "离岸人民币",
-  "price": 6.71,
-  "pct": -0.03
- },
- {
   "cat": "forex",
   "symbol": "USDJPY=X",
   "name": "美元日元",
@@ -80,14 +52,21 @@
   "cat": "crypto",
   "symbol": "BTCUSDT",
   "name": "BTC",
-  "price": 46341.79,
-  "pct": -1.41
+  "price": 46553.34,
+  "pct": -1.31
  },
  {
   "cat": "crypto",
-  "symbol": "SOLUSDT",
-  "name": "SOL",
-  "price": 59.17,
-  "pct": -1.65
+  "symbol": "BNBUSDT",
+  "name": "BNB",
+  "price": 451.2,
+  "pct": -0.46
+ },
+ {
+  "cat": "crypto",
+  "symbol": "XRPUSDT",
+  "name": "XRP",
+  "price": 0.78,
+  "pct": -1.41
  }
 ]
