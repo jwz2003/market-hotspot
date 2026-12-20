@@ -21,25 +21,11 @@
   "pct": 0.1
  },
  {
-  "cat": "index",
-  "symbol": "399001.SZ",
-  "name": "深证成指",
-  "price": 10722.55,
-  "pct": -0.84
- },
- {
   "cat": "commodity",
   "symbol": "CL=F",
   "name": "WTI原油",
   "price": 80.69,
   "pct": -0.27
- },
- {
-  "cat": "commodity",
-  "symbol": "HG=F",
-  "name": "铜",
-  "price": 5.45,
-  "pct": -0.57
  },
  {
   "cat": "commodity",
@@ -50,10 +36,10 @@
  },
  {
   "cat": "forex",
-  "symbol": "USDCNH=X",
-  "name": "离岸人民币",
-  "price": 6.71,
-  "pct": -0.03
+  "symbol": "DX-Y.NYB",
+  "name": "美元指数",
+  "price": 106.44,
+  "pct": 0.14
  },
  {
   "cat": "forex",
@@ -63,24 +49,10 @@
   "pct": 0.2
  },
  {
-  "cat": "forex",
-  "symbol": "EURUSD=X",
-  "name": "欧元美元",
-  "price": 1.07,
-  "pct": -0.58
- },
- {
   "cat": "crypto",
-  "symbol": "BTCUSDT",
-  "name": "BTC",
-  "price": 46521.21,
-  "pct": -1.56
- },
- {
-  "cat": "crypto",
-  "symbol": "BNBUSDT",
-  "name": "BNB",
-  "price": 451.4,
-  "pct": -0.96
+  "symbol": "SOLUSDT",
+  "name": "SOL",
+  "price": 59.9,
+  "pct": -0.91
  }
 ]
