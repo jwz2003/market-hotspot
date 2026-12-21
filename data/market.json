@@ -1,58 +1,44 @@
 [
  {
   "cat": "index",
-  "symbol": "000001.SS",
-  "name": "上证指数",
-  "price": 3624.26,
-  "pct": 0.12
+  "symbol": "^VIX",
+  "name": "VIX恐慌",
+  "price": 17.0,
+  "pct": -2.24
  },
  {
-  "cat": "index",
-  "symbol": "^SOX",
-  "name": "费城半导体",
-  "price": 10125.62,
-  "pct": -0.68
+  "cat": "commodity",
+  "symbol": "SI=F",
+  "name": "白银",
+  "price": 42.22,
+  "pct": -2.14
  },
  {
   "cat": "commodity",
   "symbol": "NG=F",
   "name": "天然气",
   "price": 3.48,
-  "pct": -2.44
- },
- {
-  "cat": "forex",
-  "symbol": "DX-Y.NYB",
-  "name": "美元指数",
-  "price": 106.2,
-  "pct": -0.09
+  "pct": -2.6
  },
  {
   "cat": "forex",
   "symbol": "USDJPY=X",
   "name": "美元日元",
-  "price": 161.71,
-  "pct": -0.04
+  "price": 161.69,
+  "pct": -0.05
  },
  {
   "cat": "crypto",
-  "symbol": "BTCUSDT",
-  "name": "BTC",
-  "price": 44950.24,
-  "pct": -3.66
+  "symbol": "ETHUSDT",
+  "name": "ETH",
+  "price": 1473.97,
+  "pct": -4.11
  },
  {
   "cat": "crypto",
   "symbol": "SOLUSDT",
   "name": "SOL",
-  "price": 57.38,
-  "pct": -4.59
- },
- {
-  "cat": "crypto",
-  "symbol": "BNBUSDT",
-  "name": "BNB",
-  "price": 438.9,
-  "pct": -2.75
+  "price": 57.42,
+  "pct": -3.54
  }
 ]
