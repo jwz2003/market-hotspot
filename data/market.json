@@ -1,51 +1,23 @@
 [
  {
   "cat": "index",
-  "symbol": "^SOX",
-  "name": "费城半导体",
-  "price": 10015.31,
-  "pct": -1.76
+  "symbol": "^GSPC",
+  "name": "标普500",
+  "price": 7335.01,
+  "pct": 0.46
  },
  {
-  "cat": "commodity",
-  "symbol": "GC=F",
-  "name": "黄金",
-  "price": 3647.3,
-  "pct": -0.83
+  "cat": "index",
+  "symbol": "^IXIC",
+  "name": "纳斯达克",
+  "price": 24927.92,
+  "pct": 0.16
  },
  {
-  "cat": "commodity",
-  "symbol": "SI=F",
-  "name": "白银",
-  "price": 42.35,
-  "pct": -1.83
- },
- {
-  "cat": "commodity",
-  "symbol": "CL=F",
-  "name": "WTI原油",
-  "price": 81.39,
-  "pct": 0.87
- },
- {
-  "cat": "commodity",
-  "symbol": "HG=F",
-  "name": "铜",
-  "price": 5.48,
-  "pct": 0.52
- },
- {
-  "cat": "forex",
-  "symbol": "USDCNH=X",
-  "name": "离岸人民币",
-  "price": 6.71,
-  "pct": -0.01
- },
- {
-  "cat": "crypto",
-  "symbol": "SOLUSDT",
-  "name": "SOL",
-  "price": 57.74,
-  "pct": -3.8
+  "cat": "index",
+  "symbol": "^HSI",
+  "name": "恒生指数",
+  "price": 22214.8,
+  "pct": 0.95
  }
 ]
