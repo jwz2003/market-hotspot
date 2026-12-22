@@ -8,10 +8,17 @@
  },
  {
   "cat": "index",
-  "symbol": "000001.SS",
-  "name": "上证指数",
-  "price": 3603.06,
-  "pct": -0.58
+  "symbol": "^HSI",
+  "name": "恒生指数",
+  "price": 22230.68,
+  "pct": 0.07
+ },
+ {
+  "cat": "index",
+  "symbol": "399001.SZ",
+  "name": "深证成指",
+  "price": 10621.37,
+  "pct": -1.95
  },
  {
   "cat": "index",
@@ -19,13 +26,6 @@
   "name": "费城半导体",
   "price": 9662.64,
   "pct": -4.57
- },
- {
-  "cat": "commodity",
-  "symbol": "SI=F",
-  "name": "白银",
-  "price": 41.75,
-  "pct": -1.31
  },
  {
   "cat": "commodity",
@@ -45,7 +45,7 @@
   "cat": "forex",
   "symbol": "DX-Y.NYB",
   "name": "美元指数",
-  "price": 106.14,
+  "price": 106.13,
   "pct": -0.02
  },
  {
@@ -53,20 +53,27 @@
   "symbol": "USDCNH=X",
   "name": "离岸人民币",
   "price": 6.71,
-  "pct": 0.0
+  "pct": 0.03
+ },
+ {
+  "cat": "forex",
+  "symbol": "EURUSD=X",
+  "name": "欧元美元",
+  "price": 1.07,
+  "pct": -0.03
  },
  {
   "cat": "crypto",
-  "symbol": "ETHUSDT",
-  "name": "ETH",
-  "price": 1563.36,
-  "pct": 5.65
+  "symbol": "SOLUSDT",
+  "name": "SOL",
+  "price": 61.36,
+  "pct": 5.7
  },
  {
   "cat": "crypto",
-  "symbol": "BNBUSDT",
-  "name": "BNB",
-  "price": 465.0,
-  "pct": 5.61
+  "symbol": "XRPUSDT",
+  "name": "XRP",
+  "price": 0.78,
+  "pct": 3.78
  }
 ]
