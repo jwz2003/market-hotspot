@@ -1,219 +1,359 @@
 [
  {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[花园生物] 回购股份报告书",
-  "time": "2026-12-22 18:04",
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[GHPC] DISCLOSEABLE TRANSACTION ACQUISITION OF LAND USE RIGHT (Discloseable Transaction)",
+  "time": "2026-12-22 18:40",
   "level": "🟡"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[F SSIFIRONORE F SSIFIRONORE-U] 9047, 3047 NEWS",
-  "time": "2026-12-22 18:13",
+  "title": "[S-ENJOY SERVICE] POLL RESULTS OF THE 2024 AND 2025 ANNUAL GENERAL MEETINGS HELD ON 22 DECEMBER 2026 (Results of AGM / Re-election or Appoin",
+  "time": "2026-12-22 18:25",
+  "level": "🟡"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[天孚通信] 回购股份注销完成暨股份变动公告",
+  "time": "2026-12-22 18:38",
+  "level": "🟡"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[扬帆新材] 关于回购公司股份比例达到2%的公告",
+  "time": "2026-12-22 18:38",
+  "level": "🟡"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[VGT] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-22 18:39",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[HUASHI GROUP] TERMS OF REFERENCE FOR THE NOMINATION COMMITTEE OF THE BOARD OF DIRECTORS (Terms of Reference of the Nomination Committee)",
+  "title": "[CHINA COMM CONS CCCI TSR SGPSB] Notice of the Completion of Redemption and the Withdrawal of Listing Regarding CCCI Treasure Limited US Dol",
+  "time": "2026-12-22 18:36",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CHINA XLX FERT] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-22 18:36",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[GOODBABY INTL] JOINT ANNOUNCEMENT PROPOSAL FOR THE PRIVATISATION OF GOODBABY INTERNATIONAL HOLDINGS LIMITED BY THE OFFEROR BY WAY OF A SCHE",
+  "time": "2026-12-22 18:34",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[SH PHARMA] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Board/Supervisory Board Resolutions / Overseas Regulatory...<div class='fancy-",
+  "time": "2026-12-22 18:34",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[A CICC HKD] 3071 News",
+  "time": "2026-12-22 18:32",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[A CICC USD-U] 9011 News",
+  "time": "2026-12-22 18:32",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[LIANLIAN] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-22 18:32",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CAM ETH CAM ETH-U CAM ETH-R] 9046 & 3046 & 83046 News",
+  "time": "2026-12-22 18:31",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CAM BTC CAM BTC-U CAM BTC-R] 9042 & 3042 & 83042 News",
+  "time": "2026-12-22 18:31",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[SH PHARMA] CONTINUING CONNECTED TRANSACTION 2027 SALES AND PROCUREMENT FRAMEWORK AGREEMENT (Continuing Connected Transaction)",
+  "time": "2026-12-22 18:30",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[HGI BTC HGI BTC-U] 9439 & 3439 News",
+  "time": "2026-12-22 18:30",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CHI SCI&EDU IND] Written Consent of Cushman & Wakefield Limited",
+  "time": "2026-12-22 18:30",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[HGI ETH HGI ETH-U] 9179 & 3179 News",
+  "time": "2026-12-22 18:30",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[MCC] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-22 18:30",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CHI SCI&EDU IND] Written Consent of Rainbow Capital",
+  "time": "2026-12-22 18:29",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CHI SCI&EDU IND] Property Transfer Agreements",
+  "time": "2026-12-22 18:28",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[SH PHARMA] CONNECTED TRANSACTION PROPOSED PARTICIPATION IN THE ESTABLISHMENT OF THE INNOVATION INDUSTRY INVESTMENT FUND (Connected Transact",
+  "time": "2026-12-22 18:27",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[GOLDWIND] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
+  "time": "2026-12-22 18:26",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[BILIBILI-W] GRANT OF RESTRICTED SHARE UNITS (Share Scheme)",
+  "time": "2026-12-22 18:24",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[GOLDWIND] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
+  "time": "2026-12-22 18:24",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CSOP HSI ETF] 3037 news",
+  "time": "2026-12-22 18:23",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CHAOJU EYE CARE] CHANGE OF NAME OF PRINCIPAL SHARE REGISTRAR AND TRANSFER OFFICE AND REGISTERED OFFICE IN CAYMAN ISLANDS (Other - Miscellan",
+  "time": "2026-12-22 18:23",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[SINOTRUK] POLL RESULTS OF 2026 EXTRAORDINARY GENERAL MEETING (Results of EGM/SGM)",
+  "time": "2026-12-22 18:22",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[BOSERA STAR50 BOSERA STAR50-R] Stock Code : 82832,2832 Information",
+  "time": "2026-12-22 18:22",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[KAISA PROSPER] DELAY IN DESPATCH OF CIRCULAR (Continuing Connected Transaction / Delay in Dispatch of Circular or other Document)",
+  "time": "2026-12-22 18:20",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[AMUNDI A50 AMUNDI A50-R] 2843 & 82843 News",
+  "time": "2026-12-22 18:20",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[ANHUIEXPRESSWAY] CONNECTED TRANSACTION - CAPITAL INJECTION INTO NINGXUANHANG COMPANY (Connected Transaction)",
+  "time": "2026-12-22 18:20",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[YSB] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-22 18:19",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[AMUNDI HK35 AMUNDI HK35-R] 3012 & 83012 News",
+  "time": "2026-12-22 18:19",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[PANDO SOL] 2831 News",
+  "time": "2026-12-22 18:19",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[PANDO ETH] 3085 News",
+  "time": "2026-12-22 18:18",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[HJ SCIENCE-B] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-22 18:17",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[名家汇] 关于累计及重大诉讼、仲裁情况的进展公告（三十）",
+  "time": "2026-12-22 18:38",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[信音电子] 2026年第二次临时股东会决议公告",
+  "time": "2026-12-22 18:38",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[爱美客] 北京海润天睿律师事务所关于爱美客技术发展股份有限公司2026年第三次临时股东会的法律意见书",
+  "time": "2026-12-22 18:38",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[爱美客] 2026年第三次临时股东会决议公告",
+  "time": "2026-12-22 18:38",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[睿智医药] 关于全资子公司与专业投资机构共同投资的公告",
+  "time": "2026-12-22 18:38",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[蕾奥规划] 第四届董事会第九次会议决议公告",
+  "time": "2026-12-22 18:38",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[浙矿股份] 浙矿重工股份有限公司关于控股股东、实际控制人部分股份质押及解除质押的公告",
+  "time": "2026-12-22 18:38",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[中机认检] 中泰证券股份有限公司关于中机寰宇认证检验股份有限公司2026年度持续督导培训情况的报告",
+  "time": "2026-12-22 18:38",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[赛微电子] 关于全资子公司投资的合伙企业完成工商变更登记的公告",
+  "time": "2026-12-22 18:30",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[可孚医疗] 关于为子公司提供担保的进展公告",
+  "time": "2026-12-22 18:16",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[天亿马] 关于2023年限制性股票激励计划第二类限制性股票首次授予部分第三个归属期归属结果暨股份上市公告",
   "time": "2026-12-22 18:12",
   "level": "🟢"
  },
  {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[EPI (HOLDINGS)] DISCLOSEABLE TRANSACTION - PROVISION OF LOAN FACILITY TO AN INDEPENDENT THIRD PARTY (Discloseable Transaction)",
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[新研股份] 关于重整财务投资人限售股份上市流通的提示性公告",
   "time": "2026-12-22 18:12",
   "level": "🟢"
  },
  {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CAM HKHIDIV CAM HKHIDIV A CAM HKHIDIV-U CAM HKHIDIV A-U CAM HKHIDIV-R CAM HKHIDIV A-R] Stock Code: 3590 3592 41590 41592 83590 83592 Inform",
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[慧博云通] 关于获得政府补助的公告",
   "time": "2026-12-22 18:12",
   "level": "🟢"
  },
  {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[SKY BLUE 11] DISCLOSEABLE TRANSACTION IN RELATION TO AN ASSIGNMENT OF RECEIVABLES (Discloseable Transaction)",
-  "time": "2026-12-22 18:10",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[COSCO SHIP DEV] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
-  "time": "2026-12-22 18:10",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[MCC] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Board/Supervisory Board Resolutions)",
-  "time": "2026-12-22 18:09",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[BEISEN HOLDING] Next Day Disclosure Return (Share Buyback / Others)",
-  "time": "2026-12-22 18:06",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[SUNAC SERVICES] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-22 18:06",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[YIXIN] Next Day Disclosure Return (Share Buybacks) (Share Buyback)",
-  "time": "2026-12-22 18:04",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[BEISEN HOLDING] VOLUNTARY ANNOUNCEMENT - CANCELLATION OF TREASURY SHARES (Other - Miscellaneous)",
-  "time": "2026-12-22 18:04",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[ZHIHUI MINING] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-22 18:04",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[WISE SSE50ETF] WISE SSE50 ETF <03024> INFORMATION",
-  "time": "2026-12-22 18:03",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[TSAKER NE] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-22 18:03",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[JUNSHI BIO] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-22 18:03",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[WISECSIHK100ETF] WISE CSIHK100 ETF <02825> INFORMATION",
-  "time": "2026-12-22 18:02",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[BOCGBACLIMATE BOCGBACLIMATE-R] BOCHK GBA Climate Transition ETF <03129, 83129> Information",
-  "time": "2026-12-22 18:01",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CDB LEASING] DISCLOSEABLE TRANSACTION - IN RELATION TO THE PURCHASE OF INFORMATION TECHNOLOGY COMPUTER EQUIPMENT FOR OPERATING LEASE BUSINE",
-  "time": "2026-12-22 18:00",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[HGI STAR CHIP HGI STAR CHIP-U] Stock Code: 3559 Information",
-  "time": "2026-12-22 18:00",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[BASECARE-B] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-22 18:00",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[WISE NEWECONESG] WISE NEWECONESG ETF <03182> INFORMATION",
-  "time": "2026-12-22 17:59",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CMOC] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-22 17:59",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[BOS HKKRSEMI] Stock Code : 3516 Information",
-  "time": "2026-12-22 17:58",
-  "level": "🟢"
- },
- {
   "src": "巨潮",
   "market": "A股",
-  "title": "[ST启设] 简式权益变动报告书",
-  "time": "2026-12-22 18:10",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[花园生物] 关于控股股东部分股份质押的公告",
-  "time": "2026-12-22 18:04",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[航新科技] 关于增加公司注册资本及修订公司章程的进展公告",
-  "time": "2026-12-22 17:56",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[航新科技] 关于2026年度申请综合授信及担保额度的进展公告",
-  "time": "2026-12-22 17:56",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[宜通世纪] 关于涉及诉讼事项的进展暨收到《民事裁定书》的公告",
-  "time": "2026-12-22 17:52",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[德石股份] 投资者关系活动记录表",
-  "time": "2026-12-22 17:46",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[唯特偶] 关于完成工商变更登记的公告",
-  "time": "2026-12-22 17:40",
+  "title": "[ST启设] 关于股东权益变动的提示性公告",
+  "time": "2026-12-22 18:12",
   "level": "🟢"
  }
 ]
