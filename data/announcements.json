@@ -1,5 +1,40 @@
 [
  {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[SF REIT] Joint Announcement - Poll Results of the EGM Held on 23 December 2026 in relation to (1) Proposed Very Substantial Disposal and Co",
+  "time": "2026-12-23 18:36",
+  "level": "🔴"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[*ST赛为] 关于股票交易严重异常波动暨退市风险的提示性公告",
+  "time": "2026-12-23 18:32",
+  "level": "🔴"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[惠城环保] 关于取得金融机构股票回购贷款承诺函的公告",
+  "time": "2026-12-23 18:24",
+  "level": "🟡"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[中赋科技] 关于回购股份方案的公告",
+  "time": "2026-12-23 18:22",
+  "level": "🟡"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[松原安全] 关于回购公司股份比例达到1%暨回购进展公告",
+  "time": "2026-12-23 18:22",
+  "level": "🟡"
+ },
+ {
   "src": "巨潮",
   "market": "A股",
   "title": "[特锐德] 关于公司及子公司预中标国网项目的提示性公告",
@@ -7,94 +42,423 @@
   "level": "🟡"
  },
  {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[网宿科技] 关于回购股份注销完成暨股份变动的公告",
-  "time": "2026-12-23 17:46",
-  "level": "🟡"
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CHINA CHUNLAI] VOLUNTARY ANNOUNCEMENT - ENTERING INTO THE LOAN AGREEMENTS (Other - Miscellaneous)",
+  "time": "2026-12-23 18:41",
+  "level": "🟢"
  },
  {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[网宿科技] 关于持股5%以上股东持有权益比例因公司回购股份注销完成被动触及5%整数倍的提示性公告",
-  "time": "2026-12-23 17:44",
-  "level": "🟡"
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[PANDO BITCOIN] 2818 News",
+  "time": "2026-12-23 18:41",
+  "level": "🟢"
  },
  {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[中集环科] 关于中证中小投资者服务中心有限责任公司公开征集表决权的公告",
-  "time": "2026-12-23 18:06",
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[JIANGXI BANK] ENTERING INTO THE DOMESTIC SHARE SUBSCRIPTION AGREEMENT (Issue of Shares under a Specific Mandate / Placing)",
+  "time": "2026-12-23 18:41",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[DEEWIN] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-23 18:41",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[A PANDO INNO] 3056 News",
+  "time": "2026-12-23 18:40",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[MCC] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-23 18:39",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[DELTON] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
+  "time": "2026-12-23 18:37",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[A CSOP RMB MM] 3122 NEWS",
+  "time": "2026-12-23 18:36",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[NAYUKI] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-23 18:36",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[A CSOP USD MM] 3096 NEWS",
+  "time": "2026-12-23 18:36",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[A CSOP HKD MM] 3053 NEWS",
+  "time": "2026-12-23 18:35",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[ZTE] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
+  "time": "2026-12-23 18:35",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[PLAYMATES TOYS] Next Day Disclosure Returns (Share Buyback)",
+  "time": "2026-12-23 18:35",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[JNCEC] VOLUNTARY ANNOUNCEMENT RECEIPT OF RENEWABLE ENERGY POWER SUBSIDY (Other - Business Update / Other - Miscellaneous)",
+  "time": "2026-12-23 18:34",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CTIHK] DOCUMENTS ON DISPLAY - RENEWAL OF CONTINUING CONNECTED TRANSACTIONS",
+  "time": "2026-12-23 18:34",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[ZTE] CONTINUING CONNECTED TRANSACTIONS PURCHASES OF RAW MATERIALS FROM ZHONGXINGXIN (Continuing Connected Transaction)",
+  "time": "2026-12-23 18:33",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[BIDU-W BIDU-WR] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-23 18:33",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[GOLDROCK FINTEC] TRANSFER OF LISTING FROM GEM TO THE MAIN BOARD OF THE STOCK EXCHANGE OF HONG KONG LIMITED (Transfer of listing from GEM to",
+  "time": "2026-12-23 18:32",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[EACON] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-23 18:32",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[WEBX INTL HLDGS] RESIGNATION OF CHIEF EXECUTIVE OFFICER (Change in Chief Executive)",
+  "time": "2026-12-23 18:30",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[TRANSWARP] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
+  "time": "2026-12-23 18:30",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[TIAN LUN GAS] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-23 18:29",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[GREENTOWN SER] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-23 18:28",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[DRINDA] CHANGE OF COMPANY WEBSITE (Change in Company Website)",
+  "time": "2026-12-23 18:28",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CAM HKUS AI CAM HKUS AI-U CAM HKUS AI-R] Announcement - Rebalancing of the Index (Matters relating to Collective Investment Schemes)",
+  "time": "2026-12-23 18:27",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[MIN XIN HOLD] SUPPLEMENTAL ANNOUNCEMENT PURSUANT TO RULE 13.18 OF THE LISTING RULES (Loan Agreement with Specific Performance Covenant)",
+  "time": "2026-12-23 18:27",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[TSUGAMI CHINA] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-23 18:27",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CSOP HSI ETF] 3037 news",
+  "time": "2026-12-23 18:26",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[DMALL] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-23 18:26",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[DELTON] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-23 18:25",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[SHOUGANG CENT] CONTINUING CONNECTED TRANSACTION - NEW FINANCE SERVICES AGREEMENT (Continuing Connected Transaction)",
+  "time": "2026-12-23 18:24",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CTIHK] Notification Letter and Reply Form to Non-Registered Shareholders - Notice of Publication of Circular and Notice of Extraordinary Ge",
+  "time": "2026-12-23 18:23",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[SYNTRUST GK] FORM OF PROXY FOR USE AT THE EXTRAORDINARY GENERAL MEETING OF THE COMPANY TO BE HELD ON FRIDAY, 8 JANUARY 2027 OR AT ANY ADJOU",
+  "time": "2026-12-23 18:23",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[BOS HKKRSEMI] Stock Code : 3516 Information",
+  "time": "2026-12-23 18:22",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[FREETECH] POLL RESULTS OF THE EXTRAORDINARY GENERAL MEETING HELD ON 23 DECEMBER 2026 (Results of EGM/SGM)",
+  "time": "2026-12-23 18:21",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[ZTE] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Board/Supervisory Board Resolutions)",
+  "time": "2026-12-23 18:21",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[SYNTRUST GK] NOTICE OF EXTRAORDINARY GENERAL MEETING (Notice of EGM/SGM / Closure of Books or Change of Book Closure Period)",
+  "time": "2026-12-23 18:20",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CTIHK] Notification Letter and Reply Form to Existing Registered Shareholders - Notice of Publication of Circular and Notice of Extraordina",
+  "time": "2026-12-23 18:20",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CANGGANGRAILWAY] (1) POLL RESULTS OF THE EXTRAORDINARY GENERAL MEETING HELD ON 23 DECEMBER 2026; AND (2) GRANT OF WHITEWASH WAIVER (Announc",
+  "time": "2026-12-23 18:20",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[联合光电] 关于收到中国证券监督管理委员会《关于同意中山联合光电科技股份有限公司发行股份购买资产并募集配套资金注册的批复》的公告",
-  "time": "2026-12-23 18:02",
+  "title": "[深圳瑞捷] 关于深圳瑞捷技术股份有限公司2026年第三次临时股东会的法律意见书",
+  "time": "2026-12-23 18:38",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[汉宇集团] 关于控股股东部分股份质押及解除质押的公告",
-  "time": "2026-12-23 17:58",
+  "title": "[ST福能] 关于诉讼进展的公告",
+  "time": "2026-12-23 18:36",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[辰奕智能] 广东辰奕智能科技股份有限公司首次公开发行前已发行股份上市流通提示性公告",
-  "time": "2026-12-23 17:54",
+  "title": "[友讯达] 国浩律师(深圳)事务所关于友讯达股份有限公司二〇二六年第二次临时股东会法律意见书",
+  "time": "2026-12-23 18:36",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[辰奕智能] 兴业证券股份有限公司关于广东辰奕智能科技股份有限公司首次公开发行前已发行股份上市流通的核查意见",
-  "time": "2026-12-23 17:52",
+  "title": "[云汉芯城] 投资者关系活动记录表",
+  "time": "2026-12-23 18:36",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[天振股份] 关于公司取得发明专利证书的公告",
-  "time": "2026-12-23 17:46",
+  "title": "[友讯达] 2026年第二次临时股东会决议公告",
+  "time": "2026-12-23 18:34",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[商络电子] 关于公司担保情况的进展公告",
-  "time": "2026-12-23 17:44",
+  "title": "[朗源股份] 关于公司控股股东的普通合伙人暨执行事务合伙人涉及仲裁的公告",
+  "time": "2026-12-23 18:34",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[荣信文化] 关于出售参股公司CDP股权的进展公告",
-  "time": "2026-12-23 17:42",
+  "title": "[博达新能] 无锡博达新能科技股份有限公司控股股东部分股份补充质押的公告",
+  "time": "2026-12-23 18:34",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[汉朔科技] 关于为控股子公司提供担保的进展公告",
-  "time": "2026-12-23 17:42",
+  "title": "[ST华铭] 关于“华铭定转”本息兑付进展的公告",
+  "time": "2026-12-23 18:34",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[新莱福] 关于发行股份及支付现金购买资产并募集配套资金暨关联交易事项获得中国证监会同意注册批复的公告",
-  "time": "2026-12-23 17:42",
+  "title": "[南凌科技] 广东信达律师事务所关于南凌科技2026年第三次临时股东会的法律意见书",
+  "time": "2026-12-23 18:32",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[宁德时代] 关于2021年股票期权与限制性股票激励计划部分股票期权注销完成的公告",
-  "time": "2026-12-23 17:40",
+  "title": "[南凌科技] 2026年第三次临时股东会决议公告",
+  "time": "2026-12-23 18:30",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[ST朗进] 北京植德（青岛）律师事务所关于山东朗进科技股份有限公司2026年第六次临时股东会的法律意见书",
+  "time": "2026-12-23 18:28",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[ST朗进] 山东朗进科技股份有限公司2026年第六次临时股东会决议公告",
+  "time": "2026-12-23 18:26",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[中赋科技] 第四届董事会第二十八次会议决议公告",
+  "time": "2026-12-23 18:24",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[中赋科技] 对外投资管理制度",
+  "time": "2026-12-23 18:22",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[中赋科技] 关于择期召开2027年第一次临时股东会的通知",
+  "time": "2026-12-23 18:22",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[铭利达] 股票交易异常波动公告",
+  "time": "2026-12-23 18:22",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[天亿马] 关于实际控制人部分股份质押及解除质押的公告",
+  "time": "2026-12-23 18:18",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[蓝英装备] 2026年第二次临时股东会的法律意见书",
+  "time": "2026-12-23 18:18",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[蓝英装备] 2026年第二次临时股东会决议公告",
+  "time": "2026-12-23 18:16",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[华中数控] 2026年第六次临时股东会决议公告",
+  "time": "2026-12-23 18:12",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[华中数控] 北京市嘉源律师事务所关于武汉华中数控股份有限公司2026年第六次临时股东会的法律意见书",
+  "time": "2026-12-23 18:10",
   "level": "🟢"
  }
 ]
