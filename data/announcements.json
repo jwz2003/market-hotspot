@@ -1,387 +1,212 @@
 [
  {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CMBC CAPITAL] NEXT DAY DISCLOSURE RETURN (Share Buyback)",
-  "time": "2026-12-23 18:51",
-  "level": "🟡"
- },
- {
   "src": "巨潮",
   "market": "A股",
-  "title": "[名家汇] 回购股份报告书",
-  "time": "2026-12-23 19:06",
-  "level": "🟡"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[COMEC] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Issue of Securities and Related Matters)",
-  "time": "2026-12-23 19:09",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[COMEC] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Issue of Securities and Related Matters)",
-  "time": "2026-12-23 19:08",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[YUEN KEE FOOD] AMENDMENTS TO THE ARTICLES OF ASSOCIATION (Amendment of Constitutional Documents)",
-  "time": "2026-12-23 19:07",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[COMEC] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Issue of Securities and Related Matters)",
-  "time": "2026-12-23 19:06",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CAM HSBIOTECH CAM HSBIOTECH-U CAM HSBIOTECH-R] Summary Information",
-  "time": "2026-12-23 19:05",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[A CAM RMB MM A CAM RMB MM-R] Summary Information",
-  "time": "2026-12-23 19:04",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CAM MSCI A50 CAM HSI ESG CAM HSI ESG-U CAM MSCI A50-U CAM MSCI A50-R CAM HSI ESG-R] Summary Information",
-  "time": "2026-12-23 19:04",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CAM HS TECH CAM HS TECH-U CAM HS TECH-R] Summary Information",
-  "time": "2026-12-23 19:04",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[HAIER SMARTHOME] Next Day Disclosure Return (Others)",
-  "time": "2026-12-23 19:04",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[COMEC] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Board/Supervisory Board Resolutions)",
-  "time": "2026-12-23 19:03",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[PP BEDROCK PREMIA STAR50 PP CN NEWECON PREMIA TW50 PREMIA STAR50-U PREMIA TW50A-U PP CN NEWECON-U PP BEDROCK-U PREMIA STAR50-R] 2803, 9803,",
-  "time": "2026-12-23 19:03",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[HGI ESGLEADER HGI ESGLEADER-R] ETF_HKEX_Price_23122026_EN",
-  "time": "2026-12-23 19:03",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[DC CG HKEXBURSA] 3143 NEWS",
-  "time": "2026-12-23 19:03",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[EFUNDHSIESG] 3039 Information",
-  "time": "2026-12-23 19:02",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[YUEN KEE FOOD] Articles of Association",
-  "time": "2026-12-23 19:02",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[HGI MSCI CN A HGI MSCI CN A-R] HARVEST MSCI CHINA A INDEX ETF <83118> <3118> INFORMATION",
-  "time": "2026-12-23 19:02",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[TIANQI LITHIUM] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Business Update)",
-  "time": "2026-12-23 19:01",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CR BEVERAGE] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-23 19:01",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[LIANLIAN] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-23 19:01",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CHINA RUYI] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-23 19:00",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[TSAKER NE] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-23 18:58",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[BOJUN EDU] PROPOSED AMENDMENTS TO THE ARTICLES OF ASSOCIATION (Amendment of Constitutional Documents)",
-  "time": "2026-12-23 18:57",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[JINCHUAN INTL] Next Day Disclosure Return (Others)",
-  "time": "2026-12-23 18:56",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[HUITONGDA NET] Next Day Disclosure Returns (Share Buyback)",
-  "time": "2026-12-23 18:55",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[BOS CSOE HIDV BOS CSOE HIDV-U BOS CSOE HIDV-R] 03437 & 09437 & 83437 news",
-  "time": "2026-12-23 18:55",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[HUA HONG GRACE] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
-  "time": "2026-12-23 18:54",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[SIGENERGY] (Revised) Monthly Return of Equity Issuer on Movements in Securities for November 2026",
-  "time": "2026-12-23 18:53",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[SIGENERGY] (Revised) Next Day Disclosure Return (Others)",
-  "time": "2026-12-23 18:53",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[NATURAL FOOD IH] Next Day Disclosure Return-Share Buyback (Share Buyback)",
-  "time": "2026-12-23 18:52",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[HUAYAN ROBOTICS] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-23 18:52",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[VGT] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-23 18:51",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[TJ SCIM B3912] PARTIAL REPURCHASE AND CANCELLATION OF U.S.$240,489,000 1.60 PER CENT. BONDS DUE 2039 (STOCK CODE: 40106) (Redemption or Rep",
-  "time": "2026-12-23 18:50",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[AMUNDI HK35 AMUNDI HK35-R] 3012 & 83012 News",
-  "time": "2026-12-23 18:50",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[AMUNDI A50 AMUNDI A50-R] 2843 & 82843 News",
-  "time": "2026-12-23 18:49",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[HUASHI GROUP] (1)PROPOSED CAPITAL REDUCTION OF ISSUED SHARES AND SUBDIVISION OF UNISSUED SHARES; AND (2) PROPOSED CHANGE IN BOARD LOT SIZE ",
-  "time": "2026-12-23 18:49",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[A PANDO BLKC] 3112 News",
-  "time": "2026-12-23 18:49",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[HTPCG HKKRSEMI] 3569 NEWS",
-  "time": "2026-12-23 18:49",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CHINA CHENGTONG] MAJOR TRANSACTION - SALE AND LEASEBACK ARRANGEMENT (Major Transaction)",
-  "time": "2026-12-23 18:49",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[HGI BTC HGI BTC-U] 9439 & 3439 News",
-  "time": "2026-12-23 18:48",
+  "title": "[星源卓镁] 关于全资子公司发生火灾事故的进展公告",
+  "time": "2026-12-23 19:30",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[隆利科技] 投资者关系活动记录表",
-  "time": "2026-12-23 19:08",
+  "title": "[未来电器] 投资者关系活动记录表",
+  "time": "2026-12-23 19:22",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[易天股份] 广东竞德律师事务所关于深圳市易天自动化设备股份有限公司2026年第一次临时股东会的法律意见书",
-  "time": "2026-12-23 19:06",
+  "title": "[博世科] 2026年第二次临时股东会的法律意见书",
+  "time": "2026-12-23 19:20",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[易天股份] 关于2026年第一次临时股东会决议公告",
-  "time": "2026-12-23 19:04",
+  "title": "[ST信源] 国投证券股份有限公司关于北京北信源软件股份有限公司延期归还闲置募集资金并继续用于暂时补充流动资金的核查意见",
+  "time": "2026-12-23 19:20",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[交大思诺] 北京交大思诺科技股份有限公司2026年第二次临时股东会决议公告",
-  "time": "2026-12-23 19:04",
+  "title": "[家联科技] 宁波家联科技股份有限公司最近一年的财务报告及其审计报告以及最近一期的财务报告",
+  "time": "2026-12-23 19:20",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[交大思诺] 北京市天元律师事务所关于北京交大思诺科技股份有限公司2026年第二次临时股东会的法律意见",
-  "time": "2026-12-23 19:02",
+  "title": "[家联科技] 北京观韬律师事务所关于宁波家联科技股份有限公司2026年度向特定对象发行A股股票的法律意见书",
+  "time": "2026-12-23 19:20",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[港迪技术] 中泰证券股份有限公司关于武汉港迪技术股份有限公司及子公司使用部分闲置募集资金进行现金管理及募集资金余额以协定存款、通知存款方式存放的核查意见",
-  "time": "2026-12-23 18:44",
+  "title": "[家联科技] 兴业证券股份有限公司关于宁波家联科技股份有限公司2026年度向特定对象发行A股股票之发行保荐书",
+  "time": "2026-12-23 19:20",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[港迪技术] 关于公司及子公司使用部分闲置募集资金及募集资金余额以协定存款、通知存款方式存放的公告",
-  "time": "2026-12-23 18:42",
+  "title": "[斯迪克] 关于选举第六届董事会职工代表董事的公告",
+  "time": "2026-12-23 19:19",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[港迪技术] 第二届董事会第十九次会议决议公告",
-  "time": "2026-12-23 18:42",
+  "title": "[斯迪克] 关于向子公司增资的公告",
+  "time": "2026-12-23 19:19",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[隆华科技] 关于参股公司增资扩股暨关联交易的公告",
-  "time": "2026-12-23 18:42",
+  "title": "[斯迪克] 2026年限制性股票激励计划激励对象名单（首次授予日）",
+  "time": "2026-12-23 19:19",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[隆华科技] 第六届董事会第十五次会议决议公告",
-  "time": "2026-12-23 18:40",
+  "title": "[斯迪克] 关于向2026年限制性股票激励计划激励对象首次授予限制性股票的公告",
+  "time": "2026-12-23 19:19",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[新特电气] 新特电气2026年第四次临时股东会的法律意见书",
-  "time": "2026-12-23 18:40",
+  "title": "[斯迪克] 上海荣正企业咨询服务（集团）股份有限公司关于江苏斯迪克新材料科技股份有限公司2026年限制性股票激励计划首次授予及调整相关事项之独立财务顾问报告",
+  "time": "2026-12-23 19:19",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[新特电气] 2026年第四次临时股东会决议公告",
-  "time": "2026-12-23 18:40",
+  "title": "[斯迪克] 北京市天元律师事务所关于江苏斯迪克新材料科技股份有限公司2026年限制性股票激励计划相关调整及授予事项的法律意见书",
+  "time": "2026-12-23 19:19",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[深圳瑞捷] 2026年第三次临时股东会决议公告",
-  "time": "2026-12-23 18:40",
+  "title": "[斯迪克] 董事会薪酬与考核委员会关于公司2026年限制性股票激励计划首次授予相关事项的核查意见",
+  "time": "2026-12-23 19:19",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[南凌科技] 2026年第三次临时股东会决议公告",
-  "time": "2026-12-23 18:30",
+  "title": "[斯迪克] 关于调整2026年限制性股票激励计划首次授予部分激励对象名单的公告",
+  "time": "2026-12-23 19:19",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[斯迪克] 关于董事会完成换届选举及聘任高级管理人员、证券事务代表和内部审计部门负责人的公告",
+  "time": "2026-12-23 19:19",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[斯迪克] 北京市天元律师事务所关于江苏斯迪克新材料科技股份有限公司2026年第三次临时股东会的法律意见",
+  "time": "2026-12-23 19:19",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[斯迪克] 2026年第三次临时股东会决议公告",
+  "time": "2026-12-23 19:19",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[斯迪克] 第六届董事会第一次会议决议公告",
+  "time": "2026-12-23 19:19",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[博世科] 2026年第二次临时股东会决议公告",
+  "time": "2026-12-23 19:18",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[家联科技] 兴业证券股份有限公司关于宁波家联科技股份有限公司2026年度向特定对象发行A股股票之上市保荐书",
+  "time": "2026-12-23 19:18",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[ST信源] 关于延期归还闲置募集资金并继续用于暂时补充流动资金的公告",
+  "time": "2026-12-23 19:18",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[ST信源] 第六届董事会第十一次临时会议决议公告",
+  "time": "2026-12-23 19:18",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[家联科技] 宁波家联科技股份有限公司2026年度向特定对象发行A股股票募集说明书（申报稿）",
+  "time": "2026-12-23 19:18",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[家联科技] 关于向特定对象发行股票申请获得深圳证券交易所受理的公告",
+  "time": "2026-12-23 19:18",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[航天智装] 2026年第二次临时股东会的法律意见书",
+  "time": "2026-12-23 19:14",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[航天智装] 关于使用自有资金对全资子公司增资的公告",
+  "time": "2026-12-23 19:14",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[*ST易录] 关于重整计划资本公积金转增股本除权事项的公告",
+  "time": "2026-12-23 19:14",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[*ST易录] 中国国际金融股份有限公司关于北京易华录信息技术股份有限公司调整资本公积金转增股本除权参考价格计算公式的专项意见",
+  "time": "2026-12-23 19:12",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[航天智装] 2026年第二次临时股东会决议公告",
+  "time": "2026-12-23 19:12",
   "level": "🟢"
  }
 ]
