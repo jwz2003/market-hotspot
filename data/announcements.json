@@ -1,261 +1,373 @@
 [
  {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[SANY INT'L] PROFIT WARNING ONE-OFF IMPAIRMENT LOSSES (Profit Warning / Inside Information)",
-  "time": "2026-12-28 21:06",
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "LightWave Acquisition Corp. — 5.07",
+  "time": "2026-12-28",
+  "level": "🟡"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Silver Pegasus Acquisition Corp. — 8-K",
+  "time": "2026-12-28",
+  "level": "🟡"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "SPACSphere Acquisition Corp. — 8-K",
+  "time": "2026-12-28",
+  "level": "🟡"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Gesher Acquisition Corp. II — 8-K",
+  "time": "2026-12-28",
   "level": "🟡"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[INFINITIES TECH] PROPOSED CHANGE OF AUDITOR (Change in Auditors subject to Shareholders' Approval / Suspension)",
-  "time": "2026-12-28 20:46",
+  "title": "[HS HIGH DIV] HANG SENG HIGH DIVIDEND 30 INDEX ETF <03466> INFORMATION",
+  "time": "2026-12-28 21:35",
   "level": "🟡"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[VANOV HOLDINGS] RENEWAL OF CONTINUING CONNECTED TRANSACTIONS (Continuing Connected Transaction)",
-  "time": "2026-12-28 21:05",
+  "title": "[EDDING GENOR] VOLUNTARY ANNOUNCEMENT - IND APPROVAL OF GB268 FROM THE NMPA FOR PHASE IB/II CLINICAL TRIAL IN PERIOPERATIVE BREAST CANCER (O",
+  "time": "2026-12-28 21:21",
+  "level": "🟡"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "NOMAD POWER SOLUTIONS, INC. — 8-K",
+  "time": "2026-12-28",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Kairos Pharma, LTD. — 8-K",
+  "time": "2026-12-28",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Surgery Partners, Inc. — 8-K",
+  "time": "2026-12-28",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Service Properties Trust — 8-K",
+  "time": "2026-12-28",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "CorMedix Inc. — 其他重大事件",
+  "time": "2026-12-28",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "InspireMD, Inc. — 8-K",
+  "time": "2026-12-28",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Apyx Medical Corp — 8-K",
+  "time": "2026-12-28",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Strive, Inc. — 其他重大事件",
+  "time": "2026-12-28",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "SMITHFIELD FOODS INC — 8-K",
+  "time": "2026-12-28",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "NexMetals Mining Corp. — 8-K",
+  "time": "2026-12-28",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "MIRA PHARMACEUTICALS, INC. — 8-K",
+  "time": "2026-12-28",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Fairmount Biotech Opportunities Corp. — 8-K",
+  "time": "2026-12-28",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Strategy Inc — 8-K",
+  "time": "2026-12-28",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Superplanet, Inc. — 8-K",
+  "time": "2026-12-28",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Iambic Therapeutics, Inc. — 8-K",
+  "time": "2026-12-28",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[INSILICO] Next Day Disclosure Return (Share Buyback / Others)",
-  "time": "2026-12-28 21:03",
+  "title": "[HS GOLD ETF] HANG SENG GOLD ETF < 03170> INFORMATION",
+  "time": "2026-12-28 21:37",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[CHINA VANKE] PROGRESS ANNOUNCEMENT RELATING TO DOMESTIC BONDS ISSUED BY THE COMPANY (Overseas Regulatory Announcement - Issue of Securities",
-  "time": "2026-12-28 20:59",
+  "title": "[DONGFANG ELEC] APPOINTMENT OF VICE PRESIDENT OF THE COMPANY (Change in Directors or of Important Executive Functions or Responsibilities)",
+  "time": "2026-12-28 21:36",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[ANGELALIGN] Announcement - Corporate Personnel (Change in Company Secretary)",
-  "time": "2026-12-28 20:51",
+  "title": "[BAY AREA DEV BAY AREA DEV-R] UNAUDITED OPERATING INFORMATION FOR THE MONTH OF NOVEMBER 2026 (Other - Trading Update)",
+  "time": "2026-12-28 21:35",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[SUPER STRONG] THIRD AMENDED AND RESTATED MEMORANDUM AND ARTICLES OF ASSOCIATION",
-  "time": "2026-12-28 20:50",
+  "title": "[PHILLIP HKNEWEQ] Summary Information",
+  "time": "2026-12-28 21:33",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[ANGELALIGN] Announcement - Corporate Information (Change in Registered Address or Office, Registered Place of Business in HK or Agent for..",
-  "time": "2026-12-28 20:49",
+  "title": "[EPIWORLD] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-28 21:32",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[NANFANG COMM] CONTINUING CONNECTED TRANSACTIONS RELATING TO THE 2026 FRAMEWORK PROCUREMENT AND SUPPLY AGREEMENT (Continuing Connected Trans",
-  "time": "2026-12-28 20:48",
+  "title": "[HS JAPAN TPX100] HANG SENG JAPAN TOPIX 100 INDEX ETF < 03410> INFORMATION",
+  "time": "2026-12-28 21:31",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[SUPER STRONG] POLL RESULTS OF THE ANNUAL GENERAL MEETING HELD ON 28 DECEMBER 2026 (Results of AGM)",
-  "time": "2026-12-28 20:47",
+  "title": "[FB SSH HIGH DIV] Summary Information",
+  "time": "2026-12-28 21:30",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[ZHONGSHENJIANYE] NOTICE OF EXTRAORDINARY GENERAL MEETING (Notice of EGM/SGM)",
-  "time": "2026-12-28 20:46",
+  "title": "[HSI ESG ETF] HSI ESG ENHANCED SELECT INDEX ETF<03136> INFORMATION",
+  "time": "2026-12-28 21:30",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[ZHONGSHENJIANYE] PROXY FORM FOR EXTRAORDINARY GENERAL MEETING",
-  "time": "2026-12-28 20:44",
+  "title": "[KOWLOON DEV] SUPPLEMENTAL ANNOUNCEMENT IN RELATION TO DISCLOSEABLE TRANSACTION - DISPOSAL OF 40% OF THE TOTAL ISSUED SHARE CAPITAL OF RIDEO",
+  "time": "2026-12-28 21:30",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[CAM HKGROWTH CAM HKGROWTH-U CAM HKGROWTH-R] Stock Code: 3459 9459 83459 Information",
-  "time": "2026-12-28 20:44",
+  "title": "[FB TW SEMICON] Summary Information (3076)",
+  "time": "2026-12-28 21:30",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[CAM HKHIDIV CAM HKHIDIV A CAM HKHIDIV-U CAM HKHIDIV A-U CAM HKHIDIV-R CAM HKHIDIV A-R] Stock Code: 3590 3592 41590 41592 83590 83592 Inform",
-  "time": "2026-12-28 20:43",
+  "title": "[EFUNDMSCIA50 EFUND LIQUOR EFUNDMSCIA50-R EFUND LIQUOR-R] 83111, 3111, 83189, 3189 Information",
+  "time": "2026-12-28 21:29",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[ZHONGSHENJIANYE] (1) PROPOSED SHARE CONSOLIDATION; (2) CHANGE IN BOARD LOT SIZE; AND (3) NOTICE OF EGM (Exchange or Substitution of Securit",
-  "time": "2026-12-28 20:42",
+  "title": "[Q TECH] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-28 21:29",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[HGI STAR CHIP HGI STAR CHIP-U] Stock Code: 3559 Information",
-  "time": "2026-12-28 20:42",
+  "title": "[YIDA CHINA] QUARTERLY UPDATE ON IMPLEMENTATION OF ACTION PLANS TO RESOLVE DISCLAIMER OF OPINION (Other - Business Update)",
+  "time": "2026-12-28 21:28",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[CHINA VANKE] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Issue of Securities and Related Matters)",
-  "time": "2026-12-28 20:42",
+  "title": "[KUNLUN MATERIAL] ANNOUNCEMENT OF FINAL OFFER PRICE AND ALLOTMENT RESULTS (Allotment Results)",
+  "time": "2026-12-28 21:28",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[JTF INTL] INSIDE INFORMATION CHANGE OF ADDRESS OF HEADQUARTERS AND PRINCIPAL PLACE OF BUSINESS IN THE PRC AND EARLY TERMINATION OF CONTINUI",
-  "time": "2026-12-28 20:41",
+  "title": "[HS AINDTOPETF HS AINDTOPETF-R] HANG SENG CHINA A INDUSTRY TOP INDEX ETF <83128> INFORMATION",
+  "time": "2026-12-28 21:27",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[A TK USD MM A TK USD MM-U] Stock Code: 3176 9176 Information",
-  "time": "2026-12-28 20:41",
+  "title": "[HSTECH ETF] HANG SENG TECH INDEX ETF < 03032> INFORMATION",
+  "time": "2026-12-28 21:26",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[A TK HKD MM] Stock Code: 3457 Information",
-  "time": "2026-12-28 20:39",
+  "title": "[HS FCI50 ETF] HS FCI50 ETF <02838> INFORMATION",
+  "time": "2026-12-28 21:25",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[CARSGEN-B] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-28 20:39",
+  "title": "[REPT BATTERO] Next Day Disclosure Return (Others)",
+  "time": "2026-12-28 21:22",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[CAM CNH BOND CAM CNH BOND-U CAM CNH BOND-R] Stock Code: 3551 41551 83551 Information",
-  "time": "2026-12-28 20:38",
+  "title": "[BEAUTYFARM MED] DISCLOSEABLE TRANSACTION SUBSCRIPTION OF WEALTH MANAGEMENT PRODUCTS (Discloseable Transaction)",
+  "time": "2026-12-28 21:22",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[A VP USD MM A VP USD MM-U] Stock Code: 3480 Information",
-  "time": "2026-12-28 20:37",
+  "title": "[HSCEI ETF HSCEI ETF-R] HANG SENG CHINA ENTERPRISES INDEX ETF <02828> INFORMATION",
+  "time": "2026-12-28 21:19",
   "level": "🟢"
  },
  {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[迈拓股份] 关于董事会完成换届选举及聘任高级管理人员、证券事务代表、内审部负责人的公告",
-  "time": "2026-12-28 20:44",
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[REPT BATTERO] INSIDE INFORMATION - COMPLETION OF THE FULL CIRCULATION OF H SHARES OF THE COMPANY (Inside Information)",
+  "time": "2026-12-28 21:19",
   "level": "🟢"
  },
  {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[迈拓股份] 关于选举职工代表董事的公告",
-  "time": "2026-12-28 20:44",
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[PAN ASIA DATA H] List of Directors and their Role and Function (List of Directors and their Role and Function)",
+  "time": "2026-12-28 21:17",
   "level": "🟢"
  },
  {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[迈拓股份] 江苏世纪同仁律师事务所关于迈拓仪表股份有限公司2026年第二次临时股东会法律意见书",
-  "time": "2026-12-28 20:44",
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[LEPU BIO] ARTICLES OF ASSOCIATION",
+  "time": "2026-12-28 21:17",
   "level": "🟢"
  },
  {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[迈拓股份] 迈拓仪表股份有限公司2026年第二次临时股东会决议公告",
-  "time": "2026-12-28 20:44",
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[TRACKER FUND TRACKER FUND-R] Summary Information",
+  "time": "2026-12-28 21:17",
   "level": "🟢"
  },
  {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[迈拓股份] 第四届董事会第一次会议决议公告",
-  "time": "2026-12-28 20:44",
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[PAN ASIA DATA H] (1) RESIGNATION OF INDEPENDENT NON-EXECUTIVE DIRECTORS; (2) APPOINTMENT OF NON-EXECUTIVE DIRECTORS AND INDEPENDENT NON-EXE",
+  "time": "2026-12-28 21:16",
   "level": "🟢"
  },
  {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[创意信息] 关于公司控股股东部分股份质押的公告",
-  "time": "2026-12-28 20:38",
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[HUAQIN] Announcement - Corporate Personnel / List of Directors and their Role and Function (Change in Directors or of Important Executive F",
+  "time": "2026-12-28 21:16",
   "level": "🟢"
  },
  {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[创意信息] 关于完成补选独立董事暨调整董事会专门委员会委员的公告",
-  "time": "2026-12-28 20:38",
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[ZGC TEC LEASING] DISCLOSEABLE TRANSACTION FINANCE LEASE TRANSACTIONS (Discloseable Transaction)",
+  "time": "2026-12-28 21:15",
   "level": "🟢"
  },
  {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[创意信息] 2026-58 关于提前归还用于暂时补充流动资金的闲置募集资金并将部分节余募集资金永久补充流动资金的公告",
-  "time": "2026-12-28 20:38",
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[QPL INT'L] INTERIM RESULTS ANNOUNCEMENT FOR THE SIX MONTHS ENDED 31 OCTOBER 2026 (Interim Results)",
+  "time": "2026-12-28 21:13",
   "level": "🟢"
  },
  {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[创意信息] 关于设立募集资金专项账户并签订募集资金三方监管协议的公告",
-  "time": "2026-12-28 20:38",
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[LEPU BIO] (1) POLL RESULTS OF THE 2026 FIRST EXTRAORDINARY GENERAL MEETING HELD ON DECEMBER 28, 2026; AND (2) AMENDMENTS TO THE ARTICLES OF",
+  "time": "2026-12-28 21:13",
   "level": "🟢"
  },
  {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[创意信息] 关于为子公司提供担保的进展公告",
-  "time": "2026-12-28 20:38",
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[WUXI BIO] Next Day Disclosure Return (Others)",
+  "time": "2026-12-28 21:13",
   "level": "🟢"
  },
  {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[创意信息] 北京中伦（成都）律师事务所关于创意信息技术股份有限公司2026年第二次临时股东会的法律意见书",
-  "time": "2026-12-28 20:38",
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[ALKAIDSEMI] ANNOUNCEMENT OF ALLOTMENT RESULTS (Allotment Results)",
+  "time": "2026-12-28 21:11",
   "level": "🟢"
  },
  {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[创意信息] 2026年第二次临时股东会决议公告",
-  "time": "2026-12-28 20:38",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[创意信息] 中信证券股份有限公司关于创意信息技术股份有限公司设立募集资金专项账户的核查意见",
-  "time": "2026-12-28 20:36",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[创意信息] 第七届董事会2026年第五次临时会议决议公告",
-  "time": "2026-12-28 20:36",
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[LIANLIAN] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-28 21:10",
   "level": "🟢"
  }
 ]
