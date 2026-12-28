@@ -52,105 +52,105 @@
   "cat": "index",
   "symbol": "^VIX",
   "name": "VIX恐慌",
-  "price": 17.22,
-  "pct": 16.19
+  "price": 17.14,
+  "pct": 15.64
  },
  {
   "cat": "commodity",
   "symbol": "GC=F",
   "name": "黄金",
-  "price": 3608.6,
-  "pct": -1.04
+  "price": 3612.1,
+  "pct": -0.95
  },
  {
   "cat": "commodity",
   "symbol": "SI=F",
   "name": "白银",
-  "price": 41.88,
-  "pct": -2.05
+  "price": 41.99,
+  "pct": -1.78
  },
  {
   "cat": "commodity",
   "symbol": "CL=F",
   "name": "WTI原油",
-  "price": 81.12,
-  "pct": 0.23
+  "price": 80.91,
+  "pct": -0.03
  },
  {
   "cat": "commodity",
   "symbol": "HG=F",
   "name": "铜",
-  "price": 5.47,
-  "pct": -0.78
+  "price": 5.48,
+  "pct": -0.53
  },
  {
   "cat": "commodity",
   "symbol": "NG=F",
   "name": "天然气",
-  "price": 2.9,
-  "pct": -15.68
+  "price": 2.88,
+  "pct": -16.26
  },
  {
   "cat": "forex",
   "symbol": "DX-Y.NYB",
   "name": "美元指数",
-  "price": 106.41,
-  "pct": 0.33
+  "price": 106.38,
+  "pct": 0.29
  },
  {
   "cat": "forex",
   "symbol": "USDCNH=X",
   "name": "离岸人民币",
   "price": 6.68,
-  "pct": -0.0
+  "pct": -0.03
  },
  {
   "cat": "forex",
   "symbol": "USDJPY=X",
   "name": "美元日元",
-  "price": 162.74,
-  "pct": 0.58
+  "price": 162.54,
+  "pct": 0.46
  },
  {
   "cat": "forex",
   "symbol": "EURUSD=X",
   "name": "欧元美元",
   "price": 1.07,
-  "pct": -0.26
+  "pct": -0.21
  },
  {
   "cat": "crypto",
   "symbol": "BTCUSDT",
   "name": "BTC",
-  "price": 48300.27,
-  "pct": -2.96
+  "price": 48332.94,
+  "pct": -3.0
  },
  {
   "cat": "crypto",
   "symbol": "ETHUSDT",
   "name": "ETH",
-  "price": 1535.07,
-  "pct": -3.64
+  "price": 1536.64,
+  "pct": -3.6
  },
  {
   "cat": "crypto",
   "symbol": "SOLUSDT",
   "name": "SOL",
-  "price": 58.78,
-  "pct": -2.67
+  "price": 58.84,
+  "pct": -2.74
  },
  {
   "cat": "crypto",
   "symbol": "BNBUSDT",
   "name": "BNB",
-  "price": 456.2,
-  "pct": -2.75
+  "price": 456.7,
+  "pct": -2.73
  },
  {
   "cat": "crypto",
   "symbol": "XRPUSDT",
   "name": "XRP",
   "price": 0.77,
-  "pct": -4.94
+  "pct": -4.99
  }
 ]
