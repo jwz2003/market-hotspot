@@ -19334,5 +19334,29 @@
   "detail": "现价 9422.357，跌破波动阈值 1.5%",
   "value": -2.205,
   "time": "2026-12-31 03:37"
+ },
+ {
+  "level": "🔴",
+  "market": "行情",
+  "title": "VIX恐慌 +8.17%",
+  "detail": "现价 16.82，突破波动阈值 1.5%",
+  "value": 8.167,
+  "time": "2026-12-31 06:37"
+ },
+ {
+  "level": "🔴",
+  "market": "港股",
+  "title": "HKEX公告：[SHANGHAI IND H] JOINT ANNOUNCEMENT (1) PROPOSED PRIVATISATI",
+  "detail": "高危关键词命中",
+  "value": null,
+  "time": "2026-12-31 06:37"
+ },
+ {
+  "level": "🔴",
+  "market": "港股",
+  "title": "HKEX公告：[SIICENVIRONMENT] JOINT ANNOUNCEMENT (1) PROPOSED PRIVATISAT",
+  "detail": "高危关键词命中",
+  "value": null,
+  "time": "2026-12-31 06:37"
  }
 ]
