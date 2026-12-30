@@ -1,30 +1,51 @@
 [
  {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Bakkt, Inc. — 高管/董事变动",
+  "time": "2026-12-29",
+  "level": "🟡"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "MN8 Energy Holdings LLC — 经营业绩",
+  "time": "2026-12-29",
+  "level": "🟡"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[ITC NEOCLOUD] SUPPLEMENTAL ANNOUNCEMENT RELATING TO DISCLOSEABLE TRANSACTION REGARDING THE ACQUISITION OF 80% EQUITY INTEREST IN AN ARTIFIC",
+  "time": "2026-12-30 19:30",
+  "level": "🟡"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[HX BLDG MAT] DISCLOSEABLE TRANSACTION AND ACQUISITION OF THE TARGET COMPANY AMENDMENTS TO THE SHARE PURCHASE AGREEMENT (Discloseable Transa",
+  "time": "2026-12-30 19:30",
+  "level": "🟡"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[SUNLIGHT HLDGS] (1) PROPOSED GENERAL MANDATES TO ISSUE AND REPURCHASE SHARES, (2) PROPOSED RE-ELECTION OF DIRECTORS, (3) PROPOSED RE-APPOIN",
+  "time": "2026-12-30 19:24",
+  "level": "🟡"
+ },
+ {
   "src": "巨潮",
   "market": "A股",
-  "title": "[锐新科技] 关于最近五年不存在被证券监管部门和交易所采取监管措施或处罚情况的公告",
-  "time": "2026-12-30 19:00",
-  "level": "🔴"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[WLS HOLDINGS] PROFIT WARNING (Profit Warning / Inside Information)",
-  "time": "2026-12-30 19:05",
+  "title": "[蓝晓科技] 关于变更回购股份用途并注销暨通知债权人的公告",
+  "time": "2026-12-30 19:02",
   "level": "🟡"
  },
  {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[FREETECH] PROFIT WARNING (Profit Warning)",
-  "time": "2026-12-30 19:03",
-  "level": "🟡"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[LIANHUA] ANNOUNCEMENT VOTING RESULTS OF THE EXTRAORDINARY GENERAL MEETINGS HELD ON 30 DECEMBER 2026 (Results of EGM/SGM / Connected Transac",
-  "time": "2026-12-30 18:49",
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[宇瞳光学] 关于以集中竞价交易方式回购公司股份方案的公告",
+  "time": "2026-12-30 19:02",
   "level": "🟡"
  },
  {
@@ -35,444 +56,346 @@
   "level": "🟡"
  },
  {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[SIMPLICITY HLDG] INTERIM REPORT 2026 (Interim/Half-Year Report)",
-  "time": "2026-12-30 19:07",
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "NEONC TECHNOLOGIES HOLDINGS, INC. — 8-K",
+  "time": "2026-12-30",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "NEWS CORP — 8-K",
+  "time": "2026-12-29",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "NGL Energy Partners LP — 8-K",
+  "time": "2026-12-29",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Accelerant Holdings — 5.07",
+  "time": "2026-12-29",
+  "level": "🟢"
+ },
+ {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "TruGolf Holdings, Inc. — 8-K",
+  "time": "2026-12-29",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[A VP RMB MM A VP RMB MM-R] Stock Code: 3420 Information",
+  "title": "[A PANDO INNO] 3056 News",
+  "time": "2026-12-30 19:36",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[PANDO BITCOIN] 2818 News",
+  "time": "2026-12-30 19:36",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[HAO WEN HLDGS] Company Information Sheet",
+  "time": "2026-12-30 19:36",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[PANDO ETH] 3085 News",
+  "time": "2026-12-30 19:36",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[PANDO SOL] 2831 News",
+  "time": "2026-12-30 19:35",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[HAO WEN HLDGS] Next Day Disclosure Return (Others)",
+  "time": "2026-12-30 19:35",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[HGI BTC HGI BTC-U] 9439 & 3439 News",
+  "time": "2026-12-30 19:35",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[HGI ETH HGI ETH-U] 9179 & 3179 News",
+  "time": "2026-12-30 19:34",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[BINHAI INV] ANNOUNCEMENT CONNECTED TRANSACTION 2027 EMPLOYEE MEDICAL INSURANCE AGREEMENT WITH HENG AN STANDARD LIFE (Connected Transaction)",
+  "time": "2026-12-30 19:34",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[HGI TECH 50] 3169 News",
+  "time": "2026-12-30 19:34",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CAM BTC CAM BTC-U CAM BTC-R] 9042 & 3042 & 83042 News",
+  "time": "2026-12-30 19:33",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CAM SOL CAM SOL-U CAM SOL-R] 9460 & 3460 & 83460 News",
+  "time": "2026-12-30 19:33",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CHINA EAST AIR] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-30 19:32",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CAM ETH CAM ETH-U CAM ETH-R] 9046 & 3046 & 83046 News",
+  "time": "2026-12-30 19:32",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[LEADER EDU] PLACING OF NEW SHARES UNDER SPECIFIC MANDATE EXTENSION OF LONG STOP DATE (Issue of Shares under a Specific Mandate / Placing)",
+  "time": "2026-12-30 19:32",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[JIAXING GAS] CONTINUING CONNECTED TRANSACTIONS IN RELATION TO RENEWAL OF EXISTING PIPELINE LEASE FRAMEWORK AGREEMENT (Continuing Connected ",
+  "time": "2026-12-30 19:31",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CHINA EAST AIR] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Business Update)",
+  "time": "2026-12-30 19:31",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[LOPAL TECH] ANNOUNCEMENT REGARDING ACCOUNTING POLICY CHANGES (Inside Information)",
+  "time": "2026-12-30 19:31",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CHINA EAST AIR] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Board/Supervisory Board Resolutions)",
+  "time": "2026-12-30 19:30",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[ALI HEALTH-500] CHANGE OF JOINT COMPANY SECRETARY, AUTHORIZED REPRESENTATIVE AND PROCESS AGENT (Change in Company Secretary / Change in Reg",
+  "time": "2026-12-30 19:30",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[IMMUNEONCO-B] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-30 19:29",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[SUNLIGHT HLDGS] NOTICE OF ANNUAL GENERAL MEETING (Notice of AGM / Closure of Books or Change of Book Closure Period)",
+  "time": "2026-12-30 19:28",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[LOPAL TECH] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Board/Supervisory Board Resolutions)",
+  "time": "2026-12-30 19:28",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[ZIJIN MINING] Articles of Association",
+  "time": "2026-12-30 19:27",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[EACON] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-30 19:27",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[SUNLIGHT HLDGS] PROXY FORM FOR THE ANNUAL GENERAL MEETING",
+  "time": "2026-12-30 19:26",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[BOS HKKRSEMI] Stock Code : 3516 Information",
+  "time": "2026-12-30 19:25",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[BANK OF GANSU] CONNECTED TRANSACTION - DISPOSAL OF NON-PERFORMING ASSETS (Connected Transaction)",
+  "time": "2026-12-30 19:22",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[JF SMARTINVEST] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-30 19:22",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[PICC GROUP] POLL RESULTS OF THE 2026 THIRD EXTRAORDINARY GENERAL MEETING HELD ON 30 DECEMBER 2026 (Results of EGM/SGM)",
+  "time": "2026-12-30 19:21",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[KEEP] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-30 19:21",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[SANY HEAVY IND] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
+  "time": "2026-12-30 19:20",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[NEAUTUS] PROPOSED AMENDMENTS TO THE ARTICLES OF ASSOCIATION (Amendment of Constitutional Documents)",
+  "time": "2026-12-30 19:19",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[BOSERA STAR50 BOSERA STAR50-R] Stock Code : 82832,2832 Information",
+  "time": "2026-12-30 19:19",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[HOMELAND ITL] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-30 19:19",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[四会富仕] 公司章程（2026年12月）",
   "time": "2026-12-30 19:06",
   "level": "🟢"
  },
  {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CHENGDU EXPWAY] CONTINUING CONNECTED TRANSACTIONS RENEWAL OF COMMODITY PURCHASE AND SALE FRAMEWORK AGREEMENT, PROPERTY LEASING FRAMEWORK AG",
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[恒锋工具] 投资者关系活动记录表",
   "time": "2026-12-30 19:06",
   "level": "🟢"
  },
  {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[ASYMCHEM] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
-  "time": "2026-12-30 19:05",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[A VP HKD MM] Stock Code: 3421 Information",
-  "time": "2026-12-30 19:05",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[SIMPLICITY HLDG] Notification Letter and Request Form to Non-Registered Shareholders (Other)",
-  "time": "2026-12-30 19:03",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[BASICSEMI] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-30 19:03",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CHENGDU EXPWAY] CONTINUING CONNECTED TRANSACTIONS ENTERING INTO THE 2026 REFINED OIL PURCHASE CONTRACTS (Continuing Connected Transaction)",
-  "time": "2026-12-30 19:03",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[ICBC] Completion of the Issuance of A Shares Under General Mandate (Issue of Shares under a General Mandate)",
-  "time": "2026-12-30 19:02",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[FG HS HIGHDIV FG HS HIGHDIV-U FG HS HIGHDIV-R] Summary Information(3031,83031,9031)",
-  "time": "2026-12-30 19:02",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[NEXCHIP] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
-  "time": "2026-12-30 19:01",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[PING AN HKDIV PING AN HKDIV-U] 3070, 9070 NEWS",
-  "time": "2026-12-30 19:01",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[SIMPLICITY HLDG] Notification Letter and Request Form to Registered Shareholders (Other)",
-  "time": "2026-12-30 19:01",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[JINXUN RESOURCE] Next Day Disclosure Returns (Share Buyback)",
-  "time": "2026-12-30 19:01",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[ZIJIN MINING] Announcement - Corporate Personnel / List of Directors and their Role and Function (Change in Directors or of Important Execu",
-  "time": "2026-12-30 19:01",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[HGI MSCI CN A HGI MSCI CN A-R] HARVEST MSCI CHINA A INDEX ETF <83118> <3118> INFORMATION",
-  "time": "2026-12-30 19:00",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[DC CG HKEXBURSA] 3143 NEWS",
-  "time": "2026-12-30 19:00",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[GOLDSTREAM INV] (1) RENEWAL OF CONTINUING CONNECTED TRANSACTIONS PROVISION OF INVESTMENT MANAGEMENT SERVICES; AND (2) ADDITIONAL INFORMATIO",
-  "time": "2026-12-30 19:00",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[KAISA PROSPER] CONNECTED TRANSACTION LEASING OF CAR PARKING SPACES (Connected Transaction)",
-  "time": "2026-12-30 19:00",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[LUFAX] DISCLOSEABLE TRANSACTION IN RELATION TO THE SUBSCRIPTION OF WEALTH MANAGEMENT PRODUCT (Discloseable Transaction)",
-  "time": "2026-12-30 19:00",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CHINA ORAL IND] VOLUNTARY ANNOUNCEMENT MEMORANDUM OF UNDERSTANDING (Other - Business Update)",
-  "time": "2026-12-30 19:00",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[PP BEDROCK PREMIA STAR50 PP CN NEWECON PREMIA TW50 PREMIA STAR50-U PREMIA TW50A-U PP CN NEWECON-U PP BEDROCK-U PREMIA STAR50-R] 2803, 9803,",
-  "time": "2026-12-30 19:00",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[QIANHAI HEALTH] ADVANCE TO AN ENTITY (Advance to an Entity)",
-  "time": "2026-12-30 18:59",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CIRC] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Business Update)",
-  "time": "2026-12-30 18:57",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[LIANLIAN] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-30 18:57",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[ICBC] Next Day Disclosure Return (Others)",
-  "time": "2026-12-30 18:57",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[PROSPER ONE] INTERIM RESULTS ANNOUNCEMENT FOR THE SIX MONTHS ENDED 31 OCTOBER 2026 (Interim Results)",
-  "time": "2026-12-30 18:56",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[NEW CONCEPTS] NOTIFICATION LETTER TO NON-REGISTERED SHAREHOLDERS AND REQUEST FORM (Other)",
-  "time": "2026-12-30 18:55",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[ZHONGTAIFUTURES] POLL RESULTS OF THE FOURTH EXTRAORDINARY GENERAL MEETING OF 2026 HELD ON 30 DECEMBER 2026 (Results of EGM/SGM)",
-  "time": "2026-12-30 18:55",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[NEW CONCEPTS] NOTIFICATION LETTER TO REGISTERED SHAREHOLDERS AND REPLY FORM (Other)",
-  "time": "2026-12-30 18:54",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[NEW CONCEPTS] Interim Report 2026 (Interim/Half-Year Report)",
-  "time": "2026-12-30 18:52",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[HGI ESGLEADER HGI ESGLEADER-R] ETF_HKEX_Price_30122026_EN",
-  "time": "2026-12-30 18:49",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[SHUANGDENG] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-30 18:49",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[VGT] Next Day Disclosure Return (Share Buyback)",
-  "time": "2026-12-30 18:48",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CSOP HSI ETF] 3037 news",
-  "time": "2026-12-30 18:47",
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[蓝晓科技] 2026年第二次临时股东会决议公告",
+  "time": "2026-12-30 19:04",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[超纯应材] 2026年第三次临时股东会决议公告",
+  "title": "[蓝晓科技] 北京德恒律师事务所关于西安蓝晓科技新材料股份有限公司2026年第二次临时股东会的法律意见",
+  "time": "2026-12-30 19:04",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[宇瞳光学] 关于公司2025年限制性股票激励计划部分限制性股票作废、授予数量及授予价格调整、第一个归属期归属名单的核查意见",
   "time": "2026-12-30 19:02",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[宇瞳光学] 关于使用募集资金置换预先投入募投项目和已支付发行费用的自筹资金的公告",
+  "title": "[宇瞳光学] 关于宇瞳光学使用部分闲置募集资金进行现金管理的核查意见",
   "time": "2026-12-30 19:02",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[宇瞳光学] 关于使用部分闲置募集资金进行现金管理的公告",
+  "title": "[宇瞳光学] 关于2025年限制性股票激励计划第一个归属期归属条件成就的公告",
   "time": "2026-12-30 19:02",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[超纯应材] 四川商信律师事务所关于成都超纯应用材料股份有限公司2026年第三次临时股东会的法律意见书",
+  "title": "[宇瞳光学] 第四届董事会第十五次会议决议公告",
   "time": "2026-12-30 19:02",
   "level": "🟢"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[宇瞳光学] 宇瞳光学2025年限制性股票激励计划授予数量及授予价格调整、第一个归属期归属条件成就及部分限制性股票作废的法律意见",
+  "title": "[惠城环保] 关于惠城转债可能满足赎回条件的提示性公告",
   "time": "2026-12-30 19:02",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[宇瞳光学] 关于宇瞳光学使用募集资金置换预先投入募投项目和已支付发行费用的自筹资金的核查意见",
-  "time": "2026-12-30 19:02",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[惠城环保] 股票交易异常波动的公告",
-  "time": "2026-12-30 19:02",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[宇瞳光学] 关于作废2025年限制性股票激励计划部分已授予尚未归属的限制性股票的公告",
-  "time": "2026-12-30 19:02",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[宇瞳光学] 关于东莞市宇瞳光学科技股份有限公司以自筹资金预先投入募集资金投资项目及支付发行费用的鉴证报告",
-  "time": "2026-12-30 19:02",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[宇瞳光学] 关于非独立董事辞职暨调整审计委员会委员的公告",
-  "time": "2026-12-30 19:00",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[宇瞳光学] 关于调整2025年限制性股票激励计划授予数量及授予价格的公告",
-  "time": "2026-12-30 19:00",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[惠城环保] 关于公司控股股东、实际控制人解除留置的公告",
-  "time": "2026-12-30 19:00",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[阿尔特] 第六届董事会第一次会议决议公告",
-  "time": "2026-12-30 19:00",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[锐新科技] 关于变更签字注册会计师的公告",
-  "time": "2026-12-30 19:00",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[锐新科技] 关于与特定对象签署《附条件生效的股份认购协议》暨关联交易的公告",
-  "time": "2026-12-30 19:00",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[锐新科技] 关于无需编制前次募集资金使用情况报告的公告",
-  "time": "2026-12-30 19:00",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[锐新科技] 天津锐新昌科技股份有限公司2026年度向特定对象发行A股股票募集资金使用的可行性分析报告",
-  "time": "2026-12-30 19:00",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[锐新科技] 天津锐新昌科技股份有限公司2026年度向特定对象发行A股股票方案论证分析报告",
-  "time": "2026-12-30 19:00",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[隆扬电子] 关于股东股份变动触及1%整数倍的提示性公告",
-  "time": "2026-12-30 19:00",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[中集环科] 中信证券股份有限公司关于中集安瑞环科技股份有限公司2026年度持续督导培训情况的报告",
-  "time": "2026-12-30 19:00",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[天山电子] 关于证券事务代表离职的公告",
-  "time": "2026-12-30 19:00",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[隆扬电子] 关于股东解除一致行动人关系的提示性公告",
-  "time": "2026-12-30 19:00",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[天山电子] 关于向不特定对象发行可转换公司债券募集说明书（注册稿）等申请文件的提示性公告",
-  "time": "2026-12-30 19:00",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[阿尔特] 关于公司董事会换届选举完成及聘任公司高级管理人员、证券事务代表的公告",
-  "time": "2026-12-30 19:00",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[锐新科技] 关于提请股东会授权董事会全权办理本次向特定对象发行A股股票相关事宜的公告",
-  "time": "2026-12-30 19:00",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[锐新科技] 关于全资子公司拟增资扩股暨关联交易的公告",
-  "time": "2026-12-30 19:00",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[锐新科技] 第七届董事会第十六次会议决议公告",
-  "time": "2026-12-30 19:00",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[锐新科技] 关于2026年度向特定对象发行A股股票不存在直接或通过利益相关方向参与认购的投资者提供财务资助或补偿的公告",
-  "time": "2026-12-30 19:00",
   "level": "🟢"
  }
 ]
