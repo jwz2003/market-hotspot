@@ -1,296 +1,359 @@
 [
  {
+  "src": "SEC 8-K",
+  "market": "美股",
+  "title": "Profound Medical Corp. — 高管/董事变动",
+  "time": "2026-12-30",
+  "level": "🟡"
+ },
+ {
   "src": "HKEX",
   "market": "港股",
-  "title": "[CHINA JINMAO] DISCLOSEABLE TRANSACTION ACQUISITION OF 70% EQUITY INTERESTS IN XI'AN BAOMAO (Discloseable Transaction)",
-  "time": "2026-12-31 20:00",
+  "title": "[LOPAL TECH] VOLUNTARY ANNOUNCEMENT ANNOUNCEMENT IN RELATION TO THE PROGRESS OF ACQUISITION OF ASSETS (Other - Business Update)",
+  "time": "2026-12-31 20:20",
+  "level": "🟡"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[DFZQ] POLL RESULTS OF EXTRAORDINARY GENERAL MEETING, A SHARES CLASS MEETING AND H SHARES CLASS MEETING HELD ON DECEMBER 31, 2026 (Results o",
+  "time": "2026-12-31 20:14",
   "level": "🟡"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[沈阳化工] 沈阳化工股份有限公司收购报告书摘要",
-  "time": "2026-12-31 20:01",
+  "title": "[天振股份] 关于签订《商标许可协议》暨关联交易的公告",
+  "time": "2026-12-31 20:18",
   "level": "🟡"
  },
  {
   "src": "巨潮",
   "market": "A股",
-  "title": "[今天国际] 关于控股股东签署股份转让协议构成管理层收购暨控制权拟变更的进展公告",
-  "time": "2026-12-31 19:36",
+  "title": "[鸿富瀚] 关于公司日常经营重大合同解除的进展公告",
+  "time": "2026-12-31 20:10",
+  "level": "🟡"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[鸿富瀚] 关于收购境外公司股权的进展公告",
+  "time": "2026-12-31 20:10",
+  "level": "🟡"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[行云科技] 回购股份报告书（第二期）",
+  "time": "2026-12-31 20:08",
   "level": "🟡"
  },
  {
   "src": "SEC 8-K",
   "market": "美股",
-  "title": "Flux Power Holdings, Inc. — 其他重大事件",
+  "title": "Monroe Capital Income Plus Corp — 其他重大事件",
   "time": "2026-12-30",
   "level": "🟢"
  },
  {
   "src": "HKEX",
   "market": "港股",
-  "title": "[ZHENROPPT SPCS ZHENRO PPT] VOLUNTARY ANNOUNCEMENT - QUARTERLY UPDATE ON THE IMPLEMENTATION OF ACTION PLANS TO RESOLVE THE DISCLAIMER OF OPI",
+  "title": "[IMAGI INT'L] MONTHLY RETURN FOR THE MONTH ENDED 31 DECEMBER 2026",
+  "time": "2026-12-31 20:33",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[MICOT PHARMA-B] Articles of Association",
+  "time": "2026-12-31 20:33",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[MICOT PHARMA-B] POLL RESULTS OF THE EXTRAORDINARY GENERAL MEETING HELD ON 31 DECEMBER 2026 (Results of EGM/SGM / Amendment of Constitutiona",
+  "time": "2026-12-31 20:33",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[PLATT NERA] FURTHER EXTENSION OF THE BALANCE PAYMENT DUE DATE OF THE DISPOSAL OF SUBSIDIARY (Discloseable Transaction)",
+  "time": "2026-12-31 20:32",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CENTURY EN INTL] Notification Letter and Request Form to Non-Registered Shareholders (Other)",
+  "time": "2026-12-31 20:32",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CHENMING PAPER] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
+  "time": "2026-12-31 20:32",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[MIRXES-B] (1) QUARTERLY UPDATE ON BUSINESS OPERATIONS AND RESUMPTION PROGRESS; AND (2) CONTINUED SUSPENSION OF TRADING (Other - Business Up",
+  "time": "2026-12-31 20:30",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CENTURY EN INTL] Notification Letter and Request Form to Registered Shareholders (Other)",
+  "time": "2026-12-31 20:29",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[FOSUN INTL] PROGRESS UPDATE - PROPOSED SPIN-OFF AND SEPARATE LISTING OF ATLANTIS SANYA BY WAY OF PRC COMMERCIAL REAL ESTATE REITS ON THE SH",
+  "time": "2026-12-31 20:28",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[EPIWORLD] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-31 20:27",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CENTURY EN INTL] Interim Report 2026 (Interim/Half-Year Report)",
+  "time": "2026-12-31 20:26",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CSOP MSCI A 50] 3003 NEWS",
+  "time": "2026-12-31 20:26",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CSOP HSBIOTECH] 3174 NEWS",
+  "time": "2026-12-31 20:25",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[SAINT BELLA GP] Next Day Disclosure Return (Share Buyback)",
+  "time": "2026-12-31 20:25",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[DFZQ] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Board/Supervisory Board Resolutions / Overseas Regulatory...<div class='fancy-note-",
+  "time": "2026-12-31 20:24",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CSOP STAR 50] 3109 NEWS",
+  "time": "2026-12-31 20:23",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[CSOP CSI PV] 3134 NEWS",
+  "time": "2026-12-31 20:22",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[GEEKPLUS-W] SUPPLEMENTAL ANNOUNCEMENT CONNECTED TRANSACTION INVESTMENT IN A CONNECTED ENTITY (Connected Transaction)",
+  "time": "2026-12-31 20:22",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[KINDSTAR GLOBAL] Next Day Disclosure Returns (Share Buyback)",
+  "time": "2026-12-31 20:20",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[DFZQ] ARTICLES OF ASSOCIATION",
+  "time": "2026-12-31 20:19",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[TOUYUN BIOTECH] QUARTERLY UPDATE ON THE IMPLEMENTATION OF ACTION PLAN TO RESOLVE THE AUDIT QUALIFICATION (Other - Business Update)",
+  "time": "2026-12-31 20:18",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[TIANJINJINRAN] Rules of Procedure of the Audit Committee of the Board (Terms of Reference of the Audit Committee)",
+  "time": "2026-12-31 20:15",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[ISUCAL] GRANT OF SHARE OPTIONS (Share Scheme)",
+  "time": "2026-12-31 20:14",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[GILSTON GROUP] (1) CONNECTED TRANSACTIONS AT SUBSIDIARY LEVEL; (2) CONTINUING CONNECTED TRANSACTIONS AT SUBSIDIARY LEVEL; AND (3) REVISION ",
+  "time": "2026-12-31 20:11",
+  "level": "🟢"
+ },
+ {
+  "src": "HKEX",
+  "market": "港股",
+  "title": "[F SSIFIRONORE F SSIFIRONORE-U] 9047, 3047 NEWS",
+  "time": "2026-12-31 20:08",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[神州泰岳] 关于与专业投资机构共同投资的公告",
+  "time": "2026-12-31 20:32",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[中兰环保] 关于公司实际控制人发生变动暨权益变动的提示性公告",
+  "time": "2026-12-31 20:32",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[万邦达] 关于全资子公司惠州伊斯科临时停产检修的公告",
+  "time": "2026-12-31 20:30",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[中兰环保] 中兰环保-简式权益变动报告书",
+  "time": "2026-12-31 20:30",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[开创电气] 2026年第三次临时股东会决议公告",
+  "time": "2026-12-31 20:28",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[开创电气] 关于注销部分募集资金专户及现金管理专用结算账户的公告",
+  "time": "2026-12-31 20:28",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[开创电气] 国浩律师（杭州）事务所关于浙江开创电气股份有限公司2026年第三次临时股东会的法律意见书",
+  "time": "2026-12-31 20:28",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[慧博云通] 关于收到深圳证券交易所中止审核公司发行股份购买资产并募集配套资金暨关联交易事项通知的公告",
+  "time": "2026-12-31 20:26",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[天振股份] 关于2027年度日常关联交易预计的公告",
+  "time": "2026-12-31 20:18",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[濮阳惠成] 关于公司独立董事离任的公告",
+  "time": "2026-12-31 20:18",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[天振股份] 第三届董事会第四次会议决议公告",
+  "time": "2026-12-31 20:18",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[鸿富瀚] 第三届董事会第十三次会议决议公告",
+  "time": "2026-12-31 20:10",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[中科创达] 投资者关系活动记录表",
+  "time": "2026-12-31 20:10",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[行云科技] 关于公司借款并接受实际控制人及子公司提供担保的进展公告",
+  "time": "2026-12-31 20:10",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[ST亚光] 关于全资子公司出售部分资产的进展公告",
+  "time": "2026-12-31 20:08",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[ST亚光] 关于部分逾期借款达成展期及清偿安排暨债务逾期进展公告",
+  "time": "2026-12-31 20:08",
+  "level": "🟢"
+ },
+ {
+  "src": "巨潮",
+  "market": "A股",
+  "title": "[星源卓镁] 投资者关系活动记录表",
   "time": "2026-12-31 20:06",
   "level": "🟢"
  },
  {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[XL2CSOPCSI300] 7233 NEWS",
-  "time": "2026-12-31 20:05",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[FSM HOLDINGS] QUARTERLY UPDATE ON STATUS OF RESUMPTION AND CONTINUED SUSPENSION OF TRADING (Inside Information / Delay in Results Announcem",
-  "time": "2026-12-31 20:03",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[CHINA JINMAO] CONTINUING CONNECTED TRANSACTIONS UNDER THE DIGITAL SERVICES FRAMEWORK AGREEMENT (Continuing Connected Transaction)",
-  "time": "2026-12-31 20:01",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[XIN POINT HOLD] RESIGNATION OF FINANCE DIRECTOR, ONE OF THE GROUP'S SENIOR MANAGEMENT (Change in Directors or of Important Executive Functi",
-  "time": "2026-12-31 20:01",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[MICROPORT NEURO] Announcement - Corporate Personnel / List of Directors and their Role and Function (Change in Directors or of Important Ex",
-  "time": "2026-12-31 20:01",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[ONEROBOTICS] VOLUNTARY ANNOUNCEMENT CONTINUED PURCHASE OF H SHARES PURSUANT TO THE 2026 H SHARE INCENTIVE SCHEME AND THE BOARD'S CONFIDENCE",
-  "time": "2026-12-31 20:00",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[RONGTA TECH] QUARTERLY UPDATE ON RESUMPTION PROGRESS (Inside Information / Other - Business Update / Suspension)",
-  "time": "2026-12-31 20:00",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[WS-SK TARGET] NOTICE OF BOARD MEETING (Date of Board Meeting)",
-  "time": "2026-12-31 19:59",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[JUNSHI BIO] VOLUNTARY ANNOUNCEMENT - ENTERING INTO OF THE LICENSE AGREEMENT WITH FOSUN WANBANG (Other - Business Update)",
-  "time": "2026-12-31 19:59",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[ZGC TEC LEASING] DISCLOSEABLE TRANSACTION THE PURCHASE AGREEMENTS AND THE FINANCE LEASE TRANSACTIONS (Discloseable Transaction)",
-  "time": "2026-12-31 19:56",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[JUNSHI BIO] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Business Update)",
-  "time": "2026-12-31 19:52",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[ECHO INT HOLD] LIST OF DIRECTORS AND THEIR ROLES AND FUNCTIONS (List of Directors and their Role and Function)",
-  "time": "2026-12-31 19:51",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[ZGC TEC LEASING] DISCLOSEABLE TRANSACTION THE PURCHASE AGREEMENTS AND THE FINANCE LEASE TRANSACTIONS (Discloseable Transaction)",
-  "time": "2026-12-31 19:51",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[HTSC] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Issue of Securities and Related Matters)",
-  "time": "2026-12-31 19:51",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[HTSC] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
-  "time": "2026-12-31 19:49",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[PROSP INV HOLD] FURTHER EXTENSION OF LONG STOP DATE IN RELATION TO PLACING OF NEW SHARES UNDER SPECIFIC MANDATE (Issue of Shares under a Sp",
-  "time": "2026-12-31 19:47",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[PHOENIX TV] OVERSEAS REGULATORY ANNOUNCEMENT ANNOUNCEMENT OF SENIOR MANAGEMENT SHARE PURCHASE PLANS BY A LISTED SUBSIDIARY - PHOENIX NEW ME",
-  "time": "2026-12-31 19:47",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[NASN TECH] PROPOSED ADOPTION OF THE H SHARE INCENTIVE SCHEME (Share Scheme)",
-  "time": "2026-12-31 19:46",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[ECHO INT HOLD] COMPANY INFORMATION SHEET",
-  "time": "2026-12-31 19:44",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[FG HS HIGHDIV FG HS HIGHDIV-U FG HS HIGHDIV-R] Summary Information(3031,83031,9031)",
-  "time": "2026-12-31 19:43",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[TRANSSION] 中文公告（见披露易中文版） (Overseas Regulatory Announcement - Other)",
-  "time": "2026-12-31 19:42",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[NEXCHIP] DELAY IN PUBLICATION OF CIRCULAR DISCLOSEABLE AND CONNECTED TRANSACTION ENTERING INTO THE CAPITAL INCREASE AGREEMENT (Delay in Dis",
-  "time": "2026-12-31 19:40",
-  "level": "🟢"
- },
- {
-  "src": "HKEX",
-  "market": "港股",
-  "title": "[SMART DIGI TECH] DISCLOSEABLE TRANSACTION DISPOSAL OF A SUBSIDIARY (Discloseable Transaction)",
-  "time": "2026-12-31 19:27",
-  "level": "🟢"
- },
- {
   "src": "巨潮",
   "market": "A股",
-  "title": "[科泰电源] 第七届董事会第一次会议决议公告",
-  "time": "2026-12-31 20:02",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[科泰电源] 国浩律师（上海）事务所关于上海科泰电源股份有限公司2026年第四次临时股东会的法律意见书",
-  "time": "2026-12-31 20:02",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[科泰电源] 上海科泰电源股份有限公司2026年第四次临时股东会决议公告",
-  "time": "2026-12-31 20:02",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[科泰电源] 关于董事会完成换届选举及聘任高级管理人员、证券事务代表的公告",
-  "time": "2026-12-31 20:02",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[沈阳化工] 沈阳化工股份有限公司关于股东权益变动暨免于发出要约的提示性公告",
-  "time": "2026-12-31 20:01",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[科泰电源] 关于选举第七届董事会职工代表董事的公告",
-  "time": "2026-12-31 20:00",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[唐人神] 关于前期会计差错更正的公告",
-  "time": "2026-12-31 20:00",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[唐人神] 2026年半年度报告摘要（更正后）",
-  "time": "2026-12-31 20:00",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[唐人神] 2026年第一季度报告（更正后）",
-  "time": "2026-12-31 20:00",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[唐人神] 2026年第三季度报告（更正后）",
-  "time": "2026-12-31 20:00",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[唐人神] 2026年半年度报告（更正后）",
-  "time": "2026-12-31 20:00",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[唐人神] 第十届董事会第十八次会议决议公告",
-  "time": "2026-12-31 20:00",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[今天国际] 简式权益变动报告书（（修订二稿）邵泽天）",
-  "time": "2026-12-31 19:36",
-  "level": "🟢"
- },
- {
-  "src": "巨潮",
-  "market": "A股",
-  "title": "[中国武夷] 关于公司签订合作投标协议暨构成关联交易的公告",
-  "time": "2026-12-31 19:28",
+  "title": "[胜宏科技] H股公告-翌日披露報表",
+  "time": "2026-12-31 20:06",
   "level": "🟢"
  }
 ]
