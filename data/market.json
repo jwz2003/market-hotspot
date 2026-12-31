@@ -52,70 +52,70 @@
   "cat": "index",
   "symbol": "^VIX",
   "name": "VIX恐慌",
-  "price": 17.95,
-  "pct": 6.72
+  "price": 18.0,
+  "pct": 7.01
  },
  {
   "cat": "forex",
   "symbol": "DX-Y.NYB",
   "name": "美元指数",
-  "price": 107.08,
-  "pct": 0.07
+  "price": 107.05,
+  "pct": 0.04
  },
  {
   "cat": "forex",
   "symbol": "USDCNH=X",
   "name": "离岸人民币",
   "price": 6.67,
-  "pct": 0.16
+  "pct": 0.21
  },
  {
   "cat": "forex",
   "symbol": "USDJPY=X",
   "name": "美元日元",
-  "price": 162.57,
-  "pct": 0.12
+  "price": 162.59,
+  "pct": 0.13
  },
  {
   "cat": "forex",
   "symbol": "EURUSD=X",
   "name": "欧元美元",
   "price": 1.06,
-  "pct": -0.18
+  "pct": -0.13
  },
  {
   "cat": "crypto",
   "symbol": "BTCUSDT",
   "name": "BTC",
-  "price": 51067.5,
-  "pct": 4.9
+  "price": 50967.8,
+  "pct": 4.8
  },
  {
   "cat": "crypto",
   "symbol": "ETHUSDT",
   "name": "ETH",
-  "price": 1641.13,
-  "pct": 4.01
+  "price": 1637.66,
+  "pct": 3.83
  },
  {
   "cat": "crypto",
   "symbol": "SOLUSDT",
   "name": "SOL",
-  "price": 62.22,
-  "pct": 3.13
+  "price": 62.47,
+  "pct": 3.6
  },
  {
   "cat": "crypto",
   "symbol": "BNBUSDT",
   "name": "BNB",
-  "price": 476.0,
-  "pct": 3.25
+  "price": 474.9,
+  "pct": 3.13
  },
  {
   "cat": "crypto",
   "symbol": "XRPUSDT",
   "name": "XRP",
   "price": 0.76,
-  "pct": 0.7
+  "pct": 0.81
  }
 ]
