@@ -32,7 +32,7 @@
   "symbol": "000001.SS",
   "name": "上证指数",
   "price": 3610.97,
-  "pct": 0.77
+  "pct": 0.76
  },
  {
   "cat": "index",
@@ -87,35 +87,35 @@
   "cat": "crypto",
   "symbol": "BTCUSDT",
   "name": "BTC",
-  "price": 49204.47,
-  "pct": -3.62
+  "price": 49343.91,
+  "pct": -2.85
  },
  {
   "cat": "crypto",
   "symbol": "ETHUSDT",
   "name": "ETH",
-  "price": 1590.87,
-  "pct": -3.0
+  "price": 1593.13,
+  "pct": -2.96
  },
  {
   "cat": "crypto",
   "symbol": "SOLUSDT",
   "name": "SOL",
-  "price": 59.62,
-  "pct": -2.79
+  "price": 59.81,
+  "pct": -2.02
  },
  {
   "cat": "crypto",
   "symbol": "BNBUSDT",
   "name": "BNB",
-  "price": 462.7,
-  "pct": -1.8
+  "price": 464.0,
+  "pct": -1.32
  },
  {
   "cat": "crypto",
   "symbol": "XRPUSDT",
   "name": "XRP",
   "price": 0.74,
-  "pct": -4.04
+  "pct": -3.15
  }
 ]
