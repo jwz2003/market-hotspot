@@ -17,7 +17,7 @@
   "cat": "index",
   "symbol": "^DJI",
   "name": "道琼斯",
-  "price": 49520.78,
+  "price": 49520.8,
   "pct": -0.88
  },
  {
@@ -53,7 +53,7 @@
   "symbol": "^VIX",
   "name": "VIX恐慌",
   "price": 17.69,
-  "pct": 5.17
+  "pct": 0.0
  },
  {
   "cat": "forex",
@@ -87,35 +87,35 @@
   "cat": "crypto",
   "symbol": "BTCUSDT",
   "name": "BTC",
-  "price": 49417.01,
-  "pct": -3.37
+  "price": 49408.9,
+  "pct": -3.38
  },
  {
   "cat": "crypto",
   "symbol": "ETHUSDT",
   "name": "ETH",
-  "price": 1601.5,
-  "pct": -2.53
+  "price": 1602.68,
+  "pct": -2.28
  },
  {
   "cat": "crypto",
   "symbol": "SOLUSDT",
   "name": "SOL",
-  "price": 60.21,
-  "pct": -1.13
+  "price": 60.28,
+  "pct": -1.1
  },
  {
   "cat": "crypto",
   "symbol": "BNBUSDT",
   "name": "BNB",
-  "price": 463.2,
-  "pct": -2.55
+  "price": 463.1,
+  "pct": -2.53
  },
  {
   "cat": "crypto",
   "symbol": "XRPUSDT",
   "name": "XRP",
   "price": 0.74,
-  "pct": -2.67
+  "pct": -2.79
  }
 ]
