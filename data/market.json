@@ -17,7 +17,7 @@
   "cat": "index",
   "symbol": "^DJI",
   "name": "道琼斯",
-  "price": 49520.78,
+  "price": 49520.8,
   "pct": -0.88
  },
  {
@@ -32,7 +32,7 @@
   "symbol": "000001.SS",
   "name": "上证指数",
   "price": 3610.97,
-  "pct": 0.76
+  "pct": 0.77
  },
  {
   "cat": "index",
@@ -87,35 +87,35 @@
   "cat": "crypto",
   "symbol": "BTCUSDT",
   "name": "BTC",
-  "price": 49211.89,
-  "pct": -4.08
+  "price": 49188.12,
+  "pct": -3.96
  },
  {
   "cat": "crypto",
   "symbol": "ETHUSDT",
   "name": "ETH",
-  "price": 1592.06,
-  "pct": -3.41
+  "price": 1590.4,
+  "pct": -3.31
  },
  {
   "cat": "crypto",
   "symbol": "SOLUSDT",
   "name": "SOL",
-  "price": 59.99,
-  "pct": -2.19
+  "price": 59.84,
+  "pct": -2.21
  },
  {
   "cat": "crypto",
   "symbol": "BNBUSDT",
   "name": "BNB",
-  "price": 465.3,
-  "pct": -2.6
+  "price": 464.6,
+  "pct": -2.37
  },
  {
   "cat": "crypto",
   "symbol": "XRPUSDT",
   "name": "XRP",
   "price": 0.74,
-  "pct": -3.78
+  "pct": -3.73
  }
 ]
